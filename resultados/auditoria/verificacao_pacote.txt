@@ -1,0 +1,4 @@
+Verificação deste pacote: 23 fontes correspondem byte a byte aos backups de migração e auditoria. SHA-256 de todos os arquivos RTL conferido. Links Markdown relativos conferidos. Autoteste do modelo Python: exit 0.
+Python model/generator self-test PASS (60 programs; no RTL run)
+
+Não foram executados Icarus, Yosys, STA ou OpenLane neste ambiente; as campanhas registradas são históricas.

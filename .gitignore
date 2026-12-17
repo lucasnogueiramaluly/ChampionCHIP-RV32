@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+*.vcd
+*.vvp
+*.fst
+*.gds
+*.odb
+*.def
+*.spef
+*.tar.gz

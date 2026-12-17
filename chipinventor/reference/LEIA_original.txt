@@ -1,0 +1,25 @@
+CLA16 — pacote de migracao inicial do nucleo para ChipInventor.
+1. Extraia este pacote e execute bash preparar_chipinventor.sh na pasta.
+   O script confere os hashes de RTL, elabora (sem mapear celulas), renomeia
+   o top para top e executa novo smoke se Icarus estiver instalado.
+   Se falhar, nao importe: consulte build/elaborate.log ou os erros do teste.
+2. design_chipinventor.tar.gz tem a estrutura nativa exportada do ChipInventor.
+   Se a plataforma nao tiver importacao de projeto compactado, importe os
+   arquivos individualmente nas pastas correspondentes. Nao apague o projeto
+   original enquanto a importacao nao tiver sido confirmada.
+3. Configuracao de referencia: 125 MHz, FP_CORE_UTIL=30, CLA16, Zmmul, Xicrc
+   com operandos invertidos, forwarding habilitado. A sintese seleciona top.
+4. font.hex, fpga_exec.sh e a estrutura nativa foram preservados. O diagrama
+   original vazio NAO foi substituido por um diagrama fabricado. O diagrama e
+   os artefatos devem ser realizados/verificados na plataforma oficial.
+5. source_rtl contem os 22 arquivos originais do backup; validation_local
+   contem os scripts originais. Esses diretorios NAO devem ser misturados
+   com design/rtl (duplicariam modulos). O smoke novo e independente do
+   firmware oficial. O pacote e para o nucleo com interfaces de memoria, nao
+   para o microcontrolador completo. A integracao de memoria esta nos fontes
+   originais e continua pendente de configuracao e validacao oficial.
+6. A sintese e as simulacoes oficiais ainda nao foram executadas no ChipInventor.
+   A compatibilidade do config.json e do caminho src/ deve ser verificada
+   pelo log de sintese; o pacote nao corrige problemas de permissao/armazenamento.
+7. Nao use BLOCKS para regenerar o HDL enquanto estiver testando este pacote,
+   pois a plataforma pode sobrescrever os arquivos com o diagrama vazio.
