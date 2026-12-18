@@ -42,3 +42,7 @@ Repositório: [CCX_Brasil_Edition_Firmware_Stage_2](https://github.com/championc
 CPI histórico da execução oficial: 379 ciclos e 249 retires, 1,522. Multiciclo 835/249. Para fechar a evidência da competição, repetir em combinação final de RTL, mapa e firmware oficial, guardar log e waveform com reset, PC, instrução, retire, WB e x4. O TB oficial independente proposto na conversa ainda não tem saída confirmada nesta última etapa; não afirmar que a instância atual no ChipInventor já executou o firmware integral.
 
 Migração local: smoke do pacote passou ADDI, ADD, forwarding, LUI, SW, trap (132 ns com clock de teste). Integração local com ROM/RAM e máscara passou (RAM[0] 0000a50c, RAM[1] 000000a5, RAM[2] 00000023), finish 264 ns, demonstrando também load e MUL. Isso é teste de integração específico, não substitui o programa oficial. O tempo em ns do TB depende do clock arbitrário da simulação; o que mede arquitetura são ciclos e retire.
+
+## Evidências incorporadas em 18/12
+
+A pasta [validacao_historica](../resultados/validacao_historica/) contém os JSONs de directed, QEMU, reset, riscv-tests e auditoria, além de status.tsv (seis etapas com exit 0) e o manifesto RTL anterior à campanha. A conferência `sha256sum -c resultados/validacao_historica/rtl_before.sha256` aprovou os 23 arquivos do snapshot atual. Os JSONs preservam caminhos históricos do ambiente original; não são caminhos portáveis. Os logs completos continuam no arquivo de origem. O self-test Python foi reexecutado na consolidação e aprovou 60 programas, sem simulação RTL.

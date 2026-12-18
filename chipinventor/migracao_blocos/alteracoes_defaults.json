@@ -1,0 +1,36 @@
+{
+  "adder_subtractor": [
+    [
+      "parameter int BLOCK_WIDTH = `ADDER_BLOCK_WIDTH",
+      "parameter int BLOCK_WIDTH = 16"
+    ]
+  ],
+  "cla_block": [
+    [
+      "parameter int N = 4",
+      "parameter int N = 16"
+    ]
+  ],
+  "xicrc": [
+    [
+      "SWAP_OPERANDS=0",
+      "SWAP_OPERANDS=1"
+    ]
+  ],
+  "rv32im_core": [
+    [
+      "ENABLE_DIV=1",
+      "ENABLE_DIV=0"
+    ],
+    [
+      "CRC_SWAP_OPERANDS=0",
+      "CRC_SWAP_OPERANDS=1"
+    ]
+  ],
+  "championchip_system": [
+    [
+      "CRC_SWAP_OPERANDS=0",
+      "CRC_SWAP_OPERANDS=1"
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+instancia,tipo,porta,direcao_no_bloco,largura,fio,expressao_original,ligacao
+u_cu,control_unit,opcode,input,[6:0],u_cu__opcode,opcode,pipeline_control.u_cu__opcode -> u_cu.opcode
+u_cu,control_unit,funct3,input,[2:0],u_cu__funct3,funct3,pipeline_control.u_cu__funct3 -> u_cu.funct3
+u_cu,control_unit,funct7,input,[6:0],u_cu__funct7,funct7,pipeline_control.u_cu__funct7 -> u_cu.funct7
+u_cu,control_unit,branch,output,1 bit,u_cu__branch,id_branch,u_cu.branch -> pipeline_control.u_cu__branch
+u_cu,control_unit,mem_read,output,1 bit,u_cu__mem_read,id_mem_read,u_cu.mem_read -> pipeline_control.u_cu__mem_read
+u_cu,control_unit,wb_select,output,[2:0],u_cu__wb_select,id_wb_select,u_cu.wb_select -> pipeline_control.u_cu__wb_select
+u_cu,control_unit,alu_op,output,[3:0],u_cu__alu_op,id_alu_op,u_cu.alu_op -> pipeline_control.u_cu__alu_op
+u_cu,control_unit,mem_write,output,1 bit,u_cu__mem_write,id_mem_write,u_cu.mem_write -> pipeline_control.u_cu__mem_write
+u_cu,control_unit,alu_src,output,1 bit,u_cu__alu_src,id_alu_src,u_cu.alu_src -> pipeline_control.u_cu__alu_src
+u_cu,control_unit,reg_write,output,1 bit,u_cu__reg_write,id_reg_write,u_cu.reg_write -> pipeline_control.u_cu__reg_write
+u_cu,control_unit,jump,output,1 bit,u_cu__jump,id_jump,u_cu.jump -> pipeline_control.u_cu__jump
+u_cu,control_unit,jalr,output,1 bit,u_cu__jalr,id_jalr,u_cu.jalr -> pipeline_control.u_cu__jalr
+u_cu,control_unit,load_type,output,[2:0],u_cu__load_type,id_load_type,u_cu.load_type -> pipeline_control.u_cu__load_type
+u_cu,control_unit,store_type,output,[1:0],u_cu__store_type,id_store_type,u_cu.store_type -> pipeline_control.u_cu__store_type
+u_cu,control_unit,trap,output,1 bit,u_cu__trap,id_cu_trap,u_cu.trap -> pipeline_control.u_cu__trap
+u_imm_gen,imm_gen,instruction,input,[31:0],u_imm_gen__instruction,id_instr,pipeline_control.u_imm_gen__instruction -> u_imm_gen.instruction
+u_imm_gen,imm_gen,immediate,output,[31:0],u_imm_gen__immediate,id_imm,u_imm_gen.immediate -> pipeline_control.u_imm_gen__immediate
+u_pc_plus_four,pc_plus_4,current_pc,input,[31:0],u_pc_plus_four__current_pc,id_pc,pipeline_control.u_pc_plus_four__current_pc -> u_pc_plus_four.current_pc
+u_pc_plus_four,pc_plus_4,next_pc,output,[31:0],u_pc_plus_four__next_pc,id_pc4,u_pc_plus_four.next_pc -> pipeline_control.u_pc_plus_four__next_pc
+u_pc_plus_imm,pc_plus_imm,current_pc,input,[31:0],u_pc_plus_imm__current_pc,id_pc,pipeline_control.u_pc_plus_imm__current_pc -> u_pc_plus_imm.current_pc
+u_pc_plus_imm,pc_plus_imm,imm,input,[31:0],u_pc_plus_imm__imm,id_imm,pipeline_control.u_pc_plus_imm__imm -> u_pc_plus_imm.imm
+u_pc_plus_imm,pc_plus_imm,next_pc,output,[31:0],u_pc_plus_imm__next_pc,id_pcimm,u_pc_plus_imm.next_pc -> pipeline_control.u_pc_plus_imm__next_pc
+u_alu_src_mux,alu_src_mux,alu_src,input,1 bit,u_alu_src_mux__alu_src,alu_src,pipeline_control.u_alu_src_mux__alu_src -> u_alu_src_mux.alu_src
+u_alu_src_mux,alu_src_mux,register_data,input,[31:0],u_alu_src_mux__register_data,forward_b,pipeline_control.u_alu_src_mux__register_data -> u_alu_src_mux.register_data
+u_alu_src_mux,alu_src_mux,immediate,input,[31:0],u_alu_src_mux__immediate,immediate,pipeline_control.u_alu_src_mux__immediate -> u_alu_src_mux.immediate
+u_alu_src_mux,alu_src_mux,alu_b_input,output,[31:0],u_alu_src_mux__alu_b_input,alu_b_input,u_alu_src_mux.alu_b_input -> pipeline_control.u_alu_src_mux__alu_b_input
+u_alu,alu,ALUOP,input,[3:0],u_alu__ALUOP,alu_override?4'b1000:alu_op,pipeline_control.u_alu__ALUOP -> u_alu.ALUOP
+u_alu,alu,A,input,[31:0],u_alu__A,alu_override?correction_a:forward_a,pipeline_control.u_alu__A -> u_alu.A
+u_alu,alu,B,input,[31:0],u_alu__B,alu_override?correction_b:alu_b_input,pipeline_control.u_alu__B -> u_alu.B
+u_alu,alu,result,output,[31:0],u_alu__result,alu_result,u_alu.result -> pipeline_control.u_alu__result
+u_alu,alu,equal,output,1 bit,u_alu__equal,equal,u_alu.equal -> pipeline_control.u_alu__equal
+u_alu,alu,greater,output,1 bit,u_alu__greater,greater,u_alu.greater -> pipeline_control.u_alu__greater
+u_branch_control,branch_control,branch,input,1 bit,u_branch_control__branch,branch,pipeline_control.u_branch_control__branch -> u_branch_control.branch
+u_branch_control,branch_control,funct3,input,[2:0],u_branch_control__funct3,ex_funct3,pipeline_control.u_branch_control__funct3 -> u_branch_control.funct3
+u_branch_control,branch_control,greater,input,1 bit,u_branch_control__greater,greater,pipeline_control.u_branch_control__greater -> u_branch_control.greater
+u_branch_control,branch_control,equal,input,1 bit,u_branch_control__equal,equal,pipeline_control.u_branch_control__equal -> u_branch_control.equal
+u_branch_control,branch_control,branch_taken,output,1 bit,u_branch_control__branch_taken,branch_taken,u_branch_control.branch_taken -> pipeline_control.u_branch_control__branch_taken
+u_next_pc_logic,next_pc_logic,branch_taken,input,1 bit,u_next_pc_logic__branch_taken,branch_taken,pipeline_control.u_next_pc_logic__branch_taken -> u_next_pc_logic.branch_taken
+u_next_pc_logic,next_pc_logic,jump,input,1 bit,u_next_pc_logic__jump,jump,pipeline_control.u_next_pc_logic__jump -> u_next_pc_logic.jump
+u_next_pc_logic,next_pc_logic,jalr,input,1 bit,u_next_pc_logic__jalr,jalr,pipeline_control.u_next_pc_logic__jalr -> u_next_pc_logic.jalr
+u_next_pc_logic,next_pc_logic,pc_plus_4,input,[31:0],u_next_pc_logic__pc_plus_4,pc_plus_4,pipeline_control.u_next_pc_logic__pc_plus_4 -> u_next_pc_logic.pc_plus_4
+u_next_pc_logic,next_pc_logic,pc_plus_imm,input,[31:0],u_next_pc_logic__pc_plus_imm,pc_plus_imm,pipeline_control.u_next_pc_logic__pc_plus_imm -> u_next_pc_logic.pc_plus_imm
+u_next_pc_logic,next_pc_logic,alu_result,input,[31:0],u_next_pc_logic__alu_result,alu_result,pipeline_control.u_next_pc_logic__alu_result -> u_next_pc_logic.alu_result
+u_next_pc_logic,next_pc_logic,next_pc,output,[31:0],u_next_pc_logic__next_pc,next_pc,u_next_pc_logic.next_pc -> pipeline_control.u_next_pc_logic__next_pc
+u_store_unit,store_unit,offset,input,[1:0],u_store_unit__offset,address_low,pipeline_control.u_store_unit__offset -> u_store_unit.offset
+u_store_unit,store_unit,store_type,input,[1:0],u_store_unit__store_type,store_type,pipeline_control.u_store_unit__store_type -> u_store_unit.store_type
+u_store_unit,store_unit,store_data,input,[31:0],u_store_unit__store_data,forward_b,pipeline_control.u_store_unit__store_data -> u_store_unit.store_data
+u_store_unit,store_unit,byte_mask,output,[3:0],u_store_unit__byte_mask,ex_store_mask,u_store_unit.byte_mask -> pipeline_control.u_store_unit__byte_mask
+u_store_unit,store_unit,write_data,output,[31:0],u_store_unit__write_data,ex_store_data,u_store_unit.write_data -> pipeline_control.u_store_unit__write_data
+u_store_unit,store_unit,access_is_invalid,output,1 bit,u_store_unit__access_is_invalid,store_invalid,u_store_unit.access_is_invalid -> pipeline_control.u_store_unit__access_is_invalid
+u_load_check,load_unit,offset,input,[1:0],u_load_check__offset,address_low,pipeline_control.u_load_check__offset -> u_load_check.offset
+u_load_check,load_unit,memory_data,input,[31:0],u_load_check__memory_data,32'b0,pipeline_control.u_load_check__memory_data -> u_load_check.memory_data
+u_load_check,load_unit,load_type,input,[2:0],u_load_check__load_type,load_type,pipeline_control.u_load_check__load_type -> u_load_check.load_type
+u_load_check,load_unit,load_data,output,[31:0],u_load_check__load_data,unused_load,u_load_check.load_data -> pipeline_control.u_load_check__load_data
+u_load_check,load_unit,access_is_invalid,output,1 bit,u_load_check__access_is_invalid,load_invalid,u_load_check.access_is_invalid -> pipeline_control.u_load_check__access_is_invalid
+u_writeback_mux,writeback_mux,wb_select,input,[2:0],u_writeback_mux__wb_select,wb_select,pipeline_control.u_writeback_mux__wb_select -> u_writeback_mux.wb_select
+u_writeback_mux,writeback_mux,alu_result,input,[31:0],u_writeback_mux__alu_result,alu_result,pipeline_control.u_writeback_mux__alu_result -> u_writeback_mux.alu_result
+u_writeback_mux,writeback_mux,immediate,input,[31:0],u_writeback_mux__immediate,immediate,pipeline_control.u_writeback_mux__immediate -> u_writeback_mux.immediate
+u_writeback_mux,writeback_mux,pc_plus_4,input,[31:0],u_writeback_mux__pc_plus_4,pc_plus_4,pipeline_control.u_writeback_mux__pc_plus_4 -> u_writeback_mux.pc_plus_4
+u_writeback_mux,writeback_mux,pc_plus_imm,input,[31:0],u_writeback_mux__pc_plus_imm,pc_plus_imm,pipeline_control.u_writeback_mux__pc_plus_imm -> u_writeback_mux.pc_plus_imm
+u_writeback_mux,writeback_mux,load_data,input,[31:0],u_writeback_mux__load_data,32'b0,pipeline_control.u_writeback_mux__load_data -> u_writeback_mux.load_data
+u_writeback_mux,writeback_mux,rd_input_data,output,[31:0],u_writeback_mux__rd_input_data,normal_result,u_writeback_mux.rd_input_data -> pipeline_control.u_writeback_mux__rd_input_data
+u_crc,xicrc,operand_a,input,[31:0],u_crc__operand_a,forward_a,pipeline_control.u_crc__operand_a -> u_crc.operand_a
+u_crc,xicrc,operand_b,input,[31:0],u_crc__operand_b,forward_b,pipeline_control.u_crc__operand_b -> u_crc.operand_b
+u_crc,xicrc,size,input,[1:0],u_crc__size,ex_instr[13:12],pipeline_control.u_crc__size -> u_crc.size
+u_crc,xicrc,result,output,[31:0],u_crc__result,crc_result,u_crc.result -> pipeline_control.u_crc__result
+u_load_unit,load_unit,offset,input,[1:0],u_load_unit__offset,mem_address[1:0],pipeline_control.u_load_unit__offset -> u_load_unit.offset
+u_load_unit,load_unit,memory_data,input,[31:0],u_load_unit__memory_data,dmem_resp_data,pipeline_control.u_load_unit__memory_data -> u_load_unit.memory_data
+u_load_unit,load_unit,load_type,input,[2:0],u_load_unit__load_type,mem_instr[14:12],pipeline_control.u_load_unit__load_type -> u_load_unit.load_type
+u_load_unit,load_unit,load_data,output,[31:0],u_load_unit__load_data,mem_load_data,u_load_unit.load_data -> pipeline_control.u_load_unit__load_data
+u_load_unit,load_unit,access_is_invalid,output,1 bit,u_load_unit__access_is_invalid,unused_invalid,u_load_unit.access_is_invalid -> pipeline_control.u_load_unit__access_is_invalid
+u_m_extension,rv32im_m_extension,clk,input,1 bit,u_m_extension__clk,clk,pipeline_control.u_m_extension__clk -> u_m_extension.clk
+u_m_extension,rv32im_m_extension,rst,input,1 bit,u_m_extension__rst,rst,pipeline_control.u_m_extension__rst -> u_m_extension.rst
+u_m_extension,rv32im_m_extension,start,input,1 bit,u_m_extension__start,m_start,pipeline_control.u_m_extension__start -> u_m_extension.start
+u_m_extension,rv32im_m_extension,funct3,input,[2:0],u_m_extension__funct3,"ENABLE_DIV?ex_funct3:{1'b0,ex_funct3[1:0]}",pipeline_control.u_m_extension__funct3 -> u_m_extension.funct3
+u_m_extension,rv32im_m_extension,operand_a,input,[31:0],u_m_extension__operand_a,forward_a,pipeline_control.u_m_extension__operand_a -> u_m_extension.operand_a
+u_m_extension,rv32im_m_extension,operand_b,input,[31:0],u_m_extension__operand_b,forward_b,pipeline_control.u_m_extension__operand_b -> u_m_extension.operand_b
+u_m_extension,rv32im_m_extension,alu_result,input,[31:0],u_m_extension__alu_result,alu_result,pipeline_control.u_m_extension__alu_result -> u_m_extension.alu_result
+u_m_extension,rv32im_m_extension,busy,output,1 bit,u_m_extension__busy,m_busy,u_m_extension.busy -> pipeline_control.u_m_extension__busy
+u_m_extension,rv32im_m_extension,done,output,1 bit,u_m_extension__done,m_done,u_m_extension.done -> pipeline_control.u_m_extension__done
+u_m_extension,rv32im_m_extension,result,output,[31:0],u_m_extension__result,m_result,u_m_extension.result -> pipeline_control.u_m_extension__result
+u_m_extension,rv32im_m_extension,alu_override,output,1 bit,u_m_extension__alu_override,alu_override,u_m_extension.alu_override -> pipeline_control.u_m_extension__alu_override
+u_m_extension,rv32im_m_extension,correction_a,output,[31:0],u_m_extension__correction_a,correction_a,u_m_extension.correction_a -> pipeline_control.u_m_extension__correction_a
+u_m_extension,rv32im_m_extension,correction_b,output,[31:0],u_m_extension__correction_b,correction_b,u_m_extension.correction_b -> pipeline_control.u_m_extension__correction_b
+u_rf,register_file,clk,input,1 bit,u_rf__clk,clk,pipeline_control.u_rf__clk -> u_rf.clk
+u_rf,register_file,write_enable,input,1 bit,u_rf__write_enable,retire&&wb_regwrite,pipeline_control.u_rf__write_enable -> u_rf.write_enable
+u_rf,register_file,rs1,input,[4:0],u_rf__rs1,id_rs1,pipeline_control.u_rf__rs1 -> u_rf.rs1
+u_rf,register_file,rs2,input,[4:0],u_rf__rs2,id_rs2,pipeline_control.u_rf__rs2 -> u_rf.rs2
+u_rf,register_file,rd,input,[4:0],u_rf__rd,wb_instr[11:7],pipeline_control.u_rf__rd -> u_rf.rd
+u_rf,register_file,write_data,input,[31:0],u_rf__write_data,wb_result,pipeline_control.u_rf__write_data -> u_rf.write_data
+u_rf,register_file,rs1_data,output,[31:0],u_rf__rs1_data,rs1_data,u_rf.rs1_data -> pipeline_control.u_rf__rs1_data
+u_rf,register_file,rs2_data,output,[31:0],u_rf__rs2_data,rs2_data,u_rf.rs2_data -> pipeline_control.u_rf__rs2_data

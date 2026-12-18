@@ -1,83 +1,92 @@
-# ChampionCHIP — Processador RISC-V de 32 bits
+# ChampionCHIP-RV32
 
-**RV32I + Zmmul + Xicrc · pipeline escalar · arquitetura aritmética otimizada · Sky130**
+**Um processador RISC-V de 32 bits, da arquitetura monociclo à implementação ASIC de um pipeline de cinco estágios.**
 
-Repositório técnico de trabalho da equipe da Fase 2. Consolida o RTL congelado, a documentação em português, os experimentos, scripts de verificação e evidências de implementação física disponíveis em 17/12/2026. É uma base de colaboração e revisão, não a submissão definitiva nem uma declaração de chip pronto para fabricação.
+`RV32I + Zmmul + Xicrc` · `CLA16` · `SKY130` · `Verilog/SystemVerilog`
 
-## O projeto
+Projeto de desenvolvimento para a Fase 2 da ChampionCHIP eXperience. Esta é a base de trabalho da equipe, atualizada em 18/12/2026, e não uma submissão final ou um chip já fabricado.
 
-O núcleo implementa uma arquitetura in-order de cinco estágios, com forwarding, detecção de hazards, fila de busca de instruções, interface de memória ready/valid, multiplicação inteira iterativa e CRC16. O objetivo é equilibrar funcionalidade, área e desempenho, selecionando arquiteturas por meio de experimentos quantitativos e preservando a correção funcional. A configuração da competição desabilita divisão; o perfil RV32IM adicional é experimental.
+## O que estamos construindo?
+
+O processador busca instruções na memória, interpreta o que cada uma pede, realiza cálculos e acessos a dados e atualiza seus registradores. A proposta é executar o conjunto de instruções da competição com uma arquitetura modular, eficiente em área e capaz de sobrepor a execução de várias instruções. Em vez de escolher circuitos apenas pela teoria, comparamos alternativas de multiplicação, somadores, controle e organização do pipeline por simulação e síntese.
+
+O ponto de partida é o [RV32I monociclo de Lucas Nogueira-Maluly](https://github.com/lucasnogueiramaluly/rv32i-single-cycle/tree/b21040846b542555501a7941a13a327d52b9812e), desenvolvido anteriormente como projeto pessoal. A versão atual acrescenta multiplicação, CRC, interfaces de memória com handshake, pipeline, forwarding e tratamento de hazards. A divisão inteira existe como perfil experimental, mas está desabilitada no perfil da competição. Veja a [origem e evolução](docs/historico/origem.md).
+
+## Arquitetura em uma imagem
 
 ```mermaid
 flowchart LR
- IF[Busca / PC] --> ID[Decode / registradores]
- ID --> EX[ALU / MUL / CRC]
- EX --> MEM[Memória / LSU]
- MEM --> WB[Writeback / retire]
- WB --> ID
- MEM -. forwarding .-> EX
- WB -. forwarding .-> EX
- EX -. redirect .-> IF
+  ROM[Memória de instruções] --> IF[IF: busca e fila]
+  IF --> ID[ID: decode e RF]
+  ID --> EX[EX: ALU, MUL, CRC]
+  EX --> MEM[MEM: acesso a dados]
+  MEM --> WB[WB: escrita e retire]
+  MEM <--> RAM[Memória de dados]
+  WB --> ID
+  MEM -. forwarding .-> EX
+  WB -. forwarding .-> EX
+  EX -. redirect / flush .-> IF
 ```
 
-## Resultados principais
+O pipeline é como uma linha de produção: enquanto uma instrução calcula um resultado, outra pode ser decodificada e uma terceira buscada. Dependências, desvios e esperas de memória exigem controle para preservar a ordem e a correção. O [guia didático do pipeline](docs/pipeline.md) explica isso com exemplos e sinais do nosso RTL; o [inventário arquitetural](docs/arquitetura.md) detalha interfaces e módulos. O diagrama acima é conceitual, não uma captura da plataforma.
 
-| Métrica | Resultado recuperado |
-|---|---:|
-| Ciclos do firmware histórico | 835 → 379 |
-| CPI (249 instruções) | 3,353 → 1,522 |
-| Ganho no mesmo clock | 2,203× |
-| Exploração de multiplicadores | 25 + 77 + 39 configurações aprovadas, com referências repetidas |
-| Referência Wallace CSA (Nangate45, isolada) | 3,810 kGE / 0,722 ns |
-| CLA-16 integrado (Sky130, pré-layout) | 102.590,8928 µm² / 5,31712 ns |
-| Diferencial profundo | 1.210/1.210 |
-| Comparações de instruções, campanhas somadas | 4.586.109, dois perfis |
-| riscv-tests | 88/88, dois perfis |
-| QEMU | 100/100, dois perfis |
-| Cloud 80 MHz / 30% | fluxo completo, DRC e LVS sem erros |
-| Pior WNS setup cloud | −3,67 ns (não fechado) |
-
-**Atenção:** os ~188 MHz estimados a partir da STA pré-layout não são uma frequência validada pós-layout. O resultado de 80 MHz atende setup/hold Typical, mas há violações em Slowest e de fanout/antena. Os números de validação são históricos, não novos testes realizados neste pacote.
-
-## Documentação em português
-
-| Capítulo | Conteúdo |
+| Característica | Candidata da competição |
 |---|---|
-| [Arquitetura e módulos](docs/arquitetura.md) | Datapath, pipeline, interfaces, memória, inventário RTL |
-| [ISA e codificações](docs/isa.md) | Instruções, formatos, particularidades do perfil |
-| [Estudo do multiplicador](docs/experimentos/multiplicador.md) | Radix-256, Wallace/Dadda, CSA, Booth, seleção e resultados |
-| [Estudo do somador](docs/experimentos/somador.md) | CLA parametrizado, equações e sweep 1–32 bits |
-| [Evolução microarquitetural](docs/evolucao_microarquitetural.md) | Experimentos e ganhos de CPI/área/atraso |
-| [Verificação](docs/verificacao.md) | Modelo independente, directed, QEMU, SAT e firmware |
-| [Implementação física](docs/implementacao_fisica.md) | OpenLane/Sky130, runs, STA e última atualização |
-| [ChipInventor](docs/chipinventor.md) | Importação modular e fluxo físico separado |
-| [Reprodução](docs/reproducao.md) | Ferramentas, comandos e limites |
-| [Equipe](docs/equipe.md) | Frentes para colaborar e próximos passos |
-| [Entrega](docs/entrega.md) | Requisitos e roteiro de relatório/vídeo |
-| [Rastreabilidade](docs/rastreabilidade.md) | Fontes, versões e limitações |
-| [Dossiê histórico integral](docs/historico/dossie_2026-12-17.md) | Registro detalhado anterior à última run |
+| Organização | Escalar, in-order, cinco estágios, fila de fetch de três entradas |
+| Aritmética | CLA de 16 bits, shifter combinatório, comparador, multiplicador iterativo carry-save |
+| Multiplicação | Quatro passos aritméticos de 8 bits; ciclos adicionais de controle/correção |
+| CRC | CRC16 para dados de 8, 16 ou 32 bits |
+| Memória | Interfaces ready/valid, ROM e SRAM comportamentais na simulação |
+| Configuração | `ADDER_BLOCK_WIDTH=16`, `ENABLE_DIV=0`, `CRC_SWAP_OPERANDS=1`, `FORWARD=1` |
 
-## Estrutura
+## O que já conseguimos
+
+| Indicador | Resultado histórico |
+|---|---:|
+| Testes do monociclo original | 55/55 |
+| Ciclos do programa de referência | 835 → 379 (249 instruções) |
+| CPI | 3,353 → 1,522 |
+| Ganho de execução no mesmo clock | 2,20× |
+| Ganho estimado incluindo atraso pré-layout | 2,68× |
+| Configurações de multiplicador avaliadas | 25 + 77 + 39, incluindo referências repetidas |
+| Comparações de instruções acumuladas | 4.586.109, dois perfis |
+| Equivalência RTL × elaborado | 8.809/8.809, resultado histórico relatado |
+| ChipInventor 80 MHz / 35% e 30% | Fluxos completos, DRC/LVS sem erros |
+
+A área lógica pré-layout do CLA16 foi 102.591 µm², com atraso de 5,317 ns. A frequência derivada de ~188 MHz é uma estimativa pré-layout, **não** frequência garantida do chip roteado. Os layouts cloud têm violações de setup no corner lento e de antena/fanout. O core físico não inclui macros de memória. Veja [resultados físicos](docs/implementacao_fisica.md) e [verificação](docs/verificacao.md) para metodologia, evidências e limitações.
+
+## Comece aqui
+
+| Quero... | Leia |
+|---|---|
+| Ajudar a equipe hoje | [COMECE AQUI](docs/COMECE_AQUI.md) |
+| Entender pipeline e forwarding | [Pipeline passo a passo](docs/pipeline.md) |
+| Entender os blocos e a ISA | [Arquitetura](docs/arquitetura.md) · [ISA](docs/isa.md) |
+| Explicar por que escolhemos os circuitos | [Multiplicação](docs/experimentos/multiplicador.md) · [Somador](docs/experimentos/somador.md) · [Evolução](docs/evolucao_microarquitetural.md) |
+| Entender Yosys, ABC e layout | [Método de síntese](docs/sintese_metodo.md) · [Resultados físicos](docs/implementacao_fisica.md) |
+| Simular ou verificar | [Verificação](docs/verificacao.md) · [Reprodução](docs/reproducao.md) |
+| Montar no ChipInventor | [Migração](docs/chipinventor.md) · [Blocos nativos](docs/migracao_blocos_nativos.md) |
+| Fazer o relatório e vídeo | [Entrega](docs/entrega.md) · [Roteiro](docs/roteiro_video.md) |
+| Investigar a história | [Rastreabilidade](docs/rastreabilidade.md) · [Dossiê](docs/historico/dossie_2026-12-17.md) · [Changelog](CHANGELOG.md) |
+
+## Código e reprodução
 
 ```text
-experiments/pipeline_cla16/rtl/  RTL original (23 arquivos)
-experiments/referencia/          Scripts de experimentos históricos
-verification/                   Scripts de validação preservados
-chipinventor/                   Top de referência, template e config de exemplo
-scripts/                        Preparação local da migração
-resultados/                     CSVs, hashes e evidências selecionadas
-docs/                          Documentação técnica e organização da equipe
+experiments/pipeline_cla16/rtl/   fonte de referência congelada (23 arquivos)
+experiments/referencia/           scripts históricos de STA e formal
+verification/                    campanhas funcionais
+chipinventor/                    top elaborado de referência, templates e migração
+resultados/                      CSVs, hashes e relatórios selecionados
+docs/                            guias, experimentos e histórico
+scripts/                         preparação e automação
 ```
 
-## Primeiro teste
+Na raiz, `sha256sum -c resultados/rtl.sha256` verifica a integridade do RTL. `python3 verification/rv32i_deep_verify.py --selftest` testa o modelo Python; não simula o hardware. Para executar o RTL, veja as dependências e comandos em [reprodução](docs/reproducao.md). Não compile simultaneamente as variantes da migração.
 
-```bash
-sha256sum -c resultados/rtl.sha256
-python3 verification/rv32i_deep_verify.py --selftest
-```
+## Situação e próximos passos
 
-Consulte [reprodução](docs/reproducao.md) para simular o RTL e gerar o pacote ChipInventor. Não há GDS final nem gate-level netlist da run cloud neste snapshot: precisam ser preservados separadamente. A plataforma está bloqueada por limite de síntese/armazenamento; o trabalho em documentação e revisão pode continuar.
+O RTL de referência está congelado; a montagem visual foi preparada, mas não validada. Prioridade: recuperar acesso ao ChipInventor, testar os blocos, integrar o firmware oficial na plataforma, preservar GDS/netlist/config da mesma run e concluir a documentação exigida. Não é necessário iniciar outra otimização arquitetural agora. A [lista de entrega](docs/entrega.md) e o [guia de contribuição](CONTRIBUTING.md) orientam a divisão do trabalho.
 
-## Créditos e uso
+## Créditos e compartilhamento
 
-Base técnica de Lucas Nogueira-Maluly, com contribuições a revisar e registrar junto à equipe. O comparador possui antecedente de atividade com Bruno Henrique Ribeiro; houve assistência de IA em desenvolvimento, scripts e análise. Referências de firmware e testes externos constam na documentação. Não se atribui autoria exclusiva ou licença nova ao material. Uso interno da equipe até revisão das regras da competição e autorização de publicação.
+Base técnica: Lucas Nogueira-Maluly. O comparador de um bit tem antecedente em atividade de Sistemas Digitais com Bruno Henrique Ribeiro. Ferramentas de IA auxiliaram código, infraestrutura, automação, documentação e análise; contribuições da equipe devem ser registradas conforme realizadas. Uso interno até revisão das regras e licenças; nenhuma licença nova é concedida por este pacote. O projeto original permanece separado e inalterado.

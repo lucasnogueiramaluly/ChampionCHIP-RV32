@@ -1,0 +1,21 @@
+porta,direcao,largura,ligacao
+clk,input,1 bit,top.clk <-> u_pipeline.clk
+rst,input,1 bit,top.rst <-> u_pipeline.rst
+imem_req_valid,output,1 bit,top.imem_req_valid <-> u_pipeline.imem_req_valid
+imem_req_ready,input,1 bit,top.imem_req_ready <-> u_pipeline.imem_req_ready
+imem_req_addr,output,[29:0],top.imem_req_addr <-> u_pipeline.imem_req_addr
+imem_resp_valid,input,1 bit,top.imem_resp_valid <-> u_pipeline.imem_resp_valid
+imem_resp_ready,output,1 bit,top.imem_resp_ready <-> u_pipeline.imem_resp_ready
+imem_resp_data,input,[31:0],top.imem_resp_data <-> u_pipeline.imem_resp_data
+imem_resp_error,input,1 bit,top.imem_resp_error <-> u_pipeline.imem_resp_error
+dmem_req_valid,output,1 bit,top.dmem_req_valid <-> u_pipeline.dmem_req_valid
+dmem_req_ready,input,1 bit,top.dmem_req_ready <-> u_pipeline.dmem_req_ready
+dmem_req_addr,output,[29:0],top.dmem_req_addr <-> u_pipeline.dmem_req_addr
+dmem_req_write,output,1 bit,top.dmem_req_write <-> u_pipeline.dmem_req_write
+dmem_req_wdata,output,[31:0],top.dmem_req_wdata <-> u_pipeline.dmem_req_wdata
+dmem_req_mask,output,[3:0],top.dmem_req_mask <-> u_pipeline.dmem_req_mask
+dmem_resp_valid,input,1 bit,top.dmem_resp_valid <-> u_pipeline.dmem_resp_valid
+dmem_resp_ready,output,1 bit,top.dmem_resp_ready <-> u_pipeline.dmem_resp_ready
+dmem_resp_data,input,[31:0],top.dmem_resp_data <-> u_pipeline.dmem_resp_data
+dmem_resp_error,input,1 bit,top.dmem_resp_error <-> u_pipeline.dmem_resp_error
+trap,output,1 bit,top.trap <-> u_pipeline.trap

@@ -1,0 +1,30 @@
+ordem,modulo,arquivo_original,dependencias,escopo,portas,linhas,codigo
+1,alu_src_mux,alu_src_mux.sv,,core,4,12,blocos/alu_src_mux.sv
+2,cla_block,adder_subtractor.v,,core,5,43,blocos/cla_block.sv
+3,adder_subtractor,adder_subtractor.v,cla_block,core,5,39,blocos/adder_subtractor.sv
+4,barrel_shifter,barrel_shifter.v,,core,5,19,blocos/barrel_shifter.sv
+5,agtb,magnitude_comparator.v,,core,6,16,blocos/agtb.sv
+6,mag_comparator,magnitude_comparator.v,agtb,core,5,44,blocos/mag_comparator.sv
+7,alu,alu.v,adder_subtractor; barrel_shifter; mag_comparator,core,6,65,blocos/alu.sv
+8,control_unit,control_unit.sv,,core,15,91,blocos/control_unit.sv
+9,imm_gen,imm_gen.sv,,core,2,53,blocos/imm_gen.sv
+10,pc_plus_4,pc_plus_4.sv,adder_subtractor,core,2,17,blocos/pc_plus_4.sv
+11,pc_plus_imm,pc_plus_imm.sv,adder_subtractor,core,3,18,blocos/pc_plus_imm.sv
+12,branch_control,branch_control.sv,,core,5,28,blocos/branch_control.sv
+13,next_pc_logic,next_pc_logic.sv,,core,7,29,blocos/next_pc_logic.sv
+14,store_unit,store_unit.sv,,core,6,77,blocos/store_unit.sv
+15,load_unit,load_unit.sv,,core,5,69,blocos/load_unit.sv
+16,writeback_mux,writeback_mux.sv,,core,7,3,blocos/writeback_mux.sv
+17,xicrc,xicrc.sv,,core,4,41,blocos/xicrc.sv
+18,csa_step,muldiv.sv,,core,9,891,blocos/csa_step.sv
+19,muldiv,muldiv.sv,csa_step,core,11,151,blocos/muldiv.sv
+20,rv32im_m_extension,rv32im_m_extension.sv,muldiv,core,13,40,blocos/rv32im_m_extension.sv
+21,register_file,register_file.sv,,core,8,9,blocos/register_file.sv
+22,rv32im_core,rv32im_core.sv,control_unit; imm_gen; pc_plus_4; pc_plus_imm; alu_src_mux; alu; branch_control; next_pc_logic; store_unit; load_unit; writeback_mux; xicrc; rv32im_m_extension; register_file,core,20,320,blocos/rv32im_core.sv
+23,champion_rom,champion_memory.sv,,sistema_simulacao,4,10,blocos/champion_rom.sv
+24,champion_ram,champion_memory.sv,,sistema_simulacao,7,13,blocos/champion_ram.sv
+25,champion_memory_map,champion_memory.sv,champion_rom; champion_ram,sistema_simulacao,19,55,blocos/champion_memory_map.sv
+26,championchip_system,championchip_system.sv,rv32im_core; champion_memory_map,sistema_simulacao,3,22,blocos/championchip_system.sv
+27,four_bit_adder,adder_subtractor.v,,legado_nao_instanciado,5,27,blocos/four_bit_adder.sv
+28,program_counter,program_counter.sv,,legado_nao_instanciado,4,16,blocos/program_counter.sv
+29,rv32im_multicycle_control,rv32im_multicycle_control.sv,,legado_nao_instanciado,29,66,blocos/rv32im_multicycle_control.sv

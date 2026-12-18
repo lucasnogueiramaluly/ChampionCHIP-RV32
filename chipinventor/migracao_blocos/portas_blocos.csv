@@ -1,0 +1,225 @@
+modulo,porta,direcao,largura
+alu_src_mux,alu_src,input,1 bit
+alu_src_mux,register_data,input,[31:0]
+alu_src_mux,immediate,input,[31:0]
+alu_src_mux,alu_b_input,output,[31:0]
+cla_block,A,input,[N-1:0]
+cla_block,B,input,[N-1:0]
+cla_block,cin,input,1 bit
+cla_block,Sum,output,[N-1:0]
+cla_block,cout,output,1 bit
+adder_subtractor,sub,input,1 bit
+adder_subtractor,A,input,[WIDTH-1:0]
+adder_subtractor,B,input,[WIDTH-1:0]
+adder_subtractor,result,output,[WIDTH-1:0]
+adder_subtractor,cout,output,1 bit
+barrel_shifter,data,input,[31:0]
+barrel_shifter,right,input,1 bit
+barrel_shifter,sig,input,1 bit
+barrel_shifter,offset,input,[4:0]
+barrel_shifter,shifted,output,[31:0]
+agtb,AGTBI,input,1 bit
+agtb,AEQBI,input,1 bit
+agtb,A,input,1 bit
+agtb,B,input,1 bit
+agtb,AGTBO,output,1 bit
+agtb,AEQBO,output,1 bit
+mag_comparator,sig,input,1 bit
+mag_comparator,A,input,[WIDTH-1:0]
+mag_comparator,B,input,[WIDTH-1:0]
+mag_comparator,AGTBO,output,1 bit
+mag_comparator,AEQBO,output,1 bit
+alu,ALUOP,input,[3:0]
+alu,A,input,[31:0]
+alu,B,input,[31:0]
+alu,result,output,[31:0]
+alu,equal,output,1 bit
+alu,greater,output,1 bit
+control_unit,opcode,input,[6:0]
+control_unit,funct3,input,[2:0]
+control_unit,funct7,input,[6:0]
+control_unit,branch,output,1 bit
+control_unit,mem_read,output,1 bit
+control_unit,wb_select,output,[2:0]
+control_unit,alu_op,output,[3:0]
+control_unit,mem_write,output,1 bit
+control_unit,alu_src,output,1 bit
+control_unit,reg_write,output,1 bit
+control_unit,jump,output,1 bit
+control_unit,jalr,output,1 bit
+control_unit,load_type,output,[2:0]
+control_unit,store_type,output,[1:0]
+control_unit,trap,output,1 bit
+imm_gen,instruction,input,[31:0]
+imm_gen,immediate,output,[31:0]
+pc_plus_4,current_pc,input,[31:0]
+pc_plus_4,next_pc,output,[31:0]
+pc_plus_imm,current_pc,input,[31:0]
+pc_plus_imm,imm,input,[31:0]
+pc_plus_imm,next_pc,output,[31:0]
+branch_control,branch,input,1 bit
+branch_control,funct3,input,[2:0]
+branch_control,greater,input,1 bit
+branch_control,equal,input,1 bit
+branch_control,branch_taken,output,1 bit
+next_pc_logic,branch_taken,input,1 bit
+next_pc_logic,jump,input,1 bit
+next_pc_logic,jalr,input,1 bit
+next_pc_logic,pc_plus_4,input,[31:0]
+next_pc_logic,pc_plus_imm,input,[31:0]
+next_pc_logic,alu_result,input,[31:0]
+next_pc_logic,next_pc,output,[31:0]
+store_unit,offset,input,[1:0]
+store_unit,store_type,input,[1:0]
+store_unit,store_data,input,[31:0]
+store_unit,byte_mask,output,[3:0]
+store_unit,write_data,output,[31:0]
+store_unit,access_is_invalid,output,1 bit
+load_unit,offset,input,[1:0]
+load_unit,memory_data,input,[31:0]
+load_unit,load_type,input,[2:0]
+load_unit,load_data,output,[31:0]
+load_unit,access_is_invalid,output,1 bit
+writeback_mux,wb_select,input,[2:0]
+writeback_mux,alu_result,input,[31:0]
+writeback_mux,immediate,input,[31:0]
+writeback_mux,pc_plus_4,input,[31:0]
+writeback_mux,pc_plus_imm,input,[31:0]
+writeback_mux,load_data,input,[31:0]
+writeback_mux,rd_input_data,output,[31:0]
+xicrc,operand_a,input,[31:0]
+xicrc,operand_b,input,[31:0]
+xicrc,size,input,[1:0]
+xicrc,result,output,[31:0]
+csa_step,a,input,[31:0]
+csa_step,s,input,[31:0]
+csa_step,c,input,[31:0]
+csa_step,carry,input,1 bit
+csa_step,digit,input,[7:0]
+csa_step,ns,output,[31:0]
+csa_step,nc,output,[31:0]
+csa_step,ncarry,output,1 bit
+csa_step,low,output,[7:0]
+muldiv,clk,input,1 bit
+muldiv,rst,input,1 bit
+muldiv,start,input,1 bit
+muldiv,divide,input,1 bit
+muldiv,signed_mode,input,1 bit
+muldiv,remainder_mode,input,1 bit
+muldiv,operand_a,input,[31:0]
+muldiv,operand_b,input,[31:0]
+muldiv,busy,output,1 bit
+muldiv,done,output,1 bit
+muldiv,product,output,[63:0]
+rv32im_m_extension,clk,input,1 bit
+rv32im_m_extension,rst,input,1 bit
+rv32im_m_extension,start,input,1 bit
+rv32im_m_extension,funct3,input,[2:0]
+rv32im_m_extension,operand_a,input,[31:0]
+rv32im_m_extension,operand_b,input,[31:0]
+rv32im_m_extension,alu_result,input,[31:0]
+rv32im_m_extension,busy,output,1 bit
+rv32im_m_extension,done,output,1 bit
+rv32im_m_extension,result,output,[31:0]
+rv32im_m_extension,alu_override,output,1 bit
+rv32im_m_extension,correction_a,output,[31:0]
+rv32im_m_extension,correction_b,output,[31:0]
+register_file,clk,input,1 bit
+register_file,write_enable,input,1 bit
+register_file,rs1,input,[4:0]
+register_file,rs2,input,[4:0]
+register_file,rd,input,[4:0]
+register_file,write_data,input,[31:0]
+register_file,rs1_data,output,[31:0]
+register_file,rs2_data,output,[31:0]
+rv32im_core,clk,input,1 bit
+rv32im_core,rst,input,1 bit
+rv32im_core,imem_req_valid,output,1 bit
+rv32im_core,imem_req_ready,input,1 bit
+rv32im_core,imem_req_addr,output,[29:0]
+rv32im_core,imem_resp_valid,input,1 bit
+rv32im_core,imem_resp_ready,output,1 bit
+rv32im_core,imem_resp_data,input,[31:0]
+rv32im_core,imem_resp_error,input,1 bit
+rv32im_core,dmem_req_valid,output,1 bit
+rv32im_core,dmem_req_ready,input,1 bit
+rv32im_core,dmem_req_addr,output,[29:0]
+rv32im_core,dmem_req_write,output,1 bit
+rv32im_core,dmem_req_wdata,output,[31:0]
+rv32im_core,dmem_req_mask,output,[3:0]
+rv32im_core,dmem_resp_valid,input,1 bit
+rv32im_core,dmem_resp_ready,output,1 bit
+rv32im_core,dmem_resp_data,input,[31:0]
+rv32im_core,dmem_resp_error,input,1 bit
+rv32im_core,trap,output,1 bit
+champion_rom,clk,input,1 bit
+champion_rom,en,input,1 bit
+champion_rom,word_address,input,[29:0]
+champion_rom,data,output,[31:0]
+champion_ram,clk,input,1 bit
+champion_ram,en,input,1 bit
+champion_ram,we,input,1 bit
+champion_ram,word_address,input,[29:0]
+champion_ram,write_data,input,[31:0]
+champion_ram,byte_mask,input,[3:0]
+champion_ram,read_data,output,[31:0]
+champion_memory_map,clk,input,1 bit
+champion_memory_map,rst,input,1 bit
+champion_memory_map,imem_req_valid,input,1 bit
+champion_memory_map,imem_req_ready,output,1 bit
+champion_memory_map,imem_req_addr,input,[29:0]
+champion_memory_map,imem_resp_valid,output,1 bit
+champion_memory_map,imem_resp_ready,input,1 bit
+champion_memory_map,imem_resp_data,output,[31:0]
+champion_memory_map,imem_resp_error,output,1 bit
+champion_memory_map,dmem_req_valid,input,1 bit
+champion_memory_map,dmem_req_ready,output,1 bit
+champion_memory_map,dmem_req_addr,input,[29:0]
+champion_memory_map,dmem_req_write,input,1 bit
+champion_memory_map,dmem_req_wdata,input,[31:0]
+champion_memory_map,dmem_req_mask,input,[3:0]
+champion_memory_map,dmem_resp_valid,output,1 bit
+champion_memory_map,dmem_resp_ready,input,1 bit
+champion_memory_map,dmem_resp_data,output,[31:0]
+champion_memory_map,dmem_resp_error,output,1 bit
+championchip_system,clk_i,input,1 bit
+championchip_system,rst_i,input,1 bit
+championchip_system,trap_o,output,1 bit
+four_bit_adder,A,input,[3:0]
+four_bit_adder,B,input,[3:0]
+four_bit_adder,cin,input,1 bit
+four_bit_adder,Sum,output,[3:0]
+four_bit_adder,cout,output,1 bit
+program_counter,clk,input,1 bit
+program_counter,rst,input,1 bit
+program_counter,next_pc,input,[31:0]
+program_counter,pc,output,[31:0]
+rv32im_multicycle_control,clk,input,1 bit
+rv32im_multicycle_control,rst,input,1 bit
+rv32im_multicycle_control,instruction,input,[31:0]
+rv32im_multicycle_control,pc_aligned,input,1 bit
+rv32im_multicycle_control,mem_read,input,1 bit
+rv32im_multicycle_control,mem_write,input,1 bit
+rv32im_multicycle_control,cu_trap,input,1 bit
+rv32im_multicycle_control,load_invalid,input,1 bit
+rv32im_multicycle_control,store_invalid,input,1 bit
+rv32im_multicycle_control,target_invalid,input,1 bit
+rv32im_multicycle_control,imem_req_ready,input,1 bit
+rv32im_multicycle_control,imem_resp_valid,input,1 bit
+rv32im_multicycle_control,imem_resp_error,input,1 bit
+rv32im_multicycle_control,dmem_req_ready,input,1 bit
+rv32im_multicycle_control,dmem_resp_valid,input,1 bit
+rv32im_multicycle_control,dmem_resp_error,input,1 bit
+rv32im_multicycle_control,m_busy,input,1 bit
+rv32im_multicycle_control,m_done,input,1 bit
+rv32im_multicycle_control,jump_target_invalid,input,1 bit
+rv32im_multicycle_control,imem_req_valid,output,1 bit
+rv32im_multicycle_control,imem_resp_ready,output,1 bit
+rv32im_multicycle_control,dmem_req_valid,output,1 bit
+rv32im_multicycle_control,dmem_resp_ready,output,1 bit
+rv32im_multicycle_control,instruction_capture,output,1 bit
+rv32im_multicycle_control,m_start,output,1 bit
+rv32im_multicycle_control,is_m,output,1 bit
+rv32im_multicycle_control,retire,output,1 bit
+rv32im_multicycle_control,rf_commit,output,1 bit
+rv32im_multicycle_control,trap,output,1 bit

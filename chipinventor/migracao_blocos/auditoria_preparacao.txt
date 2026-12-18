@@ -1,0 +1,8 @@
+RTL original: 23 arquivos copiados byte a byte.
+Definicoes: 29 modulos (inclui auxiliares e legados).
+Modulos na hierarquia do core: 22.
+Instancias diretas do core: 15.
+Conexoes internas explicitas: 92.
+Portas externas: 20.
+Verificacoes estruturais de geracao: PASS.
+Compilacao, simulacao, equivalencia formal e importacao GUI: NAO EXECUTADAS neste ambiente.

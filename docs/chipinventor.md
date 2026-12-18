@@ -25,3 +25,7 @@ Não clique em BLOCKS/Save All no projeto físico sem backup: o editor pode rege
 - Diagrama nativo de módulos, testbenches individuais e waveforms.
 - Evidência de firmware oficial, inclusive PC e valor de x4 no ponto de sucesso.
 - Fechamento multicorner/elétrico e de antena; ou declaração exata das limitações.
+
+## Pacote de blocos nativos incorporado em 18/12
+
+Use o [manual detalhado](migracao_blocos_nativos.md) e a pasta [migracao_blocos](../chipinventor/migracao_blocos/). Há duas opções de montagem (hierárquica e visual), 29 definições de módulos, 15 instâncias diretas e 92 conexões mapeadas. As alterações de defaults estão registradas em JSON. São candidatas derivadas, não substitutos já certificados. O primeiro gate é o piloto de mux e a comparação de smoke entre as três versões; o segundo é equivalência e firmware. A montagem visual não foi executada no ChipInventor nesta consolidação. Evite regenerar o top no projeto físico concluído.

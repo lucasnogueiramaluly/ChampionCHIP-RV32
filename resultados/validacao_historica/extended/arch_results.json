@@ -1,0 +1,706 @@
+[
+  {
+    "suite": "rv32ui",
+    "test": "simple",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/simple",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "addi",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/addi",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "add",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/add",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "and",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/and",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "andi",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/andi",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "auipc",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/auipc",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "beq",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/beq",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "blt",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/blt",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bge",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/bge",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bgeu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/bgeu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "jal",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/jal",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bltu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/bltu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bne",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/bne",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "jalr",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/jalr",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lb",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/lb",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lbu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/lbu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lh",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/lh",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lhu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/lhu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lui",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/lui",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lw",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/lw",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "ori",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/ori",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "or",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/or",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sb",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sb",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sh",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sh",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "slli",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/slli",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sw",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sw",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sll",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sll",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "slti",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/slti",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sltiu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sltiu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "slt",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/slt",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sltu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sltu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "srai",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/srai",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sra",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sra",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "srli",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/srli",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "srl",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/srl",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "simple",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/simple",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sub",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/sub",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "xori",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/xori",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "xor",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32ui/xor",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "addi",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/addi",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "add",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/add",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "andi",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/andi",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "auipc",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/auipc",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "and",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/and",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "beq",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/beq",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bge",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/bge",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bgeu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/bgeu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "blt",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/blt",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bltu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/bltu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "jal",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/jal",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "bne",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/bne",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "jalr",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/jalr",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lb",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/lb",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lbu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/lbu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lh",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/lh",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lhu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/lhu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lui",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/lui",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "lw",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/lw",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "ori",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/ori",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "or",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/or",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sb",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sb",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sh",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sh",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "slli",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/slli",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sll",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sll",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sw",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sw",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "slti",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/slti",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "slt",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/slt",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sltiu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sltiu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sltu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sltu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "srai",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/srai",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "srl",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/srl",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "srli",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/srli",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sra",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sra",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "sub",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/sub",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "xori",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/xori",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mul",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32um/mul",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32ui",
+    "test": "xor",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32ui/xor",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mulh",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32um/mulh",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mulhsu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32um/mulhsu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mulhu",
+    "div": 0,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div0/rv32um/mulhu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mul",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/mul",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "div",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/div",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mulh",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/mulh",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mulhsu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/mulhsu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "mulhu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/mulhu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "divu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/divu",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "rem",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/rem",
+    "status": "PASS",
+    "error": null
+  },
+  {
+    "suite": "rv32um",
+    "test": "remu",
+    "div": 1,
+    "folder": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/arch/div1/rv32um/remu",
+    "status": "PASS",
+    "error": null
+  }
+]

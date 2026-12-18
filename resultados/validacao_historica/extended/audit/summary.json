@@ -1,0 +1,28 @@
+{
+  "verilator": {
+    "rc": 0,
+    "warning_types": {
+      "EOFNEWLINE": 2,
+      "DECLFILENAME": 4,
+      "PINCONNECTEMPTY": 3,
+      "TIMESCALEMOD": 3,
+      "GENUNNAMED": 2,
+      "WIDTHEXPAND": 19,
+      "UNUSEDSIGNAL": 26
+    },
+    "log": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/audit/verilator.log"
+  },
+  "sta": {
+    "rc": 0,
+    "period_ns": 6,
+    "errors": [],
+    "warnings": [],
+    "slack": [
+      "worst slack max 0.68288",
+      "worst slack max 0.68288",
+      "worst slack min 0.05572"
+    ],
+    "log": "/home/lucas-nmc/Projects/Hardware/rv32i-single-cycle/rv32i-single-cycle/build/final_validation/20261217_032424_32504/extended/audit/sta.log",
+    "status": "inspect full report; prelayout only"
+  }
+}
