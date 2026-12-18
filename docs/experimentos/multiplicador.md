@@ -53,7 +53,7 @@ Todos os candidatos listados acima têm quatro iterações. A redução carry-sa
 | Dadda segmentado 2 bits (-D 850) | 3,491 | 0,916 |
 | Booth Dadda select-8 | 3,146 | 1,142 |
 
-Total histórico: 141 configurações funcionais avaliadas contando referências repetidas. Não são 141 arquiteturas únicas. Tabelas são recortes dos resultados registrados, não CSV integral dos três laboratórios. Os scripts e resultados brutos de todas as variantes ainda precisam ser recuperados do computador de desenvolvimento.
+Total histórico: 141 configurações funcionais avaliadas contando referências repetidas. Não são 141 arquiteturas únicas. Tabelas são recortes dos resultados registrados, não CSV integral dos três laboratórios. Os scripts, TBs, RTL das variantes e resultados brutos de todas as variantes ainda precisam ser recuperados do computador de desenvolvimento. O [inventário](../acervo.md) registra essa lacuna; o código do multiplicador selecionado está presente, mas não equivale ao laboratório completo.
 
 ## Decisão e integração
 A referência Wallace CSA CLA-8 de 0,722 ns foi selecionada pela margem temporal. Frente ao Dadda-8 de 1,598 ns, seu atraso diminuiu 54,8%, a área aumentou 18,9% e o produto área-atraso caiu 46,2%. A alternativa Booth CLA-4 prioriza área; Dadda segmentado oferece ponto intermediário. Não se trata de afirmar uma técnica aritmética inédita.

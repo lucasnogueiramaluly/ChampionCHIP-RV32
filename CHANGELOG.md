@@ -1,5 +1,9 @@
 # Histórico de consolidação
 
+## 18/12/2026 — Auditoria de acervo
+
+Adiciona índices diretos de RTL, TBs, firmware e experimentos; recupera TBs históricos do monociclo a partir do commit original; distingue PASS histórico do firmware da validação final na plataforma e explicita arquivos experimentais ausentes. Nenhuma mudança no RTL congelado.
+
 ## 18/12/2026 — Organização da reta final
 
 - Abertura técnica, navegação operacional e ROADMAP centralizado.

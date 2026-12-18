@@ -12,13 +12,28 @@ Projeto para a Fase 2 da ChampionCHIP eXperience: implementação e validação 
 
 | Estado em 18/12/2026 | Situação |
 |---|---|
-| RTL de referência, experimentos e validação local | Disponíveis; fonte congelada |
+| RTL de referência e validação local | Fonte congelada; acervo experimental parcial |
 | Implementação física do núcleo | Dois fluxos cloud completos; signoff multicorner e antena pendentes |
 | Montagem modular no ChipInventor | Pacote preparado; integração e equivalência ainda não demonstradas |
-| Firmware e TBs na plataforma | Evidências finais pendentes |
+| Firmware oficial | PASS histórico em simulação; evidências originais e confirmação na montagem final da plataforma pendentes |
+| TBs individuais na plataforma | Evidências finais pendentes |
 | Relatório, vídeo e submissão | Preparação em paralelo; entregáveis finais pendentes |
 
 **Prioridade imediata:** preservar os builds existentes, confirmar o top-level exigido, integrar e testar os blocos na plataforma e reunir as evidências. Relatório e roteiro podem avançar agora. Não é necessário redesenhar o processador. Atribuições serão combinadas pela equipe.
+
+## Acesso direto ao código e aos testes
+
+| Material | Local |
+|---|---|
+| RTL final (23 fontes) | [rtl/](rtl/) · [fontes efetivas](experiments/pipeline_cla16/rtl/) |
+| Testbenches e campanhas | [tb/](tb/) · [verification/](verification/) |
+| Experimentos aritméticos | [experiments/](experiments/) |
+| Firmware oficial | [firmware/](firmware/) |
+| Resultados e relatórios | [resultados/](resultados/) |
+
+**Firmware oficial:** PASS histórico registrado em simulação, 835 ciclos/249 instruções no multiciclo e 379/249 no pipeline. Recuperar logs, TB e waveform originais; repetir na montagem final do ChipInventor. Não confundir a aprovação anterior com uma validação ainda não demonstrada da montagem final.
+
+**Acervo incompleto:** o RTL final está integralmente versionado, mas nem todos os TBs históricos, variantes de multiplicação, scripts e dados brutos dos sweeps foram recuperados. Consulte o [inventário de recuperação](docs/acervo.md).
 
 ## Arquitetura em uma imagem
 

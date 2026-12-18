@@ -2,7 +2,7 @@
 
 # Verificação funcional
 
-Resultados históricos recuperados; a execução de hoje não foi repetida neste ambiente. Os scripts preservados estão em `verification/`.
+Resultados históricos recuperados; a execução de hoje não foi repetida neste ambiente. Os scripts preservados estão em [verification/](../verification/). Consulte também o [índice de TBs](../tb/) e o [inventário do acervo](acervo.md).
 
 ## Verificação funcional — resultados e interpretação
 
@@ -39,7 +39,7 @@ Testaram-se: load/store de diferentes tamanhos e offsets, sign extension, endian
 
 Repositório: [CCX_Brasil_Edition_Firmware_Stage_2](https://github.com/championchip-experience-community/CCX_Brasil_Edition_Firmware_Stage_2). O programa tem 259 palavras, entre 0x00400000 e 0x00400408, incluindo dados. O assembly define sucesso escrevendo zero em x4 no PC 0x004003e8, depois loop 0x004003ec; falha escreve FFFFFFFF no PC 0x004003f0 e entra no loop 0x004003f4. Usar PC/instrução de aposentadoria **em conjunto com** o valor x4: não é válido observar x4=0 antes do programa chegar à região final. Não confundir firmware de validação com mock firmware de síntese (ADDI x5,10; ADDI x6,5; ADD x7,x5,x6; esperado 15). Registrar commit/sha do firmware que efetivamente usar.
 
-CPI histórico da execução oficial: 379 ciclos e 249 retires, 1,522. Multiciclo 835/249. Para fechar a evidência da competição, repetir em combinação final de RTL, mapa e firmware oficial, guardar log e waveform com reset, PC, instrução, retire, WB e x4. O TB oficial independente proposto na conversa ainda não tem saída confirmada nesta última etapa; não afirmar que a instância atual no ChipInventor já executou o firmware integral.
+Há registro histórico explícito `OFFICIAL FIRMWARE PASS`, com `Cycles=835 Retired=249` e referências a `firmware.log` e `firmware.vcd`. Os artefatos originais ainda não estão versionados; o ambiente exato dessa execução não foi confirmado pelo trecho recuperado. CPI histórico da execução oficial: 379 ciclos e 249 retires, 1,522. Multiciclo 835/249. Para fechar a evidência da competição, repetir em combinação final de RTL, mapa e firmware oficial, guardar log e waveform com reset, PC, instrução, retire, WB e x4. O TB oficial independente proposto posteriormente ainda não tem saída confirmada nesta última etapa; isso não invalida o PASS histórico; não afirmar que a instância atual no ChipInventor já executou o firmware integral.
 
 Migração local: smoke do pacote passou ADDI, ADD, forwarding, LUI, SW, trap (132 ns com clock de teste). Integração local com ROM/RAM e máscara passou (RAM[0] 0000a50c, RAM[1] 000000a5, RAM[2] 00000023), finish 264 ns, demonstrando também load e MUL. Isso é teste de integração específico, não substitui o programa oficial. O tempo em ns do TB depende do clock arbitrário da simulação; o que mede arquitetura são ciclos e retire.
 

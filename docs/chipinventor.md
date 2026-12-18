@@ -9,7 +9,7 @@ Existem dois objetivos distintos: conservar o projeto físico que já gerou GDS 
 2. Branch e multiplexadores, load/store, CRC e multiplicador/wrapper.
 3. Núcleo pipeline e, separadamente, sistema de memória para simulação. Preservar parâmetros e interfaces.
 4. Testar cada módulo e capturar diagrama e waveform na plataforma. Se o editor não converter RTL em blocos, construir somente a representação hierárquica necessária sem reimplementar os circuitos. Confirmar aceitação do procedimento com a organização.
-5. Executar o firmware oficial e guardar resultado, PC final e x4; validar a correspondência com a versão física.
+5. Recuperar o PASS histórico do firmware e repetir na montagem final; guardar resultado, PC final e x4; validar a correspondência com a versão física.
 
 Os 23 arquivos originais estão em `experiments/pipeline_cla16/rtl/`. Alguns são auxiliares ou legados; não alegar que todos estão instanciados. Diagramas Mermaid são guias de estudo, não evidências nativas. A compatibilidade da importação modular ainda não foi demonstrada.
 

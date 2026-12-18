@@ -4,6 +4,10 @@
 
 O RTL está em `experiments/pipeline_cla16/rtl` para manter compatibilidade com os scripts originais. Os 23 arquivos são idênticos byte a byte aos dois backups recuperados. Não foram reescritos nesta organização. Verifique a integridade na raiz com `sha256sum -c resultados/rtl.sha256`.
 
+## Localização dos materiais
+
+[RTL](../rtl/) · [TBs](../tb/) · [Firmware](../firmware/) · [Experimentos](../experiments/). Os TBs recuperados do monociclo são históricos e não foram adaptados nem reexecutados para o pipeline. Consulte [lacunas](acervo.md).
+
 ## Ferramentas
 Python 3 (biblioteca padrão), Icarus Verilog e vvp para simulação; Yosys para elaboração/formal; Verilator para lint; QEMU RISC-V e toolchain/suite riscv-tests para verificação externa; OpenSTA e Liberty Sky130 para auditoria temporal. As dependências de PDK e bibliotecas não estão incluídas.
 

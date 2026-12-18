@@ -4,6 +4,12 @@
 
 O RTL de referência e as campanhas de desenvolvimento estão disponíveis. A prioridade é concluir a integração e as evidências da Fase 2, mantendo a arquitetura congelada. Não é preciso ler toda a documentação antes de contribuir.
 
+## Arquivos para trabalhar agora
+
+[RTL final](../experiments/pipeline_cla16/rtl/) · [Testbenches e testes](../tb/) · [Experimentos](../experiments/) · [Firmware](../firmware/) · [Acervo a recuperar](acervo.md).
+
+O firmware oficial já teve PASS histórico em simulação; falta recuperar a evidência e confirmar a montagem final na plataforma. Nem todos os TBs e variantes experimentais estão no Git.
+
 ## Escolha uma frente
 
 | Frente | Comece por | Entregável |
