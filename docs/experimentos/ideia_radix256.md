@@ -1,6 +1,6 @@
 # ChampionCHIP — Multiplicador iterativo radix-256
 
-Ideia de Lucas Nogueira-Maluly, discutida em 16/12/2026.
+Proposta arquitetural discutida em 16/12/2026; ver créditos no [README](../../README.md).
 
 ## Conceito
 Multiplicador 32 × 32 bits com quatro multiplicadores combinacionais 8 × 8, reutilizados ao longo de quatro iterações. Cada iteração consome um byte do multiplicador B, por deslocamento fixo de 8 bits, e resolve definitivamente um byte menos significativo do produto. Trata-se de shift-and-add em base 256, sem tabela de 256 múltiplos nem deslocador variável.

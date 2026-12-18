@@ -4,7 +4,7 @@
 
 Referência técnica do RTL congelado. Os diagramas Mermaid são conceituais; não são capturas do ChipInventor.
 
-## 6. Especificação da candidata congelada
+## Especificação da candidata congelada
 
 | Item | Implementação |
 |---|---|
@@ -25,7 +25,7 @@ Referência técnica do RTL congelado. Os diagramas Mermaid são conceituais; n�
 
 Importante: defaults de rv32im_core.sv são ENABLE_DIV=1 e CRC_SWAP_OPERANDS=0. championchip_system.sv usa ENABLE_DIV=0, mas CRC_SWAP_OPERANDS=0. **A candidata depende de overrides explícitos**. Nome histórico rv32im_core não equivale a suporte a DIV no produto da competição.
 
-### 6.1 Datapath conceitual
+### Datapath conceitual
 
 ```mermaid
 flowchart LR
@@ -64,7 +64,7 @@ Este é esquema funcional, não captura exigida do ChipInventor.
 - Falhas: fetch, opcode ilegal, sistema/trap, desalinhamento, bus error impedem escrita indevida e execução jovem. RF escreve somente no retire válido. Não é implementação completa de modo privilegiado, CSR ou mtvec.
 - Reset: limpa pipeline, handshakes e controle. RF não possui reset explícito de x1–x31; não prometer zero em RF/SRAM após reset.
 
-### 6.2 Unidades aritméticas
+### Unidades aritméticas
 
 **CLA-16:** soma/subtração com generate/propagate, cálculo de carry por blocos parametrizados de 16; B invertido e carry-in para subtração. Dois blocos para 32 bits. Usar a mesma macro na síntese e TB.
 
@@ -78,7 +78,7 @@ Este é esquema funcional, não captura exigida do ChipInventor.
 
 **Xicrc:** CRC16 combinatório calculado sobre 8,16 ou 32 bits, saída 16 bits zero-estendida (não são três larguras de CRC). POLY 0x1021; MSB first, high byte first dentro da largura; seed rs2[15:0], dados rs1 quando SWAP_OPERANDS=1, sem XOR final implícito. Defaults da fonte diferem; firmware e Block Guide devem confirmar a convenção final. 
 
-### 6.3 Interfaces e memória
+### Interfaces e memória
 
 | Sinal | Direção | Semântica |
 |---|---|---|
@@ -102,7 +102,7 @@ Este é esquema funcional, não captura exigida do ChipInventor.
 
 Little-endian; byte qualquer offset, halfword em múltiplo de 2, word em múltiplo de 4. Loads signed/unsigned, stores com mask. ROM não gravável, leitura síncrona, arbitragem com load de dados; RAM síncrona. Guia define regiões/capacidades máximas; modelo reduzido não é macro completa de memória de fabricação. **O layout produzido é do core isolado, sem macros ROM/RAM, pads, PLL ou SoC completo.** A integração lógica foi testada separadamente.
 
-## 8. Inventário de módulos e plano de diagramas/testbenches
+## Inventário de módulos e plano de diagramas/testbenches
 
 Todos os arquivos abaixo estão na fonte congelada (23 arquivos). Alguns são legado ou auxiliares e não necessariamente instanciados na topologia atual. Para o relatório, separar módulos instanciados de alternativas históricas.
 

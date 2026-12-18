@@ -1,40 +1,26 @@
-[Voltar ao README](../README.md)
+[README](../README.md) · [Plano de trabalho](../ROADMAP.md)
 
 # Comece aqui — guia da equipe
 
-Não é necessário saber pipeline ou OpenLane para começar a ajudar. O objetivo imediato é transformar a implementação existente em uma entrega demonstrável e rastreável, sem alterar a arquitetura validada.
+O RTL de referência e as campanhas de desenvolvimento estão disponíveis. A prioridade é concluir a integração e as evidências da Fase 2, mantendo a arquitetura congelada. Não é preciso ler toda a documentação antes de contribuir.
 
-## Primeiros 30 minutos
+## Escolha uma frente
 
-1. Leia o README (5 min): proposta, estado e números principais.
-2. Leia [pipeline](pipeline.md) (10–15 min): siga uma instrução, depois uma dependência e um desvio.
-3. Leia [arquitetura](arquitetura.md) e [entrega](entrega.md) (10 min): identifique os módulos e as evidências que faltam.
-4. Escolha uma frente e avise a equipe; não é preciso assumir todas as tarefas.
-
-## Frentes paralelas
-
-| Frente | Primeira ação | Evidência para considerar concluída |
+| Frente | Comece por | Entregável |
 |---|---|---|
-| Arquitetura e relatório | Ler pipeline, ISA e estudos aritméticos | Texto revisado, figuras legíveis e referências ao RTL |
-| Vídeo | Adaptar [roteiro](roteiro_video.md) | Vídeo de 5–7 min com demonstração real e limitações |
-| Testbenches | Escolher módulo na tabela de arquitetura | TB, PASS/FAIL, estímulos e waveform no ChipInventor |
-| Integração visual | Ler [manual](migracao_blocos_nativos.md), testar piloto | Blocos salvos, portas conferidas, HDL exportado e comparado |
-| Firmware | Identificar versão oficial e mapa de memória | Log e waveform mostrando sucesso no PC correto, x4 e ausência de trap |
-| Implementação física | Preservar builds concluídos e verificar arquivos | GDS, GL, config, relatórios da mesma run e imagem do layout |
-| Revisão | Conferir guia, autoria, prazos e arquivos | Checklist de entrega preenchido e revisão cruzada |
+| Integração | [Manual de blocos](migracao_blocos_nativos.md) | Diagrama nativo, HDL e comparação funcional |
+| Testbenches | [Inventário](arquitetura.md) · [Verificação](verificacao.md) | TBs individuais, logs e waveforms |
+| Firmware | [Verificação](verificacao.md) · [ISA](isa.md) | Demonstração oficial na plataforma |
+| Síntese | [Resultados físicos](implementacao_fisica.md) | GDS, GL, config, relatórios e imagem |
+| Relatório | [Entrega](entrega.md) · [Arquitetura](arquitetura.md) | PDF revisado |
+| Vídeo | [Roteiro](roteiro_video.md) | Apresentação de 5–7 min |
 
-A divisão é uma sugestão, não uma atribuição de autoria. Quem pegar uma frente deve registrar seu nome, mudanças, resultados e bloqueios. O material histórico já permite avançar com texto e roteiro enquanto a plataforma estiver indisponível.
+O [ROADMAP](../ROADMAP.md) detalha procedimento, dependências e critérios de conclusão. A [página da equipe](equipe.md) serve para combinar responsáveis. Relatório e roteiro podem avançar enquanto a integração está em andamento.
 
-## O que não fazer
+## Referências conforme a necessidade
 
-Não substituir o RTL congelado por uma variante sem testes; não dizer que o layout é um SoC completo; não apresentar 188 MHz como frequência pós-layout; não usar Mermaid como se fosse captura nativa; não confundir o smoke com firmware oficial. Não publicar externamente sem revisão da equipe e das regras.
+[Pipeline e forwarding](pipeline.md) · [Multiplicação](experimentos/multiplicador.md) · [Somadores](experimentos/somador.md) · [Evolução](evolucao_microarquitetural.md) · [Método de síntese](sintese_metodo.md) · [Reprodução](reproducao.md).
 
-## Perguntas para verificar entendimento
+## Cuidados
 
-- Por que um pipeline pode reduzir CPI mesmo quando seu caminho crítico inicial é maior?
-- Por que o resultado de um load não pode ser encaminhado como se fosse o endereço calculado pela ALU?
-- Por que quatro passos do multiplicador não significam quatro ciclos de aposentadoria?
-- O que diferencia área lógica, área do core e área do die?
-- Por que DRC/LVS limpos não significam timing fechado em todos os corners?
-
-As respostas estão nos guias; use-as para preparar a apresentação e identificar dúvidas antes de gravar.
+Preservar o RTL congelado; não confundir smoke com firmware oficial, diagrama conceitual com captura nativa, core com SoC completo ou 188 MHz pré-layout com frequência pós-layout. Registrar resultados e dúvidas com links para evidências. Ver [como contribuir](../CONTRIBUTING.md).

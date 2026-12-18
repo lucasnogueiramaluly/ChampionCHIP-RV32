@@ -86,3 +86,9 @@ A fila de três entradas desacopla fetch de ID. Cada entrada guarda 65 bits (err
 No programa histórico de 249 instruções, multiciclo: 835 ciclos (CPI 3,353); pipeline sem forwarding: 815; primeira versão com forwarding: 589; pipeline clássico com fetch melhorado: 379 (CPI 1,522). As mudanças posteriores reduziram atraso sem reduzir esses 379 ciclos. O ganho de 835/379 = 2,20× é no mesmo clock. Com atrasos pré-layout de 6,457 e 5,317 ns, a estimativa sobe a 2,68×. Não extrapolar para todos os programas.
 
 A [evolução microarquitetural](evolucao_microarquitetural.md) contém as tentativas descartadas, números de área e decisões. A [verificação](verificacao.md) descreve como testar hazards e comparar estado arquitetural. Para uma apresentação, use exemplos simples acima e depois mostre uma waveform real, não uma tabela idealizada como se fosse medida.
+
+## Questões para revisão técnica
+
+- Por que reduzir CPI pode compensar um caminho crítico inicial maior?
+- Por que o endereço calculado pela ALU não pode ser encaminhado como resultado de um load?
+- Por que quatro passos aritméticos de multiplicação não equivalem necessariamente a quatro ciclos de latência total?

@@ -1,5 +1,12 @@
 # Histórico de consolidação
 
+## 18/12/2026 — Organização da reta final
+
+- Abertura técnica, navegação operacional e ROADMAP centralizado.
+- Guia da equipe, checklist de submissão e critérios de conclusão.
+- Revisão de linguagem, numeração e distinção entre resultados e planos.
+- Nenhuma alteração no RTL ou nos resultados experimentais.
+
 ## 18/12/2026 — Base de colaboração
 
 - README didático, guia do pipeline, guia de entrada da equipe, método de síntese e roteiro de vídeo.

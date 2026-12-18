@@ -4,7 +4,7 @@
 
 Referência dos resultados e lacunas. Os nomes de artefatos históricos não significam que todos estejam neste pacote.
 
-## 0. Escopo, evidência e versões
+## Escopo, evidência e versões
 
 Este registro preserva a história recuperável do desenvolvimento, decisões arquiteturais, resultados positivos e negativos, especificações, reprodutibilidade e pendências. É deliberadamente mais extenso que o relatório da competição, limitado a 20 páginas. Convenções: **[RTL]** verificado no snapshot de código; **[Relatório]** extraído de log/JSON/CSV disponível; **[Histórico]** execução registrada em conversa anterior, sem necessariamente todos os artefatos originais; **[Estimativa]** cálculo que não equivale a medição física; **[Pendente]** evidência ainda incompleta.
 
@@ -12,7 +12,7 @@ O pacote cla16_complete_audit.tar.gz contém fonte congelada, scripts e relatór
 
 O top.v baixado do ChipInventor tem SHA-256 636ac8b3a6d0f446e7fd8376dcbd564a3daf96461329cd27c3b94a9eb1016fd4; o design/rtl/top.v do pacote de migração tem hash e42c6155bffe589450c8f222152e830591e91c6ee863c7a69fb129e83d698183. A diferença pode decorrer da elaboração, nomes ou toolchain, mas não prova identidade funcional. Validar o arquivo exato usado no build final. Manter fonte, versão de ferramenta, parâmetros e hashes como referência de release.
 
-## 17. Registro de fontes e lacunas
+## Registro de fontes e lacunas
 
 | Artefato | Uso |
 |---|---|

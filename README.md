@@ -1,16 +1,24 @@
 # ChampionCHIP-RV32
 
-**Um processador RISC-V de 32 bits, da arquitetura monociclo à implementação ASIC de um pipeline de cinco estágios.**
+**Núcleo RISC-V de 32 bits, escalar e in-order, com pipeline de cinco estágios, destinado à implementação ASIC em SKY130.**
 
-`RV32I + Zmmul + Xicrc` · `CLA16` · `SKY130` · `Verilog/SystemVerilog`
+`RV32I_Zmmul_Xicrc` · `CLA16` · `SKY130` · `Verilog/SystemVerilog`
 
-Projeto de desenvolvimento para a Fase 2 da ChampionCHIP eXperience. Esta é a base de trabalho da equipe, atualizada em 18/12/2026, e não uma submissão final ou um chip já fabricado.
+Projeto para a Fase 2 da ChampionCHIP eXperience: implementação e validação de um processador com multiplicação inteira e CRC, incluindo diagramas, testes e fluxo físico no ChipInventor. A arquitetura incorpora forwarding, detecção de hazards, prefetch e multiplicação iterativa carry-save. Deriva de uma [implementação RV32I monociclo](docs/historico/origem.md), ampliada e caracterizada por campanhas de exploração arquitetural, síntese e verificação.
 
-## O que estamos construindo?
+## Comece aqui — reta final
 
-O processador busca instruções na memória, interpreta o que cada uma pede, realiza cálculos e acessos a dados e atualiza seus registradores. A proposta é executar o conjunto de instruções da competição com uma arquitetura modular, eficiente em área e capaz de sobrepor a execução de várias instruções. Em vez de escolher circuitos apenas pela teoria, comparamos alternativas de multiplicação, somadores, controle e organização do pipeline por simulação e síntese.
+**[Guia da equipe](docs/COMECE_AQUI.md) · [Plano de trabalho e pendências](ROADMAP.md) · [Checklist da entrega](docs/entrega.md)**
 
-O ponto de partida é o [RV32I monociclo de Lucas Nogueira-Maluly](https://github.com/lucasnogueiramaluly/rv32i-single-cycle/tree/b21040846b542555501a7941a13a327d52b9812e), desenvolvido anteriormente como projeto pessoal. A versão atual acrescenta multiplicação, CRC, interfaces de memória com handshake, pipeline, forwarding e tratamento de hazards. A divisão inteira existe como perfil experimental, mas está desabilitada no perfil da competição. Veja a [origem e evolução](docs/historico/origem.md).
+| Estado em 18/12/2026 | Situação |
+|---|---|
+| RTL de referência, experimentos e validação local | Disponíveis; fonte congelada |
+| Implementação física do núcleo | Dois fluxos cloud completos; signoff multicorner e antena pendentes |
+| Montagem modular no ChipInventor | Pacote preparado; integração e equivalência ainda não demonstradas |
+| Firmware e TBs na plataforma | Evidências finais pendentes |
+| Relatório, vídeo e submissão | Preparação em paralelo; entregáveis finais pendentes |
+
+**Prioridade imediata:** preservar os builds existentes, confirmar o top-level exigido, integrar e testar os blocos na plataforma e reunir as evidências. Relatório e roteiro podem avançar agora. Não é necessário redesenhar o processador. Atribuições serão combinadas pela equipe.
 
 ## Arquitetura em uma imagem
 
@@ -28,7 +36,7 @@ flowchart LR
   EX -. redirect / flush .-> IF
 ```
 
-O pipeline é como uma linha de produção: enquanto uma instrução calcula um resultado, outra pode ser decodificada e uma terceira buscada. Dependências, desvios e esperas de memória exigem controle para preservar a ordem e a correção. O [guia didático do pipeline](docs/pipeline.md) explica isso com exemplos e sinais do nosso RTL; o [inventário arquitetural](docs/arquitetura.md) detalha interfaces e módulos. O diagrama acima é conceitual, não uma captura da plataforma.
+O datapath utiliza encaminhamento de resultados, controle de dependências e redirecionamento de fetch. Consulte o [inventário arquitetural](docs/arquitetura.md) e o [guia didático](docs/pipeline.md). Diagrama conceitual, não captura da plataforma.
 
 | Característica | Candidata da competição |
 |---|---|
@@ -55,11 +63,11 @@ O pipeline é como uma linha de produção: enquanto uma instrução calcula um 
 
 A área lógica pré-layout do CLA16 foi 102.591 µm², com atraso de 5,317 ns. A frequência derivada de ~188 MHz é uma estimativa pré-layout, **não** frequência garantida do chip roteado. Os layouts cloud têm violações de setup no corner lento e de antena/fanout. O core físico não inclui macros de memória. Veja [resultados físicos](docs/implementacao_fisica.md) e [verificação](docs/verificacao.md) para metodologia, evidências e limitações.
 
-## Comece aqui
+## Documentação técnica
 
 | Quero... | Leia |
 |---|---|
-| Ajudar a equipe hoje | [COMECE AQUI](docs/COMECE_AQUI.md) |
+| Ajudar a equipe hoje | [COMECE AQUI](docs/COMECE_AQUI.md) · [ROADMAP](ROADMAP.md) |
 | Entender pipeline e forwarding | [Pipeline passo a passo](docs/pipeline.md) |
 | Entender os blocos e a ISA | [Arquitetura](docs/arquitetura.md) · [ISA](docs/isa.md) |
 | Explicar por que escolhemos os circuitos | [Multiplicação](docs/experimentos/multiplicador.md) · [Somador](docs/experimentos/somador.md) · [Evolução](docs/evolucao_microarquitetural.md) |
@@ -82,10 +90,6 @@ scripts/                         preparação e automação
 ```
 
 Na raiz, `sha256sum -c resultados/rtl.sha256` verifica a integridade do RTL. `python3 verification/rv32i_deep_verify.py --selftest` testa o modelo Python; não simula o hardware. Para executar o RTL, veja as dependências e comandos em [reprodução](docs/reproducao.md). Não compile simultaneamente as variantes da migração.
-
-## Situação e próximos passos
-
-O RTL de referência está congelado; a montagem visual foi preparada, mas não validada. Prioridade: recuperar acesso ao ChipInventor, testar os blocos, integrar o firmware oficial na plataforma, preservar GDS/netlist/config da mesma run e concluir a documentação exigida. Não é necessário iniciar outra otimização arquitetural agora. A [lista de entrega](docs/entrega.md) e o [guia de contribuição](CONTRIBUTING.md) orientam a divisão do trabalho.
 
 ## Créditos e compartilhamento
 

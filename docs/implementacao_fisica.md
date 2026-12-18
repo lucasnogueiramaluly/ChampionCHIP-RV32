@@ -23,15 +23,15 @@ O histórico abaixo termina no primeiro resultado cloud de 80 MHz. A atualizaç�
 
 A violação de setup no pior cenário diminuiu 0,68 ns (15,6% da magnitude inicial). O die aumentou aproximadamente 16,2%. A melhora de timing não é fechamento de signoff, e a antena piorou. O relatório novo confirma `AREA 0`, `CLOCK_PERIOD=12.5`, `FP_CORE_UTIL=30`, `PL_TARGET_DENSITY=0.45`; WNS de hold +0,11 ns nas três extrações. O log confirma setup e hold Typical sem violações, DRC e XOR limpos. Fanout e antena continuam pendentes. Os relatórios originais selecionados estão em [resultados/cloud_80MHz_u30](../resultados/cloud_80MHz_u30/).
 
-**Bloqueio atual:** a plataforma informou que os limites de armazenamento e de tempo de síntese foram atingidos. Não há confirmação de renovação. Preservar builds e arquivos; não disparar novos runs até restaurar a franquia. O próximo teste, se autorizado, seria `DELAY 0` mantendo 80 MHz/30%/0,45; ainda não executado.
+**Último bloqueio registrado:** a plataforma informou que os limites de armazenamento e de tempo de síntese foram atingidos. Não há confirmação de renovação. Preservar builds e arquivos; não disparar novos runs até restaurar a franquia. O próximo teste, se autorizado, seria `DELAY 0` mantendo 80 MHz/30%/0,45; ainda não executado.
 
-## 10. Síntese lógica e auditoria temporal pré-layout
+## Síntese lógica e auditoria temporal pré-layout
 
 [Relatório] Arquivos congelados: synthesis/synth.ys, timing.tcl, abc.constr, mapped.v, results.json. Yosys lê SV com macro CLA16, configura ENABLE_DIV=0, CRC_SWAP_OPERANDS=1, FORWARD=1, sintetiza flatten sem ABC inicial, dffunmap/opt/dfflibmap, ABC na Liberty Sky130, clean/check/stat, escreve netlist mapeada. OpenSTA usa clock ideal 30 ns, input/output delay 0, transição de entrada 0,05 ns e saída 5 fF. Resultado: área 102.590,8928 µm², atraso 5,31712 ns, 188,071738 MHz estimados. Em período de 6 ns o setup slack observado é +0,68288 ns.
 
 Estimativa de execução: multiciclo 835×6,457 ns = 5,3916 µs; pipeline 379×5,31712 ns = 2,0152 µs; speedup ~2,675×. Área lógica +23,36%; desempenho estimado por área ~2,17×. Mesmo clock: 835/379 = 2,20317× e CPI 379/249 = 1,52209. Não extrapolar para um workload genérico, nem tratar essas frequências como pós-layout.
 
-### 10.1 Varredura de timing de robustez
+### Varredura de timing de robustez
 
 Script cla16_timing_sweep.py testa quatro bibliotecas (TT, SS, FF, original) × 7 frequências (80,100,125,150,175,188,200 MHz) × 3 perfis, mais baseline original a 30 ns: **85 casos** recuperados em ChampionCHIP_STA_pre_layout.csv.
 
@@ -43,13 +43,13 @@ Script cla16_timing_sweep.py testa quatro bibliotecas (TT, SS, FF, original) × 
 
 Libs TT 025C 1v80, SS n40C 1v40 (arquivo selecionado no OpenSTA), FF n40C 1v95, original sky130_preview. SS audit é outra condição que corners do OpenLane; não comparar numericamente como mesma temperatura/tensão. Perfis são hipóteses de estresse pré-layout (sem RC extraído), não temporização real de SRAM. Exemplo: original/TT a 150 MHz baseline setup +1,34955 ns; TT 175 stress −0,34855 ns; SS 125 baseline −15,316 ns. Conclusão: a frequência típica ideal não é promessa de full-corner. Dados completos no CSV.
 
-## 11. Da síntese para implementação física
+## Da síntese para implementação física
 
-### 11.1 Primeiro fluxo OpenROAD manual
+### Primeiro fluxo OpenROAD manual
 
 [Relatório] Campanha 030957, 10 pontos: 50/40, 80/40, 100/30, 100/40, 100/50, 125/30, 125/40, 125/50, 150/40, 175/40 (MHz/percentual). Todos atingiram global route e falharam na etapa DRT com erro DRT-0305: net one_ de tipo POWER não roteável por TritonRoute, deveria estar em special nets. Portanto **nenhum GDS final válido nesse fluxo**, e hold após CTS/global route negativo (ex.: 100/40 global route setup +0,70 ns, hold −1,15 ns; 125/30 setup −2,39, hold −1,11). Não era necessariamente defeito RTL; problema do fluxo de alimentação/constantes. Migramos para OpenLane completo, que automatiza PDK/PDN e checagens.
 
-### 11.2 OpenLane local
+### OpenLane local
 
 Imagem efabless/openlane:456838bffcd80291282e4485d276ada28680447e, Sky130/HD (ver OPENLANE_COMMIT/PDK_SOURCES da referência para reprodução). Núcleo elaborado em Verilog com hierarquia checada e proc. Clock alvo = 1000/f_MHz em ns. FP_CORE_UTIL não é a densidade final; PL_TARGET_DENSITY restringe placement. Die inclui espaço e estruturas físicas; área lógica pré-layout não é área de die.
 
@@ -75,7 +75,7 @@ Tabela completa a seguir é gerada com base nos metrics.csv e arquivos multi_cor
 
 Outras execuções registradas em status.csv, mas sem GDS final confirmado: 125/25 na campanha 033950 e 133/32 na 130333 (exit code 0 sem artefato; não tratar como sucesso de layout). 150/25 e 125/35, 140/30 têm GDS mas flow failed.
 
-### 11.3 Referência 125 MHz / 30%, reparo e pontos incompletos
+### Referência 125 MHz / 30%, reparo e pontos incompletos
 
 Configuração inicial local: DESIGN_NAME=rv32im_core, VERILOG_FILES=dir::elaborated.v, CLOCK_PORT=clk, CLOCK_PERIOD=8, FP_CORE_UTIL=30, PL_TARGET_DENSITY=0.45, PL_TIME_DRIVEN=1, PL_ROUTABILITY_DRIVEN=1, RUN_HEURISTIC_DIODE_INSERTION=1, RUN_CTS=1, ROUTING_CORES=8, SYNTH_STRATEGY="DELAY 0".
 
@@ -96,7 +96,7 @@ O reparo alterou GLB_RESIZER_MAX_SLEW_MARGIN=25 e GLB_RESIZER_MAX_CAP_MARGIN=20.
 
 Aumentar frequência e uso simultaneamente não foi automaticamente melhor: 125/35 falhou TT −2,03 ns, 140/30 −0,72 ns, 150/25 −0,87 ns. 125/25 e 133/32 sem GDS confirmado. Para a campanha final foi mantido o RTL, exploradas restrições físicas (frequência/uso/densidade e margins). 
 
-### 11.4 Campanha local final (153021)
+### Campanha local final (153021)
 
 | Ordem planejada | MHz / utilização | Estado |
 |---|---|---|
@@ -113,11 +113,11 @@ No 65 MHz: clock 15,384615 ns, density 0,5, delay 0, ROUTING_CORES=8. Margins: G
 
 Após desligamento, a execução 75/35 estava no DRT (5ª iteração, último log com 473 violações ainda sendo reduzidas). Checkpoint CURRENT_ODB em tmp/routing/26-fill.odb, DEF 26-fill.def, guia 23-global.guide, netlist 26-fill.nl.v; 65/35 concluído preservado. O flow.tcl instalado informa "-from and -to are no longer supported"; não presumir que é possível retomar diretamente. Fazer backup, reusar checkpoint apenas com fluxo interativo documentado e versão confirmada; caso contrário, reiniciar só o ponto interrompido em run novo. O log do boot anterior mostra chamadas de shutdown e sincronização/T SIGTERM, não prova que foi superaquecimento. O notebook estava em carga, 80,2 °C no snapshot, 14 GiB RAM, 9,2 GiB disponíveis, swap 0; Docker rodando. Manter uma campanha local sequencial, alimentação e ventilação adequadas, sem desativar proteções térmicas. Não há necessidade de perder resultados concluídos.
 
-## 12. ChipInventor — migração, falhas e sucesso
+## ChipInventor — migração, falhas e sucesso
 
 Ambiente cloud OpenLane v1.1.1, commit 3876562d27af3f6825a823941b1cab36f7eb6dc3; PDK sky130A versão bdc9412b3e468c102d01b7cf6337be06ec6e9c9a, standard cells sky130_fd_sc_hd. O projeto aparece como ChampionCHIP_RV32_Pipeline, local de run no servidor OpenLane/designs/spm. Os runs do servidor têm timestamp UTC nos logs, não confundir com horário local de São Paulo (UTC−3).
 
-### 12.1 Problemas encontrados e resolução
+### Problemas encontrados e resolução
 
 1. Projeto criado com top.v e hdl.v vazios, config de exemplo com clock nulo, die minúsculo (34,5×57,12), densidade 0,75, sem CTS — não adequada ao processador. Não reutilizar variáveis de teste da configuração padrão.
 2. Upload de .v/.sv ou elaborado de 382 KiB mostrava Complete!, arquivo não aparecia na árvore. Rescan e reupload não resolveram. Save de config completo dava "File could not be saved" / "Path Does Not Exist"; novo config às vezes reabria vazio, download "File is empty". Não foi identificada a causa definitiva (sessão/validação da plataforma/armazenamento).
@@ -128,9 +128,9 @@ Ambiente cloud OpenLane v1.1.1, commit 3876562d27af3f6825a823941b1cab36f7eb6dc3;
 7. Novo run 184658 (80/35) completou fluxo, inclusive Magic/KLayout/LVS/DRC e métricas; relatórios de 6,5 MB recuperados em reports-2026.12.17.tar.gz. Não confundir reports com results/final. A imagem GDS e o GL de submissão ainda precisam ser baixados/confirmados.
 8. Limites de licença observados: módulos ativos de curso, pacote de síntese 1h e disco 2 GB. Não foi provado que voucher causou a falha de upload; a síntese funciona. Não compartilhar códigos de voucher em documentação. Não fazer uma enxurrada de novas sínteses cloud sem verificar cota disponível e preservar o build bem-sucedido.
 9. A interface apresenta OpenLane Standard e 3D. Foi usado Standard. Não há evidência de modo customizado na seleção observada.
-10. Experimento cloud 55/35 colocado a rodar após analisar full-corner; sem resultado final recebido para este dossiê.
+10. Experimento cloud 55/35 tentado após analisar full-corner; as tentativas recuperadas falharam antes da implementação física. Não há resultado concluído.
 
-### 12.2 Configuração de entrada e resultados da nuvem
+### Configuração de entrada e resultados da nuvem
 
 Config mínimo que destravou a gravação:
 ```json
@@ -145,7 +145,7 @@ Config mínimo que destravou a gravação:
 ```
 Para 80/35, CLOCK_PERIOD=12.5, FP_CORE_UTIL=35, PL_TARGET_DENSITY=0.50; glob dir::src/*.v foi usado no fluxo funcional. Para 55/35, período 18,181818 ns. Preservar **config.json real do build vencedor**, não substituir por exemplo reescrito. O metrics.csv da nuvem confirma SYNTH_STRATEGY AREA 0 (diferente do DELAY 0 local), GRT_REPAIR_ANTENNAS=1, RUN_HEURISTIC_DIODE_INSERTION=0 (local 1), MAX_FANOUT_CONSTRAINT=10. A versão, PDK, estratégia e constraints diferem: não atribuir vantagem de área exclusivamente à nuvem ou à utilização.
 
-### 12.3 Comparação física detalhada de candidatos
+### Comparação física detalhada de candidatos
 
 | Métrica | Local 125/30 reparado | Local 65/35 | Cloud 80/35 |
 |---|---:|---:|---:|
@@ -186,7 +186,7 @@ Setup multicorner por extração SPEF, ns (negativo = violação):
 
 Pior hold observado: 125/30 +0,10 ns, 65/35 +0,04 ns, 80/35 +0,09 ns. Cloud 80/35 usa clock propagado no report; local exibe ideal em caminhos analisados. No cloud TT todas as extrações com slew/cap 0; fanout 196; SS slew 47/147/335. TNS SS nominal −1.335,25 ns, max −1.544,88 ns. Resultados de antena constam de manufacturability.rpt mesmo com DRC/LVS limpos.
 
-### 12.4 Interpretação de frequência e escolha da próxima revisão
+### Interpretação de frequência e escolha da próxima revisão
 
 - DRC=0: geometria de acordo com aquele checker/PDK; LVS=0: correspondência de conectividade; XOR=0: GDS de dois stream-outs coincidem. Não garantem setup/hold, antenna ou qualidade elétrica.
 - WNS de setup negativo indica timing não satisfeito. Slew excessivo, cap e fanout afetam margem elétrica e qualidade de sinal; antenna afeta confiabilidade física. Corrigir ou documentar precisamente, nunca marcar como inexistentes.
@@ -199,3 +199,5 @@ Pior hold observado: 125/30 +0,10 ns, 65/35 +0,04 ns, 80/35 +0,09 ns. Cloud 80/3
 ## Evidência incorporada em 18/12
 
 Os relatórios selecionados das duas execuções cloud estão em [80 MHz/35%](../resultados/cloud_80MHz_u35/) e [80 MHz/30%](../resultados/cloud_80MHz_u30/). O primeiro metrics.csv confirma `RUN_2026.12.17_18.46.58`, AREA 0, 12,5 ns, 35%, densidade 0,50, die 0,387067 mm², 12.550 células e 70 nets com antena. O segundo manufacturability.rpt identifica `RUN_2026.12.17_20.36.56` e 75 nets com antena. Ambos têm DRC/LVS limpos nos relatórios disponíveis. Não foi recuperada uma run concluída de 55 MHz; as tentativas de 19:49 e 20:18 não devem ser tratadas como resultados físicos válidos. O estado atual da franquia cloud ainda precisa ser confirmado.
+
+Para as próximas investigações e critérios de conclusão, consulte o [ROADMAP](../ROADMAP.md#p1--engenharia-física-se-houver-tempo).

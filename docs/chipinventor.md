@@ -18,9 +18,9 @@ Execute `bash scripts/preparar_chipinventor.sh`. Ele verifica hashes, cria uma n
 
 O config da migração é histórico (125 MHz, DELAY 0). Para a run mais recente os valores efetivos são 80 MHz, 30%, 0,45, AREA 0. `config_80MHz_u30_exemplo.json` é uma reconstrução mínima baseada em métricas, não o arquivo original do servidor. O próximo teste DELAY 0 está apenas planejado.
 
-Não clique em BLOCKS/Save All no projeto físico sem backup: o editor pode regenerar ou apagar HDL. O upload já mostrou sucesso aparente com arquivos ausentes. Salve e reabra cada arquivo, valide o hash se possível. O acesso está bloqueado por limites de síntese/armazenamento. Preservar o build e tratar a renovação com a organização.
+Não clique em BLOCKS/Save All no projeto físico sem backup: o editor pode regenerar ou apagar HDL. O upload já mostrou sucesso aparente com arquivos ausentes. Salve e reabra cada arquivo, valide o hash se possível. O último estado registrado indicava limites de síntese/armazenamento; confirmar se o acesso foi restaurado. Preservar o build e tratar a renovação com a organização.
 
-## Evidências que ainda faltam
+## Evidências da integração (ver [ROADMAP](../ROADMAP.md))
 - GDSII e gate-level netlist da mesma run, configuração real e imagem do layout.
 - Diagrama nativo de módulos, testbenches individuais e waveforms.
 - Evidência de firmware oficial, inclusive PC e valor de x4 no ponto de sucesso.

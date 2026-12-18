@@ -42,3 +42,8 @@ flowchart TD
 A exploração ABC em Nangate45 variou restrições de atraso (700–1400 ps e default). O sweep de CLA em Sky130 variou blocos 1–32; CLA16 foi escolhido por produto área-atraso, não por menor atraso absoluto. A campanha física variou frequência/utilização, com falhas de congestionamento e problemas de roteamento documentados. As duas runs cloud de 80 MHz usam AREA 0; a de 30% reduz a violação lenta ao custo de die maior e mais antena. Consulte [evolução](evolucao_microarquitetural.md), [resultados](implementacao_fisica.md) e os [CSVs](../resultados/).
 
 Para reproduzir, fixe hash RTL, parâmetros, versões de ferramentas/PDK, Liberty, SDC, estratégia, frequência e densidade. Altere uma variável de cada vez quando possível. Registre inclusive falhas e nunca trate relatório ausente como zero. O fluxo local serve à investigação; a entrega precisa das evidências exigidas no ChipInventor.
+
+## Questões para revisão técnica
+
+- O que diferencia área lógica, área do core e área do die?
+- Por que DRC/LVS limpos não significam fechamento temporal em todos os corners?

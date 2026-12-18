@@ -4,7 +4,7 @@
 
 Perfil da competição, com extensão opcional de divisão claramente separada.
 
-## 7. ISA e codificações
+## ISA e codificações
 
 Cobertura estrutural pretendida segundo o Guia. Não confundir com certificação ISA. ECALL/EBREAK são aceitos no sentido de levar a trap terminal; nesta fonte o opcode SYSTEM cai no caminho ilegal/trap, sem diferenciação arquitetural de causa. FENCE modelado como nop com aposentadoria in-order. Confirmar conformidade com a semântica exigida.
 

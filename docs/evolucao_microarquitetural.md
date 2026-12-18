@@ -4,7 +4,7 @@
 
 Campanhas de desenvolvimento: métricas pré-layout, não frequência validada em silício.
 
-## 4. Primeira campanha: multiciclo e otimizações em Nangate45
+## Primeira campanha: multiciclo e otimizações em Nangate45
 
 [Histórico] Yosys, ABC, OpenSTA, Icarus; clock ideal, sem parasitas P&R nem memórias externas.
 
@@ -25,7 +25,7 @@ Unidade MUL/DIV isolada: 5,024 kGE; 0,81630 ns; potência vectorless estimada 4,
 
 Sweep de restrição ABC: default, 700/800/900/1000/1200 ps retornaram 21,370 kGE / 1,47801 ns; 1400 ps, 21,182 kGE / 1,50895 ns. Indício de saturação naquele conjunto; não prova ótimo global.
 
-## 5. Evolução do pipeline em Sky130
+## Evolução do pipeline em Sky130
 
 A base multiciclo executa o programa em 835 ciclos. Mudar para pipeline permite sobrepor busca, decode, execução, memória e writeback; ainda precisa lidar com latência de memória, hazards e unidades iterativas.
 
@@ -55,7 +55,7 @@ Decisões e razões:
 7. Subtrator dedicado na correção da multiplicação reduziu 5,631 → 5,592 ns (~0,7%) por +1,1% de área; preferiu-se compartilhar ALU.
 8. Reavaliou-se CLA após mudar biblioteca e organização do processador; o CLA-8 antes adotado não foi mantido automaticamente.
 
-### 5.1 Sweep do carry-lookahead em Sky130
+### Sweep do carry-lookahead em Sky130
 
 | Bloco | Área µm² | Atraso ns | MHz estimados | Speedup | ADP/CLA-8 |
 |---|---:|---:|---:|---:|---:|
