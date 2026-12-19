@@ -39,6 +39,7 @@ Tabelas, resumo, texto sobre timing e antena e lista de limitações são refeit
 | Firmware no ChipInventor: log, waveform e arquivos usados | `evidencias/firmware_chipinventor/` |
 | Codificação das instruções | `docs/isa.md` (lido na compilação) |
 | Campanhas de verificação | `resultados/validacao_historica/` e `dados/verificacao.json` |
+| Roteiros do vídeo (completo e por pessoa) | falas em `video/gerar_roteiros.py`; depois, `python3 video/gerar_roteiros.py` |
 | Regras de geração | `scripts/gerar.py` |
 
 Pendências escritas à mão usam `\pendente{...}`; apague o comando quando resolver.

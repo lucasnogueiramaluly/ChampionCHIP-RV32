@@ -2,6 +2,8 @@
 
 # Roteiro de vídeo — aproximadamente seis minutos
 
+> Versão inicial. O roteiro em uso, completo e por pessoa, está em [relatorio/video/](../relatorio/video/).
+
 Roteiro de trabalho, não narração de evidências ainda inexistentes. Substituir os marcadores por capturas reais da versão final. Cada pessoa deve revisar o trecho que apresentar.
 
 | Tempo | Fala / ideia central | Mostrar |
