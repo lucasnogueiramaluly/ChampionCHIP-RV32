@@ -35,6 +35,8 @@ Tabelas, resumo, texto sobre timing e antena e lista de limitações são refeit
 | Testbenches dos módulos | `tb/modulos/`; rode `bash scripts/modulos.sh` para refazer logs e waveforms |
 | Comparação netlist × RTL | `bash scripts/netlist.sh <top.nl.v>`; copie `build/netlist/netlist.log` para `evidencias/sintese/<id>/` |
 | Datapath do ChipInventor | `evidencias/datapath.png` |
+| Montagem em blocos: HDL exportado e comparação | `evidencias/montagem_chipinventor/` |
+| Firmware no ChipInventor: log, waveform e arquivos usados | `evidencias/firmware_chipinventor/` |
 | Codificação das instruções | `docs/isa.md` (lido na compilação) |
 | Campanhas de verificação | `resultados/validacao_historica/` e `dados/verificacao.json` |
 | Regras de geração | `scripts/gerar.py` |

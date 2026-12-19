@@ -16,9 +16,10 @@ Resultado: PASS. x4 = 0 e retirada em 0x004003ec, 379 ciclos, 249 instruções, 
 Diferencial curto, em cópia temporária: 46/46 casos, 4.508 instruções
   python3 verification/rv32i_deep_verify.py --modes 0 --seeds 2 --count 100 --latencies 0 7 --jobs 4 --no-vcd
 Evidência: evidencias/firmware/{firmware.log,waveform.png,resultado.json}; VCD em build/ (fora do Git)
-Não provado: execução no ChipInventor; correspondência entre o RTL e o GDS da nuvem;
-  campanhas completas não foram refeitas (números históricos)
+Atualização de 19/12/2026: firmware repetido no ChipInventor (PASS, 379 ciclos), montagem em blocos
+  comparada com o RTL e netlist pós-layout comparada com o RTL, tudo por simulação
+Não provado: as campanhas completas não foram refeitas (números históricos); falta o log das provas formais
 Achado: chipinventor/migracao_blocos/testbench/tb_piloto.sv falha por esperar a seleção invertida.
   No RTL, alu_src=1 escolhe registrador (control_unit.sv). Corrigir o TB, não o RTL.
-Próxima ação: diagramas e TBs por módulo; baixar GDS/GL/config; confirmar o topo (IMEM mock) com a organização
+Próxima ação: revisão da equipe, vídeo e resposta da organização sobre pipeline e IMEM mock
 ```

@@ -12,4 +12,11 @@ O testbench só aprova a execução se a instrução do laço de sucesso for con
 Trechos inicial e final do log do testbench:
 \VerbatimInput[fontsize=\footnotesize,frame=single,rulecolor=\color{black!40}]{build/gerado/firmware_log.txt}
 
-A execução foi feita localmente no Icarus Verilog, com o RTL do repositório. O \cod{firmware.txt} é o do repositório oficial, commit \texttt{\fwCommit}, com SHA-256 iniciado em \texttt{\fwHash}. \pendente{repetir no ChipInventor, plataforma obrigatória pelo item 1.4 do edital, e trocar log e waveform}
+O \cod{firmware.txt} é o do repositório oficial, commit \texttt{\fwCommit}, com SHA-256 iniciado em \texttt{\fwHash}. A Figura~\ref{fig:firmware} e o log acima são da execução local no Icarus Verilog.
+
+\textbf{Execução no ChipInventor.} O mesmo teste foi repetido no projeto \cod{RISCos_Firmware} (\emph{Advanced Simulation}) e também terminou em PASS, com 379 ciclos e 249 instruções. As linhas do log coincidem com as da execução local. Para a plataforma, o testbench foi renomeado para \cod{testbench} e a declaração de \cod{ex_load_wait} foi posta antes do primeiro uso, sem mudar a lógica. A Figura~\ref{fig:firmwareci} mostra o fim da simulação.
+
+\begin{figure}[H]\centering
+\includegraphics[width=.85\linewidth]{evidencias/firmware_chipinventor/waveform.png}
+\caption{Fim do firmware no ChipInventor: \texttt{retire\_pc} chega a \texttt{4003ec}, com a instrução \texttt{6f}, e \texttt{x4} passa a zero.}\label{fig:firmwareci}
+\end{figure}

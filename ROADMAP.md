@@ -2,7 +2,7 @@
 
 [README](README.md) · [Guia da equipe](docs/COMECE_AQUI.md) · [Requisitos da entrega](docs/entrega.md)
 
-Atualizado em 18/12/2026. Este é o registro central de pendências, não uma afirmação de que as tarefas já foram executadas. Prazo recuperado: 20/12/2026, 23h59; confirmar no portal. Priorizar conformidade e evidências sobre novas otimizações. Responsáveis e horários serão definidos na reunião.
+Atualizado em 19/12/2026. Este é o registro central de pendências, não uma afirmação de que as tarefas já foram executadas. Prazo recuperado: 20/12/2026, 23h59; confirmar no portal. Priorizar conformidade e evidências sobre novas otimizações. Responsáveis e horários serão definidos na reunião.
 
 ## P0 — Necessário para entregar
 
@@ -10,12 +10,12 @@ Atualizado em 18/12/2026. Este é o registro central de pendências, não uma af
 |---|---|---|---|
 | P0.1 | Bloqueio a confirmar | Conferir franquia ChipInventor; solicitar suporte se necessário; baixar builds existentes antes de editar. [Guia](docs/chipinventor.md) | Acesso funcional ou alternativa aceita pela organização; backup verificado |
 | P0.2 | Pendente | Confirmar fronteira core/sistema, ROM/SRAM, interfaces e requisitos de UART/GPIO com o guia/organização; fixar versão do firmware oficial. [ISA](docs/isa.md) · [Arquitetura](docs/arquitetura.md) | Top-level, mapa de memória e firmware identificados por versão/hash |
-| P0.3 | Preparado | Criar projeto separado; piloto de mux; importar módulos na ordem de dependência, conferir portas, parâmetros e conexões. [Manual](docs/migracao_blocos_nativos.md) | Blocos persistentes, diagrama nativo e HDL exportado |
-| P0.4 | Pendente | Comparar montagem hierárquica/visual com RTL congelado; executar smoke e testes diferenciais pertinentes; equivalência quando possível. [Verificação](docs/verificacao.md) | Resultados comparáveis, divergências resolvidas e limitações registradas |
-| P0.5 | Pendente | Criar/executar TBs individuais no ChipInventor; cobrir casos normais e extremos, registrar estímulos e respostas. [Arquitetura](docs/arquitetura.md) | TB, PASS/FAIL, waveform e diagrama de cada módulo exigido |
-| P0.6 | PASS histórico; evidência final pendente | Recuperar TB, firmware.log e firmware.vcd da execução anterior; repetir na montagem final da plataforma, verificar PC de sucesso, x4 e ausência de trap inesperado. [Verificação](docs/verificacao.md) | Log e waveform oficiais com versão do RTL e firmware |
-| P0.7 | Parcial | Selecionar build correspondente à versão funcional; baixar GDSII, GL, config e relatórios da mesma execução; conferir área, densidade, DRC/LVS, timing e antena. [Resultados](docs/implementacao_fisica.md) | Arquivos não vazios, imagem do layout, identidade da versão e limitações explícitas |
-| P0.8 | Preparado | Redigir PDF com ISA/codificações, datapath, módulos, testes, firmware e resultados físicos. [Entrega](docs/entrega.md) | PDF revisado, até 20 páginas e 10 MB, com evidências reais |
+| P0.3 | Feito | Criar projeto separado; piloto de mux; importar módulos na ordem de dependência, conferir portas, parâmetros e conexões. [Manual](docs/migracao_blocos_nativos.md) | Blocos persistentes, diagrama nativo e HDL exportado |
+| P0.4 | Feito por simulação; sem prova formal | Comparar montagem hierárquica/visual com RTL congelado; executar smoke e testes diferenciais pertinentes; equivalência quando possível. [Verificação](docs/verificacao.md) | Resultados comparáveis, divergências resolvidas e limitações registradas |
+| P0.5 | Feito: TBs locais e diagramas da plataforma; TBs não executados no ChipInventor | Criar/executar TBs individuais no ChipInventor; cobrir casos normais e extremos, registrar estímulos e respostas. [Arquitetura](docs/arquitetura.md) | TB, PASS/FAIL, waveform e diagrama de cada módulo exigido |
+| P0.6 | Feito: PASS local e na plataforma | Recuperar TB, firmware.log e firmware.vcd da execução anterior; repetir na montagem final da plataforma, verificar PC de sucesso, x4 e ausência de trap inesperado. [Verificação](docs/verificacao.md) | Log e waveform oficiais com versão do RTL e firmware |
+| P0.7 | Feito; GDSII e GL fora do Git | Selecionar build correspondente à versão funcional; baixar GDSII, GL, config e relatórios da mesma execução; conferir área, densidade, DRC/LVS, timing e antena. [Resultados](docs/implementacao_fisica.md) | Arquivos não vazios, imagem do layout, identidade da versão e limitações explícitas |
+| P0.8 | Rascunho pronto; falta revisão da equipe | Redigir PDF com ISA/codificações, datapath, módulos, testes, firmware e resultados físicos. [Entrega](docs/entrega.md) | PDF revisado, até 20 páginas e 10 MB, com evidências reais |
 | P0.9 | Preparado | Adaptar roteiro e gravar demonstração após obter evidências. [Roteiro](docs/roteiro_video.md) | Vídeo 5–7 min, URL acessível aos avaliadores |
 | P0.10 | Pendente | Conferir equipe, créditos, regras, arquivos e limites do portal; capitão submete. [Entrega](docs/entrega.md) | Checklist revisado e confirmação de submissão |
 

@@ -218,7 +218,7 @@ def evidencias_modulos():
             s = ""
             for p, larg in ((diag, ".5"), (onda, "")):
                 if p.exists():
-                    s += "\n" + r"{\centering\includegraphics[width=%s\linewidth,height=3.9cm,keepaspectratio]{%s}\par}" % (larg, p.relative_to(REL).as_posix())
+                    s += "\n" + r"{\centering\includegraphics[width=%s\linewidth,height=%scm,keepaspectratio]{%s}\par}" % (larg, "6" if p is diag and mod in ("rv32im_core", "championchip_system") else "3.9", p.relative_to(REL).as_posix())
             if falta: s += "\n" + pend(f"\\texttt{{{esc(mod)}}}: " + " e ".join(falta))
             escrever(f"mod_{mod}.tex", s)
 

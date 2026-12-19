@@ -1,5 +1,13 @@
 # Histórico de consolidação
 
+## 19/12/2026 — Evidências da plataforma e relatório
+
+- Relatório da Fase 2 em `relatorio/`, com testbenches, waveforms e diagramas dos 26 módulos.
+- Montagem em blocos no ChipInventor: HDL exportado e comparação com o RTL.
+- Firmware oficial repetido no ChipInventor: PASS, 379 ciclos.
+- Netlist pós-layout comparada com o RTL em simulação funcional, sem atrasos.
+- Nenhuma alteração no RTL.
+
 ## 18/12/2026 — Auditoria de acervo
 
 Adiciona índices diretos de RTL, TBs, firmware e experimentos; recupera TBs históricos do monociclo a partir do commit original; distingue PASS histórico do firmware da validação final na plataforma e explicita arquivos experimentais ausentes. Nenhuma mudança no RTL congelado.

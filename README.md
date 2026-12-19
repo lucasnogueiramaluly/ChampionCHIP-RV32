@@ -10,16 +10,16 @@ Projeto para a Fase 2 da ChampionCHIP eXperience: implementação e validação 
 
 **[Guia da equipe](docs/COMECE_AQUI.md) · [Plano de trabalho e pendências](ROADMAP.md) · [Checklist da entrega](docs/entrega.md)**
 
-| Estado em 18/12/2026 | Situação |
+| Estado em 19/12/2026 | Situação |
 |---|---|
 | RTL de referência e validação local | Fonte congelada; acervo experimental parcial |
 | Implementação física do núcleo | Dois fluxos cloud completos; signoff multicorner e antena pendentes |
-| Montagem modular no ChipInventor | Pacote preparado; integração e equivalência ainda não demonstradas |
-| Firmware oficial | PASS histórico em simulação; evidências originais e confirmação na montagem final da plataforma pendentes |
-| TBs individuais na plataforma | Evidências finais pendentes |
-| Relatório, vídeo e submissão | Preparação em paralelo; entregáveis finais pendentes |
+| Montagem modular no ChipInventor | 16 instâncias e 112 ligações; HDL exportado simulado e igual ao RTL no firmware e em 50 programas, com os 7 módulos internos acrescentados. [Evidência](relatorio/evidencias/montagem_chipinventor/) |
+| Firmware oficial | PASS local e no ChipInventor: 379 ciclos, 249 instruções. [Evidência](relatorio/evidencias/firmware_chipinventor/) |
+| TBs individuais | 26 módulos com testbench, waveform local e diagrama da plataforma. [TBs](relatorio/tb/modulos/) · [Evidências](relatorio/evidencias/modulos/) |
+| Relatório, vídeo e submissão | [Rascunho do relatório](relatorio/relatorio_rascunho.pdf) pronto para revisão; vídeo, resposta da organização e submissão pendentes |
 
-**Prioridade imediata:** preservar os builds existentes, confirmar o top-level exigido, integrar e testar os blocos na plataforma e reunir as evidências. Relatório e roteiro podem avançar agora. Não é necessário redesenhar o processador. Atribuições serão combinadas pela equipe.
+**Prioridade imediata:** revisar o relatório, gravar o vídeo, confirmar com a organização o uso de pipeline e o top-level, e submeter. Não é necessário redesenhar o processador nem refazer a síntese.
 
 ## Acesso direto ao código e aos testes
 
@@ -30,8 +30,9 @@ Projeto para a Fase 2 da ChampionCHIP eXperience: implementação e validação 
 | Experimentos aritméticos | [experiments/](experiments/) |
 | Firmware oficial | [firmware/](firmware/) |
 | Resultados e relatórios | [resultados/](resultados/) |
+| Relatório da Fase 2 e evidências | [relatorio/](relatorio/) |
 
-**Firmware oficial:** PASS histórico registrado em simulação, 835 ciclos/249 instruções no multiciclo e 379/249 no pipeline. Recuperar logs, TB e waveform originais; repetir na montagem final do ChipInventor. Não confundir a aprovação anterior com uma validação ainda não demonstrada da montagem final.
+**Firmware oficial:** PASS em 835 ciclos/249 instruções no multiciclo (histórico) e 379/249 no pipeline, repetido localmente e no ChipInventor em 19/12/2026. A execução na plataforma usou o RTL em texto, não o HDL exportado do diagrama.
 
 **Acervo incompleto:** o RTL final está integralmente versionado, mas nem todos os TBs históricos, variantes de multiplicação, scripts e dados brutos dos sweeps foram recuperados. Consulte o [inventário de recuperação](docs/acervo.md).
 
