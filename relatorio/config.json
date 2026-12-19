@@ -13,7 +13,8 @@
       "rotulo": "80 MHz / 30\\%",
       "ambiente": "ChipInventor (OpenLane v1.1.1)",
       "pasta": "resultados/cloud_80MHz_u30",
-      "rtl_confirmado": false
+      "nota_config": "O \\texttt{config.json} foi reconstruído pela equipe a partir do \\texttt{config\\_in.tcl} gravado pelo OpenLane nesta execução, pois o pacote baixado da plataforma não o incluía. Os valores dos dois arquivos coincidem.",
+      "rtl_confirmado": true
     },
     "cloud_80MHz_u35": {
       "rotulo": "80 MHz / 35\\%",

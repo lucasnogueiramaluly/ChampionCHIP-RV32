@@ -1,0 +1,104 @@
+Firmware oficial:
+PASS netlist: firmware ate 0x004003ec, 379 ciclos, 302 buscas, 18 acessos a dados, 0 diferencas
+
+Programas aleatorios (semente = numero do programa):
+programa 1: PASS netlist: programa ate o EBREAK, 922 ciclos, 528 buscas, 121 acessos a dados, 0 diferencas
+programa 2: PASS netlist: programa ate o EBREAK, 967 ciclos, 549 buscas, 112 acessos a dados, 0 diferencas
+programa 3: PASS netlist: programa ate o EBREAK, 859 ciclos, 555 buscas, 95 acessos a dados, 0 diferencas
+programa 4: PASS netlist: programa ate o EBREAK, 867 ciclos, 563 buscas, 111 acessos a dados, 0 diferencas
+programa 5: PASS netlist: programa ate o EBREAK, 917 ciclos, 550 buscas, 98 acessos a dados, 0 diferencas
+programa 6: PASS netlist: firmware ate 0x004003ec, 397 ciclos, 280 buscas, 47 acessos a dados, 0 diferencas
+programa 7: PASS netlist: programa ate o EBREAK, 956 ciclos, 559 buscas, 99 acessos a dados, 0 diferencas
+programa 8: PASS netlist: programa ate o EBREAK, 847 ciclos, 549 buscas, 107 acessos a dados, 0 diferencas
+programa 9: PASS netlist: firmware ate 0x004003ec, 421 ciclos, 272 buscas, 43 acessos a dados, 0 diferencas
+programa 10: PASS netlist: programa ate o EBREAK, 904 ciclos, 555 buscas, 126 acessos a dados, 0 diferencas
+programa 11: PASS netlist: firmware ate 0x004003ec, 418 ciclos, 269 buscas, 47 acessos a dados, 0 diferencas
+programa 12: PASS netlist: programa ate o EBREAK, 882 ciclos, 550 buscas, 116 acessos a dados, 0 diferencas
+programa 13: PASS netlist: programa ate o EBREAK, 888 ciclos, 550 buscas, 100 acessos a dados, 0 diferencas
+programa 14: PASS netlist: programa ate o EBREAK, 879 ciclos, 560 buscas, 106 acessos a dados, 0 diferencas
+programa 15: PASS netlist: programa ate o EBREAK, 885 ciclos, 541 buscas, 102 acessos a dados, 0 diferencas
+programa 16: PASS netlist: firmware ate 0x004003ec, 440 ciclos, 276 buscas, 37 acessos a dados, 0 diferencas
+programa 17: PASS netlist: programa ate o EBREAK, 876 ciclos, 559 buscas, 96 acessos a dados, 0 diferencas
+programa 18: PASS netlist: firmware ate 0x004003ec, 430 ciclos, 269 buscas, 49 acessos a dados, 0 diferencas
+programa 19: PASS netlist: firmware ate 0x004003ec, 415 ciclos, 282 buscas, 48 acessos a dados, 0 diferencas
+programa 20: PASS netlist: programa ate o EBREAK, 899 ciclos, 566 buscas, 97 acessos a dados, 0 diferencas
+programa 21: PASS netlist: firmware ate 0x004003ec, 453 ciclos, 280 buscas, 43 acessos a dados, 0 diferencas
+programa 22: PASS netlist: firmware ate 0x004003ec, 382 ciclos, 279 buscas, 42 acessos a dados, 0 diferencas
+programa 23: PASS netlist: firmware ate 0x004003ec, 427 ciclos, 273 buscas, 51 acessos a dados, 0 diferencas
+programa 24: PASS netlist: firmware ate 0x004003ec, 433 ciclos, 278 buscas, 44 acessos a dados, 0 diferencas
+programa 25: PASS netlist: programa ate o EBREAK, 901 ciclos, 561 buscas, 108 acessos a dados, 0 diferencas
+programa 26: PASS netlist: programa ate o EBREAK, 870 ciclos, 544 buscas, 122 acessos a dados, 0 diferencas
+programa 27: PASS netlist: programa ate o EBREAK, 934 ciclos, 554 buscas, 109 acessos a dados, 0 diferencas
+programa 28: PASS netlist: programa ate o EBREAK, 881 ciclos, 538 buscas, 100 acessos a dados, 0 diferencas
+programa 29: PASS netlist: programa ate o EBREAK, 877 ciclos, 551 buscas, 111 acessos a dados, 0 diferencas
+programa 30: PASS netlist: firmware ate 0x004003ec, 413 ciclos, 274 buscas, 41 acessos a dados, 0 diferencas
+programa 31: PASS netlist: programa ate o EBREAK, 916 ciclos, 545 buscas, 110 acessos a dados, 0 diferencas
+programa 32: PASS netlist: firmware ate 0x004003ec, 430 ciclos, 279 buscas, 40 acessos a dados, 0 diferencas
+programa 33: PASS netlist: programa ate o EBREAK, 889 ciclos, 555 buscas, 103 acessos a dados, 0 diferencas
+programa 34: PASS netlist: firmware ate 0x004003ec, 464 ciclos, 277 buscas, 37 acessos a dados, 0 diferencas
+programa 35: PASS netlist: programa ate o EBREAK, 925 ciclos, 561 buscas, 105 acessos a dados, 0 diferencas
+programa 36: PASS netlist: programa ate o EBREAK, 843 ciclos, 553 buscas, 100 acessos a dados, 0 diferencas
+programa 37: PASS netlist: programa ate o EBREAK, 877 ciclos, 545 buscas, 105 acessos a dados, 0 diferencas
+programa 38: PASS netlist: firmware ate 0x004003ec, 420 ciclos, 283 buscas, 44 acessos a dados, 0 diferencas
+programa 39: PASS netlist: programa ate o EBREAK, 863 ciclos, 550 buscas, 118 acessos a dados, 0 diferencas
+programa 40: PASS netlist: programa ate o EBREAK, 918 ciclos, 544 buscas, 113 acessos a dados, 0 diferencas
+programa 41: PASS netlist: programa ate o EBREAK, 847 ciclos, 551 buscas, 102 acessos a dados, 0 diferencas
+programa 42: PASS netlist: programa ate o EBREAK, 838 ciclos, 560 buscas, 109 acessos a dados, 0 diferencas
+programa 43: PASS netlist: programa ate o EBREAK, 830 ciclos, 547 buscas, 103 acessos a dados, 0 diferencas
+programa 44: PASS netlist: programa ate o EBREAK, 854 ciclos, 542 buscas, 109 acessos a dados, 0 diferencas
+programa 45: PASS netlist: programa ate o EBREAK, 835 ciclos, 567 buscas, 106 acessos a dados, 0 diferencas
+programa 46: PASS netlist: programa ate o EBREAK, 886 ciclos, 549 buscas, 94 acessos a dados, 0 diferencas
+programa 47: PASS netlist: programa ate o EBREAK, 882 ciclos, 543 buscas, 120 acessos a dados, 0 diferencas
+programa 48: PASS netlist: programa ate o EBREAK, 881 ciclos, 558 buscas, 99 acessos a dados, 0 diferencas
+programa 49: PASS netlist: firmware ate 0x004003ec, 428 ciclos, 283 buscas, 44 acessos a dados, 0 diferencas
+programa 50: PASS netlist: programa ate o EBREAK, 927 ciclos, 555 buscas, 106 acessos a dados, 0 diferencas
+programa 51: PASS netlist: programa ate o EBREAK, 985 ciclos, 549 buscas, 108 acessos a dados, 0 diferencas
+programa 52: PASS netlist: programa ate o EBREAK, 930 ciclos, 546 buscas, 119 acessos a dados, 0 diferencas
+programa 53: PASS netlist: programa ate o EBREAK, 926 ciclos, 558 buscas, 108 acessos a dados, 0 diferencas
+programa 54: PASS netlist: firmware ate 0x004003ec, 428 ciclos, 274 buscas, 36 acessos a dados, 0 diferencas
+programa 55: PASS netlist: firmware ate 0x004003ec, 392 ciclos, 276 buscas, 44 acessos a dados, 0 diferencas
+programa 56: PASS netlist: programa ate o EBREAK, 876 ciclos, 550 buscas, 106 acessos a dados, 0 diferencas
+programa 57: PASS netlist: programa ate o EBREAK, 818 ciclos, 549 buscas, 104 acessos a dados, 0 diferencas
+programa 58: PASS netlist: programa ate o EBREAK, 957 ciclos, 540 buscas, 116 acessos a dados, 0 diferencas
+programa 59: PASS netlist: programa ate o EBREAK, 841 ciclos, 563 buscas, 113 acessos a dados, 0 diferencas
+programa 60: PASS netlist: programa ate o EBREAK, 911 ciclos, 546 buscas, 99 acessos a dados, 0 diferencas
+programa 61: PASS netlist: programa ate o EBREAK, 866 ciclos, 543 buscas, 117 acessos a dados, 0 diferencas
+programa 62: PASS netlist: programa ate o EBREAK, 881 ciclos, 550 buscas, 103 acessos a dados, 0 diferencas
+programa 63: PASS netlist: programa ate o EBREAK, 920 ciclos, 541 buscas, 110 acessos a dados, 0 diferencas
+programa 64: PASS netlist: firmware ate 0x004003ec, 450 ciclos, 272 buscas, 46 acessos a dados, 0 diferencas
+programa 65: PASS netlist: firmware ate 0x004003ec, 420 ciclos, 285 buscas, 36 acessos a dados, 0 diferencas
+programa 66: PASS netlist: programa ate o EBREAK, 882 ciclos, 568 buscas, 119 acessos a dados, 0 diferencas
+programa 67: PASS netlist: firmware ate 0x004003ec, 451 ciclos, 278 buscas, 54 acessos a dados, 0 diferencas
+programa 68: PASS netlist: firmware ate 0x004003ec, 394 ciclos, 284 buscas, 35 acessos a dados, 0 diferencas
+programa 69: PASS netlist: firmware ate 0x004003ec, 439 ciclos, 275 buscas, 42 acessos a dados, 0 diferencas
+programa 70: PASS netlist: firmware ate 0x004003ec, 457 ciclos, 280 buscas, 46 acessos a dados, 0 diferencas
+programa 71: PASS netlist: programa ate o EBREAK, 928 ciclos, 556 buscas, 100 acessos a dados, 0 diferencas
+programa 72: PASS netlist: firmware ate 0x004003ec, 413 ciclos, 270 buscas, 48 acessos a dados, 0 diferencas
+programa 73: PASS netlist: programa ate o EBREAK, 895 ciclos, 544 buscas, 99 acessos a dados, 0 diferencas
+programa 74: PASS netlist: programa ate o EBREAK, 897 ciclos, 565 buscas, 112 acessos a dados, 0 diferencas
+programa 75: PASS netlist: programa ate o EBREAK, 834 ciclos, 553 buscas, 110 acessos a dados, 0 diferencas
+programa 76: PASS netlist: programa ate o EBREAK, 852 ciclos, 557 buscas, 112 acessos a dados, 0 diferencas
+programa 77: PASS netlist: firmware ate 0x004003ec, 445 ciclos, 272 buscas, 49 acessos a dados, 0 diferencas
+programa 78: PASS netlist: firmware ate 0x004003ec, 421 ciclos, 279 buscas, 40 acessos a dados, 0 diferencas
+programa 79: PASS netlist: programa ate o EBREAK, 866 ciclos, 544 buscas, 103 acessos a dados, 0 diferencas
+programa 80: PASS netlist: programa ate o EBREAK, 913 ciclos, 551 buscas, 103 acessos a dados, 0 diferencas
+programa 81: PASS netlist: programa ate o EBREAK, 883 ciclos, 566 buscas, 108 acessos a dados, 0 diferencas
+programa 82: PASS netlist: programa ate o EBREAK, 897 ciclos, 566 buscas, 96 acessos a dados, 0 diferencas
+programa 83: PASS netlist: firmware ate 0x004003ec, 473 ciclos, 282 buscas, 55 acessos a dados, 0 diferencas
+programa 84: PASS netlist: programa ate o EBREAK, 945 ciclos, 545 buscas, 96 acessos a dados, 0 diferencas
+programa 85: PASS netlist: firmware ate 0x004003ec, 418 ciclos, 285 buscas, 42 acessos a dados, 0 diferencas
+programa 86: PASS netlist: firmware ate 0x004003ec, 414 ciclos, 282 buscas, 44 acessos a dados, 0 diferencas
+programa 87: PASS netlist: programa ate o EBREAK, 918 ciclos, 558 buscas, 118 acessos a dados, 0 diferencas
+programa 88: PASS netlist: programa ate o EBREAK, 942 ciclos, 555 buscas, 104 acessos a dados, 0 diferencas
+programa 89: PASS netlist: programa ate o EBREAK, 816 ciclos, 560 buscas, 107 acessos a dados, 0 diferencas
+programa 90: PASS netlist: programa ate o EBREAK, 910 ciclos, 547 buscas, 114 acessos a dados, 0 diferencas
+programa 91: PASS netlist: programa ate o EBREAK, 894 ciclos, 556 buscas, 105 acessos a dados, 0 diferencas
+programa 92: PASS netlist: programa ate o EBREAK, 937 ciclos, 554 buscas, 98 acessos a dados, 0 diferencas
+programa 93: PASS netlist: programa ate o EBREAK, 874 ciclos, 569 buscas, 98 acessos a dados, 0 diferencas
+programa 94: PASS netlist: firmware ate 0x004003ec, 399 ciclos, 283 buscas, 48 acessos a dados, 0 diferencas
+programa 95: PASS netlist: programa ate o EBREAK, 942 ciclos, 552 buscas, 103 acessos a dados, 0 diferencas
+programa 96: PASS netlist: programa ate o EBREAK, 899 ciclos, 559 buscas, 120 acessos a dados, 0 diferencas
+programa 97: PASS netlist: programa ate o EBREAK, 901 ciclos, 554 buscas, 117 acessos a dados, 0 diferencas
+programa 98: PASS netlist: programa ate o EBREAK, 867 ciclos, 551 buscas, 109 acessos a dados, 0 diferencas
+programa 99: PASS netlist: firmware ate 0x004003ec, 404 ciclos, 272 buscas, 42 acessos a dados, 0 diferencas
+programa 100: PASS netlist: programa ate o EBREAK, 886 ciclos, 567 buscas, 105 acessos a dados, 0 diferencas

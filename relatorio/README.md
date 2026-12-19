@@ -33,6 +33,7 @@ Tabelas, resumo, texto sobre timing e antena e lista de limitações são refeit
 | Descrição dos módulos | `secoes/modulos/*.tex` |
 | Diagrama e waveform de um módulo | `evidencias/modulos/<módulo>/diagrama.png` e `waveform.png` |
 | Testbenches dos módulos | `tb/modulos/`; rode `bash scripts/modulos.sh` para refazer logs e waveforms |
+| Comparação netlist × RTL | `bash scripts/netlist.sh <top.nl.v>`; copie `build/netlist/netlist.log` para `evidencias/sintese/<id>/` |
 | Datapath do ChipInventor | `evidencias/datapath.png` |
 | Codificação das instruções | `docs/isa.md` (lido na compilação) |
 | Campanhas de verificação | `resultados/validacao_historica/` e `dados/verificacao.json` |

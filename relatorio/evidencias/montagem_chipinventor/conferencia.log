@@ -1,0 +1,3 @@
+# hdl.v gerado pelo ChipInventor (projeto ChampionCHIP_RV32_Blocks) comparado com o RTL, com os 7 módulos internos acrescentados para simular
+PASS netlist: firmware ate 0x004003ec, 379 ciclos, 302 buscas, 18 acessos a dados, 0 diferencas
+Aprovados: 51 de 51

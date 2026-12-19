@@ -1,0 +1,3 @@
+# Arquivos grandes da síntese: estão na release do GitHub e vão na submissão
+evidencias/sintese/**/*.gds
+evidencias/sintese/**/*.v

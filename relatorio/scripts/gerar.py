@@ -179,6 +179,17 @@ def limitacoes(r):
     i.append(r"\texttt{ECALL} e \texttt{EBREAK} levam a um trap terminal, sem CSRs nem modo privilegiado")
     return "\\begin{itemize}\n" + "\n".join(f"  \\item {x};" for x in i)[:-1] + ".\n\\end{itemize}"
 
+def texto_netlist(id_):
+    """Resumo da comparação netlist x RTL (scripts/netlist.sh), lido do log."""
+    log = EVI/"sintese"/id_/"netlist.log"
+    if not log.exists(): return "A equipe confirmou que esta execução usou o RTL do repositório. " + pend("anexar a comparação entre netlist e RTL")
+    l = re.findall(r"(PASS|FAIL) netlist: .*?(\d+) ciclos.*?(\d+) diferencas", log.read_text())
+    assert l and all(e == "PASS" and d == "0" for e, _, d in l), "a comparação entre netlist e RTL tem falhas"
+    ciclos = f"{sum(int(c) for _, c, _ in l):,}".replace(",", ".")
+    return (f"\\textbf{{Netlist e RTL.}} A netlist pós-layout foi simulada ao lado do RTL do repositório, com as saídas comparadas a cada ciclo. "
+            f"O firmware oficial chegou ao fim em {l[0][1]}~ciclos, e {len(l)-1}~programas aleatórios também terminaram, sem nenhuma diferença em {ciclos}~ciclos. "
+            "A simulação é funcional, sem atrasos; o timing é avaliado na Tabela~\\ref{tab:timing}.")
+
 def arquivos_sintese(r):
     d = EVI/"sintese"/r["id"]
     itens = [("GDSII", "*.gds"), ("Netlist GL", "*.v"), ("Configuração", "config.json")]
@@ -205,7 +216,7 @@ def evidencias_modulos():
             diag, onda = d/"diagrama.png", d/"waveform.png"
             falta = [n for n, p in (("diagrama do ChipInventor", diag), ("waveform do testbench", onda)) if not p.exists()]
             s = ""
-            for p, larg in ((diag, ".75"), (onda, "")):
+            for p, larg in ((diag, ".5"), (onda, "")):
                 if p.exists():
                     s += "\n" + r"{\centering\includegraphics[width=%s\linewidth,height=3.9cm,keepaspectratio]{%s}\par}" % (larg, p.relative_to(REL).as_posix())
             if falta: s += "\n" + pend(f"\\texttt{{{esc(mod)}}}: " + " e ".join(falta))
@@ -307,15 +318,16 @@ def main():
     escrever("sintese_local.tex", tabela_local())
     escrever("sintese_timing.tex", tabela_timing(r))
     escrever("sintese_texto.tex", texto_sintese(r))
-    escrever("sintese_arquivos.tex", arquivos_sintese(r))
-    escrever("sintese_rtl.tex", "A netlist desta execução corresponde ao RTL congelado do repositório." if r["rtl_ok"]
+    escrever("sintese_arquivos.tex", arquivos_sintese(r) + "\n\n\\smallskip " + cfg["execucoes"][pid].get("nota_config", ""))
+    escrever("sintese_rtl.tex", texto_netlist(pid) if r["rtl_ok"]
              else pend("confirmar que o RTL desta execução é o do repositório"))
     escrever("limitacoes.tex", limitacoes(r))
     escrever("layout.tex", imagem([EVI/"sintese"/pid/"layout.png"], "width=.62\\linewidth,height=8.5cm,keepaspectratio",
                                   f"imagem do GDSII da execução {esc(pid)}"))
     dp = EVI/"datapath.png"
     escrever("datapath_nativo.tex", (r"\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=8cm,keepaspectratio]{evidencias/datapath.png}"
-             r"\caption{Datapath montado no ChipInventor.}\end{figure}") if dp.exists() else pend("captura do datapath montado no ChipInventor"))
+             r"\caption{Datapath montado no ChipInventor: \texttt{pipeline\_control} no centro e os 15 blocos ligados a ele.}\end{figure}"
+             "\n" r"A montagem tem 16 instâncias, 92 ligações internas e 20 portas externas. O \texttt{hdl.v} gerado pela plataforma traz os módulos do desenho, mas não os sete módulos internos que eles usam (como \texttt{muldiv} e \texttt{barrel\_shifter}). Com esses sete acrescentados, a simulação coincidiu ciclo a ciclo com o RTL no firmware oficial e em 50 programas aleatórios. A síntese entregue não partiu deste diagrama: usou o mesmo RTL, enviado em texto ao projeto \texttt{ChampionCHIP\_RV32\_Pipeline}.") if dp.exists() else pend("captura do datapath montado no ChipInventor"))
     evidencias_modulos(); isa(); verificacao()
     for tex in (REL/"secoes").rglob("*.tex"):
         pendencias.extend(re.findall(r"\\pendente\{([^}]*)\}", tex.read_text()))
