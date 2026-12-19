@@ -1,0 +1,43 @@
+\subsection{Multiplicação (Zmmul)}
+
+\textbf{Multiplicador} (\cod{muldiv}, \cod{csa_step}). Um multiplicador $32\times32$ combinacional teria área e atraso altos. Aqui, o operando B é processado em quatro dígitos de 8 bits. Em cada passo, uma árvore carry-save soma os produtos parciais ao acumulador sem propagar o carry por toda a palavra, e 8 bits do resultado ficam prontos:
+\[ T_i = A\cdot b_i + C_i,\qquad P_i = T_i \bmod 256,\qquad C_{i+1} = \lfloor T_i/256 \rfloor . \]
+
+\textbf{Controle e correção de sinal} (\cod{rv32im_m_extension}). O circuito multiplica sem sinal. Para MULH e MULHSU, a parte alta $H_u$ é corrigida com subtrações feitas na própria ULA:
+\[ H = H_u - (A<0\;?\;B:0) - (B<0\;?\;A:0) \pmod{2^{32}}, \]
+em que a segunda correção vale apenas para MULH. Os quatro passos não equivalem à latência total: captura, término e correção acrescentam ciclos.
+
+A Figura~\ref{fig:fsm} mostra a máquina de estados desse controle.
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[font=\sffamily\footnotesize,e/.style={draw,rounded corners=8pt,fill=azul!12,minimum width=1.9cm,minimum height=.75cm},a/.style={-{Latex[length=2mm]}}]
+\node[e] (i) at (0,0) {IDLE}; \node[e] (w) at (3.6,0) {WAIT\_M}; \node[e] (ca) at (8.2,0) {CORR\_A};
+\node[e] (cb) at (11.2,0) {CORR\_B}; \node[e] (f) at (14.2,0) {FINISH};
+\draw[a] (i)--(w) node[midway,above]{início};
+\draw[a] (w)--(ca) node[midway,above,align=center,font=\sffamily\scriptsize]{pronto,\\MULH/MULHSU};
+\draw[a] (ca)--(cb); \draw[a] (cb)--(f);
+\draw[a] (w.south)--++(0,-.45)-|([xshift=.4cm]i.south); \node[below] at (2.1,-.85) {pronto, MUL/MULHU};
+\draw[a] (f.north)--++(0,.45)-|(i.north);
+\end{tikzpicture}
+\caption{Máquina de estados de \cod{rv32im_m_extension}. Em WAIT\_M, o multiplicador executa os quatro passos; CORR\_A e CORR\_B aplicam as correções de sinal.}\label{fig:fsm}
+\end{figure}
+
+A arquitetura foi escolhida após 141 avaliações, que incluem referências repetidas. A Tabela~\ref{tab:mul} resume as principais. A árvore Wallace com CLA de 8 bits teve o menor atraso entre as opções de quatro passos.
+
+\begin{table}[H]\centering\small
+\caption{Alternativas de multiplicador, em síntese isolada (Nangate45).}\label{tab:mul}
+\begin{tabular}{lrrr}\toprule
+Arquitetura & Passos & Área (kGE) & Atraso (ns) \\ \midrule
+Soma e deslocamento & 32 & 1,299 & 1,173 \\
+Booth com árvore Dadda e CLA de 4 bits & 4 & 2,918 & 1,249 \\
+Árvore Dadda de 8 bits & 4 & 3,203 & 1,598 \\
+\textbf{Wallace carry-save com CLA de 8 bits} & \textbf{4} & \textbf{3,810} & \textbf{0,722} \\
+Combinacional completo & 1 & 10,430 & 2,452 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+Esses valores usam outra tecnologia e servem só para comparar as alternativas entre si.
+
+\evidencia{muldiv}
+\evidencia{csa_step}
+\evidencia{rv32im_m_extension}

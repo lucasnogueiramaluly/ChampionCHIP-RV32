@@ -1,0 +1,37 @@
+% Não digite resultados aqui: troque "execucao_principal" em config.json.
+\section{Resultados OpenLane}\label{sec:openlane}
+
+A implementação física foi feita no \sinAmbiente, com o PDK SKY130 e a biblioteca \cod{sky130_fd_sc_hd} (execução \sinRun).
+
+\input{build/gerado/sintese_texto}
+
+\input{build/gerado/sintese_rtl}
+
+\begin{table}[H]\centering\small
+\caption{Resultados físicos. Em negrito, a execução apresentada.}\label{tab:fisico}
+\input{build/gerado/sintese_tabela}
+\end{table}
+
+\begin{table}[H]\centering\small
+\caption{Timing pós-layout da execução apresentada, por corner e extração de parasitas.}\label{tab:timing}
+\input{build/gerado/sintese_timing}
+\end{table}
+
+\subsection*{Exploração local}
+
+Antes das execuções na plataforma, o núcleo foi implementado localmente no OpenLane com outras frequências (Tabela~\ref{tab:local}). Versões e estratégias de síntese diferem das usadas no ChipInventor, por isso os valores não são diretamente comparáveis com os da Tabela~\ref{tab:fisico}.
+
+\begin{table}[H]\centering\small
+\caption{Algumas implementações locais, todas com DRC Magic e LVS sem erros.}\label{tab:local}
+\input{build/gerado/sintese_local}
+\end{table}
+
+\begin{figure}[H]\centering
+\input{build/gerado/layout}
+\caption{Layout final (GDSII).}\label{fig:layout}
+\end{figure}
+
+\begin{table}[H]\centering\small
+\caption{Arquivos entregues, todos da mesma execução.}\label{tab:arquivos}
+\input{build/gerado/sintese_arquivos}
+\end{table}

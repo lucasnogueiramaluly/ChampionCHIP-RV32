@@ -1,0 +1,17 @@
+\section{Instruções suportadas}
+
+\begin{table}[H]\centering\small
+\caption{Cobertura da ISA.}\label{tab:isa}
+\input{build/gerado/isa_cobertura}
+\end{table}
+
+{\small\input{build/gerado/isa_lista}\par}
+
+\cod{FENCE} é aceita sem efeito adicional, pois o núcleo executa e conclui os acessos à memória em ordem. \cod{ECALL} e \cod{EBREAK} interrompem a execução e ativam a saída \cod{trap}. Instruções fora da lista, como as de divisão, são tratadas como ilegais e também levam a \cod{trap}.
+
+\begin{table}[H]\centering\footnotesize
+\caption{Codificação das instruções (F3 = funct3; ``--'' = campo não usado).}\label{tab:codificacao}
+\input{build/gerado/isa_codificacao}
+\end{table}
+
+\cod{ECALL} e \cod{EBREAK} têm os mesmos campos e diferem pela palavra completa: \cod{0x00000073} e \cod{0x00100073}.

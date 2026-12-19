@@ -1,0 +1,5 @@
+\subsection{CRC (Xicrc)}
+
+\textbf{Unidade de CRC} (\cod{xicrc}). Calcula o CRC-16 com polinômio $x^{16}+x^{12}+x^5+1$ (\cod{0x1021}), do bit mais significativo para o menos significativo, sobre 8, 16 ou 32 bits de \cod{rs1}. O valor inicial vem de \cod{rs2[15:0]}, o que permite encadear instruções para blocos maiores. Não há XOR final, e o resultado é estendido com zeros. O circuito é combinacional.
+
+\evidencia{xicrc}

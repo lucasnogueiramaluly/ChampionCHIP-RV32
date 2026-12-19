@@ -1,0 +1,12 @@
+\subsection{Acesso à memória}
+
+\textbf{Unidade de load/store} (\cod{load_unit} e \cod{store_unit}). No store, posiciona o dado e gera a máscara de quatro bits que indica quais bytes escrever. No load, extrai o byte ou a meia palavra e aplica a extensão de sinal ou de zeros. Acessos desalinhados geram \cod{trap}.
+
+\evidencia{load_unit}
+\evidencia{store_unit}
+
+\textbf{Decodificador de endereços e memórias} (\cod{champion_memory_map}, \cod{champion_rom}, \cod{champion_ram}). Encaminha cada acesso à ROM (\cod{0x00400000}) ou à RAM (\cod{0x10010000}) e devolve erro para endereços sem memória e para escrita na ROM. A ROM também atende loads, porque guarda constantes; nesse conflito, o acesso a dados tem prioridade sobre a busca. Na simulação, a ROM tem 2~KiB e a RAM, 8~KiB.
+
+\evidencia{champion_memory_map}
+\evidencia{champion_rom}
+\evidencia{champion_ram}

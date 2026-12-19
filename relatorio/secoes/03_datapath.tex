@@ -1,0 +1,42 @@
+\section{Datapath}
+
+A Figura~\ref{fig:datapath} mostra o caminho de dados e a unidade de controle. As barras verticais são os registradores entre estágios.
+
+\begin{figure}[H]\centering
+\resizebox{\linewidth}{!}{\input{secoes/figura_datapath}}
+\caption{Datapath do núcleo (diagrama conceitual). Linhas tracejadas: controle; linhas azuis: encaminhamento e redirecionamento.}\label{fig:datapath}
+\end{figure}
+
+\input{build/gerado/datapath_nativo}
+
+\subsection{Interface do núcleo}
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Sinais externos do núcleo (E = entrada, S = saída).}\label{tab:interface}
+\begin{tabular}{lll}\toprule
+Sinais & Dir. & Função \\ \midrule
+\cod{clk}, \cod{rst} & E & Clock e reset síncrono, ativo em nível alto \\
+\cod{imem_req_valid}, \cod{imem_req_addr[29:0]} & S & Pedido de instrução (endereço de palavra) \\
+\cod{imem_req_ready} & E & Pedido aceito \\
+\cod{imem_resp_valid}, \cod{imem_resp_data[31:0]}, \cod{imem_resp_error} & E & Instrução devolvida ou erro \\
+\cod{imem_resp_ready} & S & Resposta aceita \\
+\cod{dmem_req_valid}, \cod{dmem_req_addr[29:0]}, \cod{dmem_req_write} & S & Pedido de leitura ou escrita \\
+\cod{dmem_req_wdata[31:0]}, \cod{dmem_req_mask[3:0]} & S & Dado e bytes a escrever \\
+\cod{dmem_req_ready} & E & Pedido aceito \\
+\cod{dmem_resp_valid}, \cod{dmem_resp_data[31:0]}, \cod{dmem_resp_error} & E & Dado lido, confirmação ou erro \\
+\cod{dmem_resp_ready} & S & Resposta aceita \\
+\cod{trap} & S & Execução interrompida por exceção \\ \bottomrule
+\end{tabular}
+\end{table}
+
+Essa interface cumpre o papel dos sinais \cod{address_o}, \cod{we_o}, \cod{oe_o} e \cod{bw_o} do Block Guide e acrescenta a confirmação de cada transferência, o que permite memórias com latência variável. O reset leva o PC a \cod{0x00400000} e esvazia o pipeline. Os registradores \cod{x1} a \cod{x31} não são zerados e devem ser iniciados pelo programa.
+
+\subsection{Controle do pipeline}
+
+\begin{itemize}
+  \item \textbf{Dependência de dados:} os seletores de encaminhamento são calculados em ID e registrados em ID/EX, o que tira a comparação de endereços do caminho crítico de EX. O resultado mais recente tem prioridade, e \cod{x0} nunca é encaminhado.
+  \item \textbf{Uso após load:} a instrução dependente espera o dado chegar da memória. O endereço calculado nunca é encaminhado como se fosse o dado.
+  \item \textbf{Desvios:} são resolvidos em EX. Se o desvio é tomado, as instruções mais jovens são descartadas, inclusive uma resposta de busca ainda em trânsito.
+  \item \textbf{Multiplicação:} a instrução ocupa EX até a unidade sinalizar o término.
+  \item \textbf{Exceções:} instrução ilegal, acesso desalinhado ou erro de barramento bloqueiam as instruções seguintes e ativam \cod{trap}; a instrução com falha não altera registradores.
+\end{itemize}

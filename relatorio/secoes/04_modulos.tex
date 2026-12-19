@@ -1,0 +1,24 @@
+\section{Módulos e testbenches}
+
+Esta seção descreve os módulos na ordem do fluxo de dados. As figuras trazem o diagrama de blocos do ChipInventor e o waveform do testbench individual. O código completo está no repositório.
+
+\input{secoes/modulos/a_decodificacao}
+\input{secoes/modulos/b_ula}
+\input{secoes/modulos/c_multiplicacao}
+\input{secoes/modulos/d_crc}
+\input{secoes/modulos/e_desvio}
+\input{secoes/modulos/f_memoria}
+\input{secoes/modulos/g_nucleo}
+
+\subsection{Verificação do núcleo completo}
+
+Além dos testes por módulo, o núcleo foi comparado instrução a instrução com modelos independentes (Tabela~\ref{tab:verificacao}). Os testes variam latência de memória, dependências, desvios, exceções e momento do reset.
+
+\begin{table}[H]\centering\small
+\caption{Campanhas de verificação do núcleo.}\label{tab:verificacao}
+\input{build/gerado/verificacao}
+\end{table}
+
+A campanha diferencial reúne dois perfis: o da competição e um experimental com divisão. As demais linhas contam só o perfil da competição. As campanhas são de 17/12/2026 e usaram os mesmos 23 arquivos de RTL do repositório, conferidos por hash.
+
+O QEMU confirma as instruções padrão; a extensão Xicrc, própria da competição, foi conferida com o modelo em Python e com o firmware oficial. Somador, deslocador, comparador e CRC também tiveram sua função provada para todas as entradas com SAT, no Yosys. \pendente{anexar o log das provas formais}

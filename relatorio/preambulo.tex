@@ -1,0 +1,33 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern,microtype}
+\usepackage[a4paper,margin=2.1cm,headheight=14pt]{geometry}
+\usepackage{graphicx,float,booktabs,tabularx,enumitem,xcolor,amsmath}
+\usepackage{caption,fancyhdr,titlesec,fancyvrb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[hidelinks]{hyperref}
+\definecolor{azul}{HTML}{1B5E8C}
+\definecolor{aviso}{HTML}{B3261E}
+\graphicspath{{./}}
+\setlist{nosep,leftmargin=1.4em}
+\emergencystretch=1.5em
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\titleformat{\section}{\Large\bfseries\color{azul}}{\thesection}{.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{.6em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\titlespacing*{\subsection}{0pt}{9pt}{2pt}
+\titlespacing*{\subsubsection}{0pt}{7pt}{1pt}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small ChampionCHIP-RV32}\rhead{\small ChampionCHIP eXperience -- Fase 2}\cfoot{\small\thepage}
+
+% Marca visível do que ainda falta. compilar.sh --final recusa o PDF se sobrar alguma.
+\newcommand{\pendente}[1]{\textcolor{aviso}{\textbf{[Pendente:} #1\textbf{]}}}
+\newcommand{\caixapendente}[1]{\fcolorbox{aviso}{white}{\parbox[c][2.6cm][c]{.6\linewidth}{\centering #1}}}
+% Diagrama e waveform de um módulo: evidencias/modulos/<nome>/{diagrama,waveform}.png
+\newcommand{\evidencia}[1]{\input{build/gerado/mod_#1.tex}}
+\newcommand{\cod}[1]{\texttt{\detokenize{#1}}}

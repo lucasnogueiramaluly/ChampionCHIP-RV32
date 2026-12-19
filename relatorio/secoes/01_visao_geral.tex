@@ -1,0 +1,48 @@
+\section{Visão geral do projeto}
+
+O ChampionCHIP-RV32 é um processador RISC-V de 32 bits, escalar e em ordem, com pipeline de cinco estágios. Ele implementa as 47 instruções pedidas pela competição: a base RV32I, a extensão de multiplicação Zmmul e a extensão Xicrc, que calcula CRC-16 em hardware. O objetivo foi obter um núcleo rápido em ciclos e compacto em área, verificado por métodos independentes e levado até o layout em SKY130.
+
+\begin{table}[H]\centering\small
+\caption{Principais resultados.}\label{tab:resumo}
+\begin{tabular}{ll}\toprule
+Firmware oficial & \fwEstado{}, com \cod{x4} = \texttt{\fwXquatro} \\
+Desempenho no firmware & \fwCiclos{} ciclos para \fwInstr{} instruções (CPI \fwCPI) \\
+Ganho sobre a versão multiciclo & \fwSpeedup$\times$ no mesmo clock (antes: 835 ciclos) \\
+Cobertura da ISA & 47 de 47 instruções (\cod{ECALL} e \cod{EBREAK} com trap simplificado) \\
+Layout & \sinDie~mm² de die, densidade final de \sinDens, clock alvo de \sinMHz~MHz \\
+Situação do timing & \sinResumoTiming{} (Seção~\ref{sec:openlane}) \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Arquitetura e funcionamento}
+
+Cada instrução passa por busca (IF), decodificação (ID), execução (EX), memória (MEM) e escrita (WB). Até cinco instruções ficam em andamento ao mesmo tempo e, no melhor caso, uma termina por ciclo. Os principais recursos são:
+
+\begin{itemize}
+  \item \textbf{Encaminhamento de resultados:} EX recebe valores diretamente de MEM e WB, sem esperar a escrita no banco de registradores.
+  \item \textbf{Fila de busca de três entradas:} separa a memória de instruções da decodificação e absorve variações de latência.
+  \item \textbf{Somador carry-lookahead de 16 bits (CLA-16):} reduz o caminho crítico da ULA.
+  \item \textbf{Multiplicador iterativo carry-save:} processa 8 bits por passo, em quatro passos, com área bem menor que a de um multiplicador combinacional.
+  \item \textbf{CRC combinacional:} cada instrução de CRC usa um único ciclo de EX.
+\end{itemize}
+
+O núcleo acessa as memórias por interfaces \emph{ready/valid}. A memória de instruções começa em \cod{0x00400000} e a de dados, em \cod{0x10010000}, como define o Block Guide. O layout contém o núcleo; as memórias são modelos comportamentais usados na simulação do sistema.
+
+\subsection{Por que um pipeline}
+
+O Block Guide descreve uma implementação multiciclo, mas admite outras organizações da arquitetura. O projeto partiu de um núcleo RV32I monociclo próprio, passou por uma versão multiciclo e chegou ao pipeline. A Tabela~\ref{tab:evolucao} mostra o efeito das decisões. Só dividir em estágios quase não reduziu os ciclos, porque as dependências causavam esperas. O encaminhamento e a reorganização da busca reduziram os ciclos; depois, a preparação antecipada dos seletores e o CLA-16 reduziram o atraso.
+
+\begin{table}[H]\centering\small
+\caption{Evolução da microarquitetura no firmware de referência (estimativas pré-layout em SKY130).}\label{tab:evolucao}
+\begin{tabular}{lrrrr}\toprule
+Versão & Área (µm²) & Atraso (ns) & Ciclos & CPI \\ \midrule
+Multiciclo & 83.164 & 6,457 & 835 & 3,353 \\
+Pipeline sem encaminhamento & -- & -- & 815 & 3,273 \\
+Pipeline inicial com encaminhamento & 93.296 & 7,138 & 589 & 2,365 \\
+Pipeline com busca reorganizada & 102.759 & 7,086 & 379 & 1,522 \\
+Seletores de encaminhamento antecipados & 102.030 & 5,752 & 379 & 1,522 \\
+\textbf{Versão final, com CLA-16} & \textbf{\preArea} & \textbf{\preAtraso} & \textbf{\fwCiclos} & \textbf{\fwCPI} \\ \bottomrule
+\end{tabular}
+\end{table}
+
+Esses resultados vêm das campanhas de desenvolvimento; a linha final foi conferida com a síntese arquivada e com a execução da Seção~\ref{sec:firmware}. Os atrasos são anteriores ao layout e servem para comparar versões entre si. A frequência do circuito roteado é tratada na Seção~\ref{sec:openlane}.

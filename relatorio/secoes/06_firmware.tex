@@ -1,0 +1,15 @@
+\section{Demonstração do firmware}\label{sec:firmware}
+
+O firmware oficial da Fase 2 tem \fwPalavras{} palavras e começa em \cod{0x00400000}. Ele testa as instruções em sequência. Se todas passam, escreve zero em \cod{x4} e entra no laço em \cod{0x004003ec}; se alguma falha, escreve \cod{0xFFFFFFFF} e entra no laço em \cod{0x004003f4}.
+
+O testbench só aprova a execução se a instrução do laço de sucesso for concluída com \cod{x4} igual a zero. O resultado foi \textbf{\fwEstado}: \fwInstr{} instruções concluídas antes do laço final, em \fwCiclos{} ciclos (CPI \fwCPI). \input{build/gerado/firmware_aviso}
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{evidencias/firmware/waveform.png}
+\caption{Waveform do firmware, gerado a partir do VCD da simulação. Na parte inferior, \texttt{x4} passa de indefinido a zero após a instrução \texttt{00000213} (\texttt{li x4, 0}), e o PC chega a \texttt{004003ec}.}\label{fig:firmware}
+\end{figure}
+
+Trechos inicial e final do log do testbench:
+\VerbatimInput[fontsize=\footnotesize,frame=single,rulecolor=\color{black!40}]{build/gerado/firmware_log.txt}
+
+A execução foi feita localmente no Icarus Verilog, com o RTL do repositório. O \cod{firmware.txt} é o do repositório oficial, commit \texttt{\fwCommit}, com SHA-256 iniciado em \texttt{\fwHash}. \pendente{repetir no ChipInventor, plataforma obrigatória pelo item 1.4 do edital, e trocar log e waveform}

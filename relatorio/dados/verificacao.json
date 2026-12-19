@@ -1,0 +1,11 @@
+{
+  "_leia": "Campanhas sem JSON bruto no repositório. Fonte: docs/verificacao.md. Se o RTL mudar, estes números deixam de valer até nova execução.",
+  "campanhas_documentadas": [
+    {
+      "nome": "Diferencial: modelo Python $\\times$ RTL (dois perfis)",
+      "pass": 1210,
+      "total": 1210,
+      "instrucoes": 4146905
+    }
+  ]
+}

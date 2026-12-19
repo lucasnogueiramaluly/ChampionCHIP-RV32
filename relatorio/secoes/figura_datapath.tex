@@ -1,0 +1,61 @@
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\footnotesize,
+  b/.style={draw,fill=white,rounded corners=1pt,align=center,minimum height=.85cm,minimum width=2.1cm,inner sep=2pt},
+  m/.style={b,fill=black!8}, c/.style={b,fill=azul!12}, reg/.style={draw,fill=azul!25,minimum width=.32cm,minimum height=7.4cm,inner sep=0},
+  d/.style={-{Latex[length=2mm]}}, k/.style={d,dashed,black!65}, f/.style={d,azul,thick}]
+% registradores de pipeline
+\foreach \x/\n in {3.2/{IF\,/\,ID},7.6/{ID\,/\,EX},14.6/{EX\,/\,MEM},18.4/{MEM\,/\,WB}}{\node[reg] at (\x,1.7) {};\node[font=\sffamily\scriptsize,rotate=90] at (\x,1.7) {\n};}
+\foreach \x/\n in {1.2/IF,5.4/ID,11.1/EX,16.5/MEM,20/WB} \node[font=\sffamily\bfseries] at (\x,7.6) {\n};
+% IF
+\node[b] (pc) at (1.2,4.4) {PC};
+\node[b] (fe) at (1.2,2.4) {Busca\\ready/valid};
+\node[b] (fifo) at (1.2,.4) {Fila de\\3 entradas};
+\node[m] (imem) at (1.2,-3.6) {IMEM (ROM)};
+\draw[d] (pc)--(fe); \draw[d] (fe)--(fifo); \draw[d] (fifo.east)--(3.04,.4);
+\draw[d,{Latex[length=2mm]}-{Latex[length=2mm]}] (fe.west)--++(-.35,0)|-(imem.west);
+% ID
+\node[c] (cu) at (5.4,6.15) {Unidade de controle\\\texttt{control\_unit}};
+\node[b] (pci) at (5.4,4.4) {PC+4, PC+imm};
+\node[b] (imm) at (5.4,2.4) {Imediato\\\texttt{imm\_gen}};
+\node[b] (rf) at (5.4,.4) {Registradores\\\texttt{register\_file}};
+\draw (3.36,2.4)--(3.8,2.4); \draw (3.8,.4)--(3.8,6.15);
+\draw[d] (3.8,6.15)--(cu.west); \draw[d] (3.8,4.4)--(pci.west); \draw[d] (3.8,2.4)--(imm.west); \draw[d] (3.8,.4)--(rf.west);
+\draw[d] (imm)--(pci);
+\draw[d] (pci.east)--(7.44,4.4); \draw[d] (imm.east)--(7.44,2.4); \draw[d] (rf.east)--(7.44,.4);
+\draw[k] (cu.east)-|(7.6,5.4);
+% EX
+\node[b,minimum width=1.5cm,minimum height=2.7cm] (fw) at (9,1.1) {Muxes de\\encami-\\nhamento\\e fonte B};
+\node[b] (br) at (11.5,4.75) {Desvio / próx. PC\\\texttt{branch\_control}};
+\node[b] (crc) at (11.5,3.2) {CRC\\\texttt{xicrc}};
+\node[b] (alu) at (11.5,2) {ULA (CLA-16)\\\texttt{alu}};
+\node[b] (mul) at (11.5,.75) {Multiplicação\\\texttt{m\_extension}};
+\node[b] (st) at (11.5,-.65) {Alinhamento\\\texttt{store\_unit}};
+\node[b,minimum width=.85cm,minimum height=2.9cm] (sel) at (13.75,2) {\rotatebox{90}{Seleção de resultado}};
+\draw[d] (7.76,1.1)--(fw.west);
+\draw (fw.east)--(10.05,1.1); \draw (10.05,3.2)--(10.05,-.65);
+\draw[d] (10.05,3.2)--(crc.west); \draw[d] (10.05,2)--(alu.west); \draw[d] (10.05,.75)--(mul.west); \draw[d] (10.05,-.65)--(st.west);
+\draw[d] (7.76,4.75)--(br.west);
+\draw[d] (crc.east)--(13.325,3.2); \draw[d] (alu.east)--(13.325,2); \draw[d] (mul.east)--(13.325,.75);
+\draw[d] (sel.east)--(14.44,2); \draw[d] (st.east)--(14.44,-.65);
+\draw[d] (13.1,2) |- (br.east);
+% MEM
+\node[b] (da) at (16.5,2) {Acesso a dados\\ready/valid};
+\node[b] (ld) at (16.5,.2) {Extração\\\texttt{load\_unit}};
+\node[m] (dmem) at (16.5,-3.6) {DMEM (SRAM)};
+\draw[d] (14.76,2)--(da.west); \draw[d] (da)--(ld); \draw[d] (ld.east)--(18.24,.2);
+\draw[d,{Latex[length=2mm]}-{Latex[length=2mm]}] (ld.south)--(dmem.north);
+\draw[d] (14.76,3.6)--(18.24,3.6) node[midway,above,font=\sffamily\scriptsize]{resultado sem memória};
+% WB
+\node[b,minimum width=1.7cm] (wb) at (20,2) {Escrita e\\retirada};
+\draw[d] (18.56,2)--(wb.west);
+% retornos: MEM, WB e escrita no banco, em trilhos separados
+\draw[f] (14.6,-2)--(14.6,-2.15)-|(8.75,-.25);
+\draw[f] (20.5,1.575)|-(9.25,-2.65)--(9.25,-.25);
+\draw[d] (19.6,1.575)|-(5.4,-1.35)--(rf.south);
+\draw[f] (br.north)|-(1.2,6.95)--(pc.north);
+\node[azul,font=\sffamily\scriptsize,fill=white,inner sep=1pt] at (11.6,-2.4) {encaminhamento de MEM e WB};
+\node[azul,font=\sffamily\scriptsize,fill=white,inner sep=1pt] at (9.6,6.95) {redirecionamento};
+\node[font=\sffamily\scriptsize,fill=white,inner sep=1pt] at (16.6,-1.35) {escrita em rd};
+% perigos
+\node[c,minimum width=5cm] (hz) at (9,-3.6) {Detecção de dependências e bloqueios};
+\draw[k] (hz.west)-|(3.2,-2); \draw[k] (7.6,-3.175)--(7.6,-2);
+\end{tikzpicture}
