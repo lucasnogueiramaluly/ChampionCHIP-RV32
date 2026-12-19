@@ -32,6 +32,7 @@ Tabelas, resumo, texto sobre timing e antena e lista de limitações são refeit
 | Texto de cada tópico | `secoes/01_*.tex` a `07_*.tex` |
 | Descrição dos módulos | `secoes/modulos/*.tex` |
 | Diagrama e waveform de um módulo | `evidencias/modulos/<módulo>/diagrama.png` e `waveform.png` |
+| Testbenches dos módulos | `tb/modulos/`; rode `bash scripts/modulos.sh` para refazer logs e waveforms |
 | Datapath do ChipInventor | `evidencias/datapath.png` |
 | Codificação das instruções | `docs/isa.md` (lido na compilação) |
 | Campanhas de verificação | `resultados/validacao_historica/` e `dados/verificacao.json` |

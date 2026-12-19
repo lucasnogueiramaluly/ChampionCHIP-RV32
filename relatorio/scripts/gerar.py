@@ -205,11 +205,9 @@ def evidencias_modulos():
             diag, onda = d/"diagrama.png", d/"waveform.png"
             falta = [n for n, p in (("diagrama do ChipInventor", diag), ("waveform do testbench", onda)) if not p.exists()]
             s = ""
-            tem = [p for p in (diag, onda) if p.exists()]
-            if tem:
-                larg = ".48" if len(tem) == 2 else ".7"
-                s += r"\begin{center}" + "\\hfill\n".join(
-                    r"\includegraphics[width=%s\linewidth,height=4.2cm,keepaspectratio]{%s}" % (larg, p.relative_to(REL).as_posix()) for p in tem) + r"\end{center}"
+            for p, larg in ((diag, ".75"), (onda, "")):
+                if p.exists():
+                    s += "\n" + r"{\centering\includegraphics[width=%s\linewidth,height=3.9cm,keepaspectratio]{%s}\par}" % (larg, p.relative_to(REL).as_posix())
             if falta: s += "\n" + pend(f"\\texttt{{{esc(mod)}}}: " + " e ".join(falta))
             escrever(f"mod_{mod}.tex", s)
 
@@ -291,6 +289,9 @@ def main():
     m += macro("docIntegrantes", ", ".join(map(esc, eq["integrantes"])) or pend("integrantes"))
     m += macro("docRepo", cfg["repositorio"])
     m += macro("docVideo", r"\url{%s}" % cfg["video_url"] if cfg["video_url"] else pend("link do vídeo"))
+    logs = [re.search(r"^PASS \w+: (\d+)", p.read_text(), re.M) for p in (EVI/"modulos").glob("*/simulacao.log")]
+    m += macro("docTbModulos", str(sum(map(bool, logs))))
+    m += macro("docTbVerificacoes", f"{sum(int(x[1]) for x in logs if x):,}".replace(",", "."))
     m += macro("docRevisao", "Todo o material foi revisado pelos integrantes da equipe." if cfg["revisado_pela_equipe"] else pend("confirmar a revisão do material pela equipe"))
     m += macro("sinMHz", br(1000/r["periodo"], 0)) + macro("sinDie", br(r["die"], 4)) + macro("sinWns", br(r["wns"], 2, True))
     m += macro("sinDens", "n/d" if r["util"] is None else br(r["util"], 2)+r"\%")

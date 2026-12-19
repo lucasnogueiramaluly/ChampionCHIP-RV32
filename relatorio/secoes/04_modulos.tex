@@ -2,6 +2,8 @@
 
 Esta seção descreve os módulos na ordem do fluxo de dados. As figuras trazem o diagrama de blocos do ChipInventor e o waveform do testbench individual. O código completo está no repositório.
 
+Os \docTbModulos{} módulos têm testbench próprio, com resposta esperada calculada à parte do RTL: casos dirigidos primeiro, aleatórios depois. Todos passaram no Icarus Verilog, com \docTbVerificacoes{} verificações ao todo. Para conferir os próprios testes, um defeito foi inserido em cada módulo, e os 26 testbenches o detectaram. Cada waveform mostra um trecho da simulação; valores de vários bits estão em hexadecimal.
+
 \input{secoes/modulos/a_decodificacao}
 \input{secoes/modulos/b_ula}
 \input{secoes/modulos/c_multiplicacao}
