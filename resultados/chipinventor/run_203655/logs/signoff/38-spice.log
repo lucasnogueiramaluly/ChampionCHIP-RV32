@@ -1,0 +1,1136 @@
+
+Magic 8.3 revision 483 - Compiled on Sun Jun  2 18:57:41 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.466-0-gbdc9412
+Reading LEF data from file /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef.
+This action cannot be undone.
+LEF read, Line 78 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 79 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 112 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 114 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 115 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 121 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 122 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 123 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 156 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 164 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 165 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 167 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 168 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 169 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 206 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 207 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 209 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 210 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 211 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 248 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 249 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 251 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 252 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 253 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 290 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 291 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read: Processed 797 lines.
+Reading DEF data from file /chipinventor/OpenLane/designs/spm/runs/RUN_2026.12.17_20.36.56/results/routing/top.def.
+This action cannot be undone.
+  Processed 4 vias total.
+Cell sky130_fd_sc_hd__diode_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__decap_3 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__fill_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__decap_8 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_ef_sc_hd__decap_12 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__decap_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__decap_6 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__fill_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__tapvpwrvgnd_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor2_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or3b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and2_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkbuf_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__inv_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__buf_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__inv_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand2_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or4_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21oi_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or2b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and4b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and2b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkbuf_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor2_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__buf_6 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__buf_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a22o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand2_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or2_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand2_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor2_8 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__buf_8 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21o_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand2b_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a2bb2o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21oi_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__buf_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__mux2_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or2_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and3_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a31o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__xor2_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21o_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a221o_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkbuf_8 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a221o_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__mux2_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__xnor2_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__mux2_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and4_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o221a_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o221a_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or2b_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a32o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21oi_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a221o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o221ai_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or2_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a221oi_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21ai_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or3_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o211a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o221a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and3b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a311o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o22a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o31a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a211o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o22ai_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o211ai_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and2_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21ai_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor2_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__xnor2_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or4b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or3_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and3_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor3_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or4_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or4_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkbuf_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor3b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or3_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21ai_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__buf_12 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a221oi_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor2b_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or3b_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and2_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__xor2_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a211oi_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21ba_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o211a_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21bai_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o32a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o31a_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a2111o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o311a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o211ai_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o2111a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o2bb2a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand3_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o221ai_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor4_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o22ai_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a211o_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o2111ai_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and4bb_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a41o_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o31ai_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o211ai_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a2111oi_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o211a_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o31ai_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a22oi_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21bo_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand4_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21bo_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a22oi_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a22o_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a22oi_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a311oi_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor3b_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkinv_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__mux4_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a31o_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__xnor2_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__xor2_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o311ai_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a31oi_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor2b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o311a_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o2111a_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o31a_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor2b_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21ba_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21a_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21boi_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nor3_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21boi_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a221oi_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and3b_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o41a_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or4bb_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand2_8 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or4b_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__or4bb_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and3_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and4bb_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a31oi_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__and4_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a2bb2o_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a2bb2o_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a22o_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a21boi_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o21ba_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__o2bb2a_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand3b_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand2b_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__nand3b_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__a31oi_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__dfxtp_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__dfxtp_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__dfxtp_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkbuf_16 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkinvlp_4 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkinv_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__inv_8 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkinvlp_2 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkinv_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__bufinv_16 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__inv_6 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__clkinv_8 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__inv_12 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__dlygate4sd3_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__dlymetal6s2s_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__dlygate4sd1_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+Cell sky130_fd_sc_hd__dlymetal6s4s_1 read from path /root/.volare/volare/sky130/versions/bdc9412b3e468c102d01b7cf6337be06ec6e9c9a/sky130A/libs.ref/sky130_fd_sc_hd/maglef
+  Processed 52984 subcell instances total.
+  Processed 176 pins total.
+  Processed 2 special nets total.
+  Processed 14137 nets total.
+DEF read: Processed 300905 lines.
+Moving label "VGND" from metal1 to via1 in cell top.
+Moving label "_00000_" from metal1 to via1 in cell top.
+Moving label "_00014_" from metal1 to via1 in cell top.
+Moving label "_00017_" from metal1 to via1 in cell top.
+Moving label "_00018_" from metal1 to via1 in cell top.
+Moving label "_00020_" from metal1 to via1 in cell top.
+Moving label "_00025_" from metal1 to via1 in cell top.
+Moving label "_00028_" from metal1 to via1 in cell top.
+Moving label "_00038_" from metal1 to via1 in cell top.
+Moving label "_00047_" from metal1 to via1 in cell top.
+Moving label "_00050_" from metal1 to via1 in cell top.
+Moving label "_00058_" from metal1 to via1 in cell top.
+Moving label "_00061_" from metal1 to via1 in cell top.
+Moving label "_00064_" from metal1 to via1 in cell top.
+Moving label "_00065_" from metal1 to via1 in cell top.
+Moving label "_00067_" from metal1 to via1 in cell top.
+Moving label "_00077_" from metal1 to via1 in cell top.
+Moving label "_00086_" from metal1 to via1 in cell top.
+Moving label "_00092_" from metal1 to via1 in cell top.
+Moving label "_00113_" from metal1 to via1 in cell top.
+Moving label "_00128_" from metal1 to via1 in cell top.
+Moving label "_00142_" from metal1 to via1 in cell top.
+Moving label "_00143_" from metal1 to via1 in cell top.
+Moving label "_00145_" from metal1 to via1 in cell top.
+Moving label "_00148_" from metal1 to via1 in cell top.
+Moving label "_00153_" from metal1 to via1 in cell top.
+Moving label "_00156_" from metal1 to via1 in cell top.
+Moving label "_00160_" from metal1 to via1 in cell top.
+Moving label "_00161_" from metal1 to via1 in cell top.
+Moving label "_00166_" from metal1 to via1 in cell top.
+Moving label "_00174_" from metal1 to via1 in cell top.
+Moving label "_00177_" from metal1 to via1 in cell top.
+Moving label "_00178_" from metal1 to via1 in cell top.
+Moving label "_00180_" from metal1 to via1 in cell top.
+Moving label "_00181_" from metal1 to via1 in cell top.
+Moving label "_00215_" from metal1 to via1 in cell top.
+Moving label "_00217_" from metal1 to via1 in cell top.
+Moving label "_00221_" from metal1 to via1 in cell top.
+Moving label "_00223_" from metal1 to via1 in cell top.
+Moving label "_00225_" from metal1 to via1 in cell top.
+Moving label "_00238_" from metal1 to via1 in cell top.
+Moving label "_00262_" from metal1 to via1 in cell top.
+Moving label "_00265_" from metal1 to via1 in cell top.
+Moving label "_00268_" from metal1 to via1 in cell top.
+Moving label "_00269_" from metal1 to viali in cell top.
+Moving label "_00270_" from metal2 to via1 in cell top.
+Moving label "_00274_" from metal1 to via1 in cell top.
+Moving label "_00275_" from metal1 to viali in cell top.
+Moving label "_00288_" from metal1 to via1 in cell top.
+Moving label "_00290_" from metal1 to via1 in cell top.
+Moving label "_00292_" from metal1 to via1 in cell top.
+Moving label "_00293_" from metal1 to viali in cell top.
+Moving label "_00300_" from metal1 to via1 in cell top.
+Moving label "_00309_" from metal1 to via1 in cell top.
+Moving label "_00311_" from metal1 to via1 in cell top.
+Moving label "_00328_" from metal1 to via1 in cell top.
+Moving label "_00351_" from metal1 to via1 in cell top.
+Moving label "_00355_" from metal1 to via1 in cell top.
+Moving label "_00357_" from metal1 to via1 in cell top.
+Moving label "_00370_" from metal1 to via1 in cell top.
+Moving label "_00371_" from metal1 to via1 in cell top.
+Moving label "_00373_" from metal1 to via1 in cell top.
+Moving label "_00374_" from metal1 to via1 in cell top.
+Moving label "_00387_" from metal1 to via1 in cell top.
+Moving label "_00402_" from metal1 to via1 in cell top.
+Moving label "_00405_" from metal1 to via1 in cell top.
+Moving label "_00413_" from metal1 to via1 in cell top.
+Moving label "_00419_" from metal1 to via1 in cell top.
+Moving label "_00441_" from metal1 to via1 in cell top.
+Moving label "_00445_" from metal1 to via1 in cell top.
+Moving label "_00450_" from metal1 to via1 in cell top.
+Moving label "_00457_" from metal1 to via1 in cell top.
+Moving label "_00473_" from metal1 to via1 in cell top.
+Moving label "_00474_" from metal1 to via1 in cell top.
+Moving label "_00478_" from metal1 to via1 in cell top.
+Moving label "_00479_" from metal1 to via1 in cell top.
+Moving label "_00490_" from metal1 to via1 in cell top.
+Moving label "_00495_" from metal1 to via1 in cell top.
+Moving label "_00497_" from metal1 to via1 in cell top.
+Moving label "_00508_" from metal1 to via1 in cell top.
+Moving label "_00514_" from metal1 to via1 in cell top.
+Moving label "_00517_" from metal1 to via1 in cell top.
+Moving label "_00521_" from metal1 to via1 in cell top.
+Moving label "_00523_" from metal1 to via1 in cell top.
+Moving label "_00525_" from metal1 to via1 in cell top.
+Moving label "_00531_" from metal1 to via1 in cell top.
+Moving label "_00533_" from metal1 to via1 in cell top.
+Moving label "_00540_" from metal1 to via1 in cell top.
+Moving label "_00544_" from metal1 to via1 in cell top.
+Moving label "_00549_" from metal1 to via1 in cell top.
+Moving label "_00551_" from metal1 to via1 in cell top.
+Moving label "_00553_" from metal1 to via1 in cell top.
+Moving label "_00554_" from metal1 to via1 in cell top.
+Moving label "_00570_" from metal1 to via1 in cell top.
+Moving label "_00578_" from metal1 to via1 in cell top.
+Moving label "_00584_" from metal1 to via1 in cell top.
+Moving label "_00591_" from metal1 to viali in cell top.
+Moving label "_00592_" from metal1 to via1 in cell top.
+Moving label "_00610_" from metal1 to via1 in cell top.
+Moving label "_00622_" from metal1 to via1 in cell top.
+Moving label "_00642_" from metal1 to viali in cell top.
+Moving label "_00645_" from metal1 to via1 in cell top.
+Moving label "_00653_" from metal1 to via1 in cell top.
+Moving label "_00662_" from metal1 to via1 in cell top.
+Moving label "_00668_" from metal1 to via1 in cell top.
+Moving label "_00669_" from metal1 to via1 in cell top.
+Moving label "_00680_" from metal1 to via1 in cell top.
+Moving label "_00686_" from metal1 to via1 in cell top.
+Moving label "_00690_" from metal1 to via1 in cell top.
+Moving label "_00691_" from metal1 to via1 in cell top.
+Moving label "_00696_" from metal1 to via1 in cell top.
+Moving label "_00702_" from metal1 to via1 in cell top.
+Moving label "_00707_" from metal1 to via1 in cell top.
+Moving label "_00709_" from metal1 to via1 in cell top.
+Moving label "_00716_" from metal1 to via1 in cell top.
+Moving label "_00723_" from metal1 to via1 in cell top.
+Moving label "_00725_" from metal1 to via1 in cell top.
+Moving label "_00728_" from metal1 to via1 in cell top.
+Moving label "_00729_" from metal1 to via1 in cell top.
+Moving label "_00735_" from metal1 to via1 in cell top.
+Moving label "_00739_" from metal1 to via1 in cell top.
+Moving label "_00742_" from metal1 to via1 in cell top.
+Moving label "_00753_" from metal1 to via1 in cell top.
+Moving label "_00755_" from metal1 to via1 in cell top.
+Moving label "_00767_" from metal1 to via1 in cell top.
+Moving label "_00768_" from metal1 to via1 in cell top.
+Moving label "_00772_" from metal1 to via1 in cell top.
+Moving label "_00774_" from metal1 to via1 in cell top.
+Moving label "_00775_" from metal1 to via1 in cell top.
+Moving label "_00781_" from metal1 to via1 in cell top.
+Moving label "_00785_" from metal1 to via1 in cell top.
+Moving label "_00791_" from metal1 to via1 in cell top.
+Moving label "_00793_" from metal1 to via1 in cell top.
+Moving label "_00798_" from metal1 to via1 in cell top.
+Moving label "_00800_" from metal1 to via1 in cell top.
+Moving label "_00804_" from metal1 to via1 in cell top.
+Moving label "_00813_" from metal1 to via1 in cell top.
+Moving label "_00823_" from metal1 to via1 in cell top.
+Moving label "_00827_" from metal1 to via1 in cell top.
+Moving label "_00838_" from metal1 to via1 in cell top.
+Moving label "_00839_" from metal1 to via1 in cell top.
+Moving label "_00848_" from metal1 to via1 in cell top.
+Moving label "_00850_" from metal1 to via1 in cell top.
+Moving label "_00855_" from metal1 to via1 in cell top.
+Moving label "_00856_" from metal1 to via1 in cell top.
+Moving label "_00863_" from metal1 to via1 in cell top.
+Moving label "_00867_" from metal1 to via1 in cell top.
+Moving label "_00870_" from metal1 to via1 in cell top.
+Moving label "_00871_" from metal1 to via1 in cell top.
+Moving label "_00874_" from metal1 to via1 in cell top.
+Moving label "_00878_" from metal1 to via1 in cell top.
+Moving label "_00881_" from metal1 to via1 in cell top.
+Moving label "_00885_" from metal1 to via1 in cell top.
+Moving label "_00887_" from metal1 to via1 in cell top.
+Moving label "_00889_" from metal1 to via1 in cell top.
+Moving label "_00893_" from metal1 to via1 in cell top.
+Moving label "_00906_" from metal1 to via1 in cell top.
+Moving label "_00912_" from metal1 to via1 in cell top.
+Moving label "_00917_" from metal1 to via1 in cell top.
+Moving label "_00920_" from metal1 to via1 in cell top.
+Moving label "_00928_" from metal1 to via1 in cell top.
+Moving label "_00942_" from metal1 to via1 in cell top.
+Moving label "_00946_" from metal1 to via1 in cell top.
+Moving label "_00947_" from metal1 to via1 in cell top.
+Moving label "_00951_" from metal1 to via1 in cell top.
+Moving label "_00952_" from metal1 to via1 in cell top.
+Moving label "_00953_" from metal1 to via1 in cell top.
+Moving label "_00960_" from metal1 to via1 in cell top.
+Moving label "_00963_" from metal1 to via1 in cell top.
+Moving label "_00968_" from metal1 to via1 in cell top.
+Moving label "_00978_" from metal1 to via1 in cell top.
+Moving label "_00986_" from metal1 to via1 in cell top.
+Moving label "_00987_" from metal1 to via1 in cell top.
+Moving label "_00991_" from metal1 to via1 in cell top.
+Moving label "_00993_" from metal1 to via1 in cell top.
+Moving label "_00998_" from metal1 to via1 in cell top.
+Moving label "_01001_" from metal1 to via1 in cell top.
+Moving label "_01019_" from metal1 to via1 in cell top.
+Moving label "_01021_" from metal1 to via1 in cell top.
+Moving label "_01026_" from metal1 to via1 in cell top.
+Moving label "_01029_" from metal1 to via1 in cell top.
+Moving label "_01031_" from metal1 to via1 in cell top.
+Moving label "_01033_" from metal1 to via1 in cell top.
+Moving label "_01042_" from metal1 to via1 in cell top.
+Moving label "_01043_" from metal1 to via1 in cell top.
+Moving label "_01044_" from metal1 to via1 in cell top.
+Moving label "_01046_" from metal1 to via1 in cell top.
+Moving label "_01059_" from metal1 to via1 in cell top.
+Moving label "_01069_" from metal1 to via1 in cell top.
+Moving label "_01071_" from metal1 to via1 in cell top.
+Moving label "_01075_" from metal1 to via1 in cell top.
+Moving label "_01086_" from metal1 to via1 in cell top.
+Moving label "_01088_" from metal1 to via1 in cell top.
+Moving label "_01089_" from metal1 to via1 in cell top.
+Moving label "_01091_" from metal1 to via1 in cell top.
+Moving label "_01094_" from metal1 to via1 in cell top.
+Moving label "_01099_" from metal1 to via1 in cell top.
+Moving label "_01102_" from metal1 to via1 in cell top.
+Moving label "_01103_" from metal1 to via1 in cell top.
+Moving label "_01105_" from metal1 to via1 in cell top.
+Moving label "_01109_" from metal1 to via1 in cell top.
+Moving label "_01110_" from metal1 to via1 in cell top.
+Moving label "_01111_" from metal1 to via1 in cell top.
+Moving label "_01115_" from metal1 to via1 in cell top.
+Moving label "_01120_" from metal1 to via1 in cell top.
+Moving label "_01123_" from metal1 to via1 in cell top.
+Moving label "_01141_" from metal1 to via1 in cell top.
+Moving label "_01144_" from metal1 to via1 in cell top.
+Moving label "_01151_" from metal1 to via1 in cell top.
+Moving label "_01153_" from metal1 to via1 in cell top.
+Moving label "_01159_" from metal1 to via1 in cell top.
+Moving label "_01168_" from metal1 to via1 in cell top.
+Moving label "_01171_" from metal1 to via1 in cell top.
+Moving label "_01173_" from metal1 to via1 in cell top.
+Moving label "_01174_" from metal1 to via1 in cell top.
+Moving label "_01176_" from metal1 to via1 in cell top.
+Moving label "_01192_" from metal1 to via1 in cell top.
+Moving label "_01195_" from metal1 to via1 in cell top.
+Moving label "_01201_" from metal1 to via1 in cell top.
+Moving label "_01231_" from metal1 to via1 in cell top.
+Moving label "_01247_" from metal1 to via1 in cell top.
+Moving label "_01249_" from metal1 to via1 in cell top.
+Moving label "_01256_" from metal1 to via1 in cell top.
+Moving label "_01261_" from metal1 to via1 in cell top.
+Moving label "_01262_" from metal1 to via1 in cell top.
+Moving label "_01268_" from metal1 to via1 in cell top.
+Moving label "_01269_" from metal1 to via1 in cell top.
+Moving label "_01313_" from metal1 to via1 in cell top.
+Moving label "_01314_" from metal1 to via1 in cell top.
+Moving label "_01325_" from metal1 to via1 in cell top.
+Moving label "_01348_" from metal1 to via1 in cell top.
+Moving label "_01372_" from metal1 to via1 in cell top.
+Moving label "_01373_" from metal1 to via1 in cell top.
+Moving label "_01383_" from metal1 to via1 in cell top.
+Moving label "_01384_" from metal1 to via1 in cell top.
+Moving label "_01385_" from metal1 to via1 in cell top.
+Moving label "_01396_" from metal1 to via1 in cell top.
+Moving label "_01412_" from metal1 to via1 in cell top.
+Moving label "_01414_" from metal1 to via1 in cell top.
+Moving label "_01423_" from metal1 to via1 in cell top.
+Moving label "_01426_" from metal1 to via1 in cell top.
+Moving label "_01433_" from metal1 to via1 in cell top.
+Moving label "_01435_" from metal1 to via1 in cell top.
+Moving label "_01437_" from metal1 to via1 in cell top.
+Moving label "_01444_" from metal1 to via1 in cell top.
+Moving label "_01452_" from metal1 to via1 in cell top.
+Moving label "_01455_" from metal1 to via1 in cell top.
+Moving label "_01459_" from metal1 to via1 in cell top.
+Moving label "_01460_" from metal1 to via1 in cell top.
+Moving label "_01465_" from metal1 to via1 in cell top.
+Moving label "_01474_" from metal1 to via1 in cell top.
+Moving label "_01475_" from metal1 to via1 in cell top.
+Moving label "_01481_" from metal1 to via1 in cell top.
+Moving label "_01485_" from metal1 to via1 in cell top.
+Moving label "_01494_" from metal1 to via1 in cell top.
+Moving label "_01497_" from metal1 to via1 in cell top.
+Moving label "_01498_" from metal1 to via1 in cell top.
+Moving label "_01505_" from metal1 to via1 in cell top.
+Moving label "_01512_" from metal1 to via1 in cell top.
+Moving label "_01513_" from metal1 to via1 in cell top.
+Moving label "_01514_" from metal1 to via1 in cell top.
+Moving label "_01521_" from metal1 to via1 in cell top.
+Moving label "_01525_" from metal1 to via1 in cell top.
+Moving label "_01528_" from metal1 to via1 in cell top.
+Moving label "_01529_" from metal1 to via1 in cell top.
+Moving label "_01534_" from metal1 to via1 in cell top.
+Moving label "_01536_" from metal1 to via1 in cell top.
+Moving label "_01540_" from metal1 to via1 in cell top.
+Moving label "_01546_" from metal1 to via1 in cell top.
+Moving label "_01548_" from metal1 to via1 in cell top.
+Moving label "_01549_" from metal1 to via1 in cell top.
+Moving label "_01552_" from metal1 to via1 in cell top.
+Moving label "_01555_" from metal1 to via1 in cell top.
+Moving label "_01556_" from metal1 to via1 in cell top.
+Moving label "_01560_" from metal1 to via1 in cell top.
+Moving label "_01561_" from metal1 to via1 in cell top.
+Moving label "_01569_" from metal1 to via1 in cell top.
+Moving label "_01577_" from metal1 to via1 in cell top.
+Moving label "_01578_" from metal1 to via1 in cell top.
+Moving label "_01581_" from metal1 to via1 in cell top.
+Moving label "_01585_" from metal1 to via1 in cell top.
+Moving label "_01587_" from metal1 to via1 in cell top.
+Moving label "_01589_" from metal1 to via1 in cell top.
+Moving label "_01590_" from metal1 to via1 in cell top.
+Moving label "_01591_" from metal1 to via1 in cell top.
+Moving label "_01595_" from metal1 to via1 in cell top.
+Moving label "_01598_" from metal1 to via1 in cell top.
+Moving label "_01599_" from metal1 to via1 in cell top.
+Moving label "_01602_" from metal1 to via1 in cell top.
+Moving label "_01627_" from metal1 to via1 in cell top.
+Moving label "_01630_" from metal1 to via1 in cell top.
+Moving label "_01632_" from metal1 to via1 in cell top.
+Moving label "_01636_" from metal1 to via1 in cell top.
+Moving label "_01641_" from metal1 to via1 in cell top.
+Moving label "_01642_" from metal1 to via1 in cell top.
+Moving label "_01645_" from metal1 to via1 in cell top.
+Moving label "_01651_" from metal1 to viali in cell top.
+Moving label "_01659_" from metal1 to via1 in cell top.
+Moving label "_01670_" from metal1 to via1 in cell top.
+Moving label "_01672_" from metal1 to via1 in cell top.
+Moving label "_01677_" from metal1 to via1 in cell top.
+Moving label "_01680_" from metal1 to via1 in cell top.
+Moving label "_01681_" from metal1 to via1 in cell top.
+Moving label "_01683_" from metal1 to via1 in cell top.
+Moving label "_01690_" from metal1 to via1 in cell top.
+Moving label "_01698_" from metal1 to via1 in cell top.
+Moving label "_01705_" from metal1 to via1 in cell top.
+Moving label "_01712_" from metal1 to via1 in cell top.
+Moving label "_01717_" from metal1 to via1 in cell top.
+Moving label "_01719_" from metal1 to via1 in cell top.
+Moving label "_01721_" from metal1 to via1 in cell top.
+Moving label "_01724_" from metal1 to via1 in cell top.
+Moving label "_01735_" from metal1 to via1 in cell top.
+Moving label "_01737_" from metal1 to via1 in cell top.
+Moving label "_01741_" from metal1 to via1 in cell top.
+Moving label "_01750_" from metal1 to via1 in cell top.
+Moving label "_01753_" from metal1 to via1 in cell top.
+Moving label "_01759_" from metal1 to via1 in cell top.
+Moving label "_01761_" from metal1 to via1 in cell top.
+Moving label "_01772_" from metal1 to via1 in cell top.
+Moving label "_01775_" from metal1 to via1 in cell top.
+Moving label "_01784_" from metal1 to via1 in cell top.
+Moving label "_01785_" from metal1 to via1 in cell top.
+Moving label "_01787_" from metal1 to via1 in cell top.
+Moving label "_01793_" from metal1 to via1 in cell top.
+Moving label "_01795_" from metal1 to via1 in cell top.
+Moving label "_01798_" from metal1 to via1 in cell top.
+Moving label "_01799_" from metal1 to via1 in cell top.
+Moving label "_01800_" from metal1 to via1 in cell top.
+Moving label "_01802_" from metal1 to via1 in cell top.
+Moving label "_01803_" from metal1 to via1 in cell top.
+Moving label "_01805_" from metal1 to via1 in cell top.
+Moving label "_01808_" from metal1 to via1 in cell top.
+Moving label "_01812_" from metal1 to via1 in cell top.
+Moving label "_01814_" from metal1 to via1 in cell top.
+Moving label "_01816_" from metal1 to via1 in cell top.
+Moving label "_01832_" from metal2 to via2 in cell top.
+Moving label "_01849_" from metal2 to via2 in cell top.
+Moving label "_01860_" from metal2 to via1 in cell top.
+Moving label "_01883_" from metal1 to viali in cell top.
+Moving label "_01896_" from metal1 to viali in cell top.
+Moving label "_01933_" from metal1 to via1 in cell top.
+Moving label "_02028_" from metal1 to via1 in cell top.
+Moving label "_02036_" from metal1 to via1 in cell top.
+Moving label "_02090_" from metal2 to via2 in cell top.
+Moving label "_02376_" from metal1 to via1 in cell top.
+Moving label "_02490_" from metal1 to via1 in cell top.
+Moving label "_02769_" from metal2 to via1 in cell top.
+Moving label "_02787_" from metal3 to via3 in cell top.
+Moving label "_02826_" from metal2 to via1 in cell top.
+Moving label "_02899_" from metal2 to via1 in cell top.
+Moving label "_02925_" from metal1 to via1 in cell top.
+Moving label "_02968_" from metal1 to via1 in cell top.
+Moving label "_02995_" from metal1 to via1 in cell top.
+Moving label "_02997_" from metal2 to via1 in cell top.
+Moving label "_03004_" from metal2 to via2 in cell top.
+Moving label "_03011_" from metal1 to via1 in cell top.
+Moving label "_03048_" from metal1 to viali in cell top.
+Moving label "_03078_" from metal1 to viali in cell top.
+Moving label "_03124_" from metal1 to via1 in cell top.
+Moving label "_03220_" from metal1 to via1 in cell top.
+Moving label "_03230_" from metal1 to via1 in cell top.
+Moving label "_03246_" from metal2 to via1 in cell top.
+Moving label "_03283_" from metal1 to viali in cell top.
+Moving label "_03366_" from metal1 to via1 in cell top.
+Moving label "_03381_" from metal1 to viali in cell top.
+Moving label "_03402_" from metal2 to via1 in cell top.
+Moving label "_03434_" from metal2 to via2 in cell top.
+Moving label "_03479_" from metal1 to via1 in cell top.
+Moving label "_03500_" from metal1 to via1 in cell top.
+Moving label "_03692_" from metal1 to viali in cell top.
+Moving label "_04033_" from metal1 to via1 in cell top.
+Moving label "_04037_" from metal1 to via1 in cell top.
+Moving label "_04039_" from metal2 to via1 in cell top.
+Moving label "_04059_" from metal2 to via1 in cell top.
+Moving label "_04069_" from metal2 to via1 in cell top.
+Moving label "_04109_" from metal2 to via2 in cell top.
+Moving label "_04156_" from metal1 to via1 in cell top.
+Moving label "_04183_" from metal1 to viali in cell top.
+Moving label "_04206_" from metal2 to via1 in cell top.
+Moving label "_04252_" from metal1 to via1 in cell top.
+Moving label "_04311_" from metal1 to via1 in cell top.
+Moving label "_04394_" from metal1 to via1 in cell top.
+Moving label "_04400_" from metal1 to via1 in cell top.
+Moving label "_04440_" from metal1 to via1 in cell top.
+Moving label "_04487_" from metal1 to viali in cell top.
+Moving label "_04499_" from metal1 to via1 in cell top.
+Moving label "_04611_" from metal1 to viali in cell top.
+Moving label "_04612_" from metal2 to via1 in cell top.
+Moving label "_04677_" from metal1 to via1 in cell top.
+Moving label "_04725_" from metal1 to viali in cell top.
+Moving label "_04758_" from metal1 to via1 in cell top.
+Moving label "_04824_" from metal1 to viali in cell top.
+Moving label "_05001_" from metal1 to viali in cell top.
+Moving label "_05060_" from metal2 to via1 in cell top.
+Moving label "_05160_" from metal1 to via1 in cell top.
+Moving label "_05208_" from metal2 to via2 in cell top.
+Moving label "_05246_" from metal1 to via1 in cell top.
+Moving label "_05251_" from metal1 to viali in cell top.
+Moving label "_05258_" from metal1 to via1 in cell top.
+Moving label "_05269_" from metal2 to via2 in cell top.
+Moving label "_05330_" from metal1 to via1 in cell top.
+Moving label "_05352_" from metal2 to via2 in cell top.
+Moving label "_05445_" from metal2 to via2 in cell top.
+Moving label "_05459_" from metal2 to via2 in cell top.
+Moving label "_05487_" from metal1 to via1 in cell top.
+Moving label "_05498_" from metal1 to viali in cell top.
+Moving label "_05702_" from metal1 to via1 in cell top.
+Moving label "_05704_" from metal1 to viali in cell top.
+Moving label "_05706_" from metal1 to via1 in cell top.
+Moving label "_05726_" from metal1 to via1 in cell top.
+Moving label "_05751_" from metal2 to via1 in cell top.
+Moving label "_05782_" from metal1 to via1 in cell top.
+Moving label "_05783_" from metal1 to via1 in cell top.
+Moving label "_05799_" from metal1 to via1 in cell top.
+Moving label "_05812_" from metal2 to via2 in cell top.
+Moving label "_05813_" from metal1 to viali in cell top.
+Moving label "_05814_" from metal2 to via2 in cell top.
+Moving label "_05818_" from metal2 to via2 in cell top.
+Moving label "_05826_" from metal2 to via2 in cell top.
+Moving label "_05840_" from metal2 to via2 in cell top.
+Moving label "_05870_" from metal1 to via1 in cell top.
+Moving label "_05873_" from metal2 to via2 in cell top.
+Moving label "_05874_" from metal2 to via1 in cell top.
+Moving label "_05922_" from metal1 to viali in cell top.
+Moving label "_05961_" from metal2 to via2 in cell top.
+Moving label "_06106_" from metal1 to via1 in cell top.
+Moving label "_06171_" from metal1 to via1 in cell top.
+Moving label "_06227_" from metal1 to viali in cell top.
+Moving label "_06268_" from metal2 to via2 in cell top.
+Moving label "_06292_" from metal1 to via1 in cell top.
+Moving label "_06343_" from metal2 to via2 in cell top.
+Moving label "_06373_" from metal2 to via1 in cell top.
+Moving label "_06405_" from metal3 to via3 in cell top.
+Moving label "_06467_" from metal1 to viali in cell top.
+Moving label "_06550_" from metal1 to via1 in cell top.
+Moving label "_06557_" from metal2 to via2 in cell top.
+Moving label "_06591_" from metal1 to viali in cell top.
+Moving label "_06640_" from metal2 to via2 in cell top.
+Moving label "_06651_" from metal1 to via1 in cell top.
+Moving label "_06658_" from metal1 to viali in cell top.
+Moving label "_06670_" from metal2 to via2 in cell top.
+Moving label "_06678_" from metal1 to via1 in cell top.
+Moving label "_06684_" from metal3 to via3 in cell top.
+Moving label "_06791_" from metal2 to via2 in cell top.
+Moving label "_06870_" from metal2 to via2 in cell top.
+Moving label "_06880_" from metal1 to via1 in cell top.
+Moving label "_06920_" from metal1 to viali in cell top.
+Moving label "_06928_" from metal1 to viali in cell top.
+Moving label "_06942_" from metal1 to via1 in cell top.
+Moving label "_06954_" from metal1 to via1 in cell top.
+Moving label "_06974_" from metal1 to viali in cell top.
+Moving label "_07014_" from metal2 to via1 in cell top.
+Moving label "_07045_" from metal2 to via2 in cell top.
+Moving label "_07108_" from metal2 to via1 in cell top.
+Moving label "_07188_" from metal1 to via1 in cell top.
+Moving label "_07287_" from metal1 to viali in cell top.
+Moving label "_07289_" from metal1 to viali in cell top.
+Moving label "_07319_" from metal1 to via1 in cell top.
+Moving label "_07325_" from metal1 to viali in cell top.
+Moving label "_07360_" from metal2 to via2 in cell top.
+Moving label "_07364_" from metal2 to via2 in cell top.
+Moving label "_07368_" from metal2 to via2 in cell top.
+Moving label "_07378_" from metal1 to viali in cell top.
+Moving label "_07380_" from metal2 to via2 in cell top.
+Moving label "_07407_" from metal2 to via2 in cell top.
+Moving label "_07442_" from metal1 to viali in cell top.
+Moving label "_07476_" from metal1 to viali in cell top.
+Moving label "_07485_" from metal1 to viali in cell top.
+Moving label "_07500_" from metal1 to via1 in cell top.
+Moving label "_07659_" from metal1 to viali in cell top.
+Moving label "_07716_" from metal2 to via2 in cell top.
+Moving label "_07720_" from metal1 to viali in cell top.
+Moving label "_07738_" from metal1 to viali in cell top.
+Moving label "_07745_" from metal2 to via2 in cell top.
+Moving label "_07752_" from metal1 to via1 in cell top.
+Moving label "_07755_" from metal2 to via2 in cell top.
+Moving label "_07764_" from metal1 to via1 in cell top.
+Moving label "_07782_" from metal1 to via1 in cell top.
+Moving label "_07784_" from metal1 to viali in cell top.
+Moving label "_07794_" from metal2 to via2 in cell top.
+Moving label "_07795_" from metal2 to via2 in cell top.
+Moving label "_07811_" from metal2 to via2 in cell top.
+Moving label "_07837_" from metal2 to via2 in cell top.
+Moving label "_07853_" from metal2 to via2 in cell top.
+Moving label "_07913_" from metal2 to via2 in cell top.
+Moving label "_07923_" from metal2 to via2 in cell top.
+Moving label "_07926_" from metal3 to via3 in cell top.
+Moving label "_07966_" from metal1 to via1 in cell top.
+Moving label "_07990_" from metal2 to via2 in cell top.
+Moving label "_08019_" from metal2 to via2 in cell top.
+Moving label "_08028_" from metal1 to via1 in cell top.
+Moving label "_08042_" from metal1 to viali in cell top.
+Moving label "_08067_" from metal1 to via1 in cell top.
+Moving label "_08068_" from metal1 to viali in cell top.
+Moving label "_08075_" from metal2 to via2 in cell top.
+Moving label "_08089_" from metal1 to via1 in cell top.
+Moving label "_08100_" from metal1 to via1 in cell top.
+Moving label "_08109_" from metal2 to via2 in cell top.
+Moving label "_08111_" from metal1 to via1 in cell top.
+Moving label "_08121_" from metal3 to via3 in cell top.
+Moving label "_08133_" from metal3 to via3 in cell top.
+Moving label "_08137_" from metal2 to via2 in cell top.
+Moving label "_08145_" from metal1 to viali in cell top.
+Moving label "_08160_" from metal3 to via3 in cell top.
+Moving label "_08217_" from metal1 to via1 in cell top.
+Moving label "_08279_" from metal1 to via1 in cell top.
+Moving label "_08374_" from metal2 to via2 in cell top.
+Moving label "_08386_" from metal1 to via1 in cell top.
+Moving label "_08404_" from metal1 to via1 in cell top.
+Moving label "_08409_" from metal2 to via2 in cell top.
+Moving label "_08414_" from metal2 to via2 in cell top.
+Moving label "_08415_" from metal2 to via2 in cell top.
+Moving label "_08426_" from metal1 to via1 in cell top.
+Moving label "_08438_" from metal3 to via3 in cell top.
+Moving label "_08439_" from metal2 to via2 in cell top.
+Moving label "_08454_" from metal1 to via1 in cell top.
+Moving label "_08467_" from metal1 to via1 in cell top.
+Moving label "_08494_" from metal2 to via2 in cell top.
+Moving label "_08496_" from metal1 to viali in cell top.
+Moving label "_08521_" from metal2 to via2 in cell top.
+Moving label "_08526_" from metal3 to via3 in cell top.
+Moving label "_08631_" from metal2 to via2 in cell top.
+Moving label "_08644_" from metal2 to via2 in cell top.
+Moving label "_08655_" from metal1 to via1 in cell top.
+Moving label "_08752_" from metal2 to via2 in cell top.
+Moving label "_08814_" from metal1 to viali in cell top.
+Moving label "_08854_" from metal2 to via1 in cell top.
+Moving label "_09003_" from metal1 to via1 in cell top.
+Moving label "_09011_" from metal1 to via1 in cell top.
+Moving label "_09024_" from metal1 to viali in cell top.
+Moving label "_09049_" from metal1 to via1 in cell top.
+Moving label "_09151_" from metal2 to via2 in cell top.
+Moving label "_09166_" from metal2 to via2 in cell top.
+Moving label "_09191_" from metal1 to via1 in cell top.
+Moving label "_09230_" from metal2 to via1 in cell top.
+Moving label "_09236_" from metal1 to viali in cell top.
+Moving label "_09248_" from metal2 to via2 in cell top.
+Moving label "_09275_" from metal1 to via1 in cell top.
+Moving label "_09296_" from metal3 to via3 in cell top.
+Moving label "_09337_" from metal2 to via2 in cell top.
+Moving label "_09363_" from metal2 to via2 in cell top.
+Moving label "_09373_" from metal1 to via1 in cell top.
+Moving label "_09379_" from metal1 to viali in cell top.
+Moving label "_09404_" from metal2 to via2 in cell top.
+Moving label "_09421_" from metal2 to via2 in cell top.
+Moving label "_09427_" from metal2 to via2 in cell top.
+Moving label "_09442_" from metal1 to via1 in cell top.
+Moving label "_09467_" from metal1 to via1 in cell top.
+Moving label "_09468_" from metal1 to via1 in cell top.
+Moving label "_09544_" from metal1 to viali in cell top.
+Moving label "_09584_" from metal1 to via1 in cell top.
+Moving label "_09811_" from metal2 to via2 in cell top.
+Moving label "_09843_" from metal1 to viali in cell top.
+Moving label "_09879_" from metal2 to via2 in cell top.
+Moving label "_09944_" from metal2 to via1 in cell top.
+Moving label "_09971_" from metal4 to via4 in cell top.
+Moving label "_10082_" from metal2 to via2 in cell top.
+Moving label "_10429_" from metal1 to viali in cell top.
+Moving label "_10510_" from metal2 to via2 in cell top.
+Moving label "_10531_" from metal1 to via1 in cell top.
+Moving label "_10540_" from metal2 to via2 in cell top.
+Moving label "_10611_" from metal2 to via2 in cell top.
+Moving label "_10630_" from metal2 to via2 in cell top.
+Moving label "_10640_" from metal2 to via2 in cell top.
+Moving label "clknet_2_2_0_clk" from metal2 to via2 in cell top.
+Moving label "clknet_5_11__leaf_clk" from metal2 to via2 in cell top.
+Moving label "clknet_5_17__leaf_clk" from metal2 to via2 in cell top.
+Moving label "clknet_5_19__leaf_clk" from metal2 to via2 in cell top.
+Moving label "clknet_5_3__leaf_clk" from metal3 to via3 in cell top.
+Moving label "clknet_5_9__leaf_clk" from metal3 to via3 in cell top.
+Moving label "clknet_leaf_105_clk" from metal2 to via1 in cell top.
+Moving label "clknet_leaf_87_clk" from metal1 to viali in cell top.
+Moving label "dmem_req_addr[14]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[16]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[17]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[18]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[19]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[1]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[22]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[25]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[26]" from metal2 to via2 in cell top.
+Moving label "dmem_req_addr[27]" from metal2 to via2 in cell top.
+Moving label "dmem_req_mask[0]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[0]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[14]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[19]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[24]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[25]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[26]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[28]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[4]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[7]" from metal2 to via2 in cell top.
+Moving label "dmem_req_wdata[8]" from metal2 to via2 in cell top.
+Moving label "dmem_resp_data[11]" from metal2 to via2 in cell top.
+Moving label "dmem_resp_data[30]" from metal2 to via2 in cell top.
+Moving label "dmem_resp_data[9]" from metal2 to via2 in cell top.
+Moving label "fetch_entry\[61\]" from metal1 to viali in cell top.
+Moving label "fifo0\[45\]" from metal2 to via1 in cell top.
+Moving label "fifo0\[55\]" from metal1 to via1 in cell top.
+Moving label "fifo1\[39\]" from metal1 to via1 in cell top.
+Moving label "fifo2\[43\]" from metal1 to via1 in cell top.
+Moving label "fifo2\[7\]" from metal1 to via1 in cell top.
+Moving label "fifo2\[9\]" from metal1 to via1 in cell top.
+Moving label "imem_req_addr[12]" from metal2 to via2 in cell top.
+Moving label "net1" from metal2 to via2 in cell top.
+Moving label "net1003" from metal2 to via2 in cell top.
+Moving label "net104" from metal2 to via2 in cell top.
+Moving label "net106" from metal2 to via2 in cell top.
+Moving label "net107" from metal2 to via2 in cell top.
+Moving label "net115" from metal2 to via2 in cell top.
+Moving label "net119" from metal2 to via2 in cell top.
+Moving label "net124" from metal2 to via2 in cell top.
+Moving label "net126" from metal2 to via2 in cell top.
+Moving label "net130" from metal2 to via2 in cell top.
+Moving label "net133" from metal2 to via2 in cell top.
+Moving label "net137" from metal2 to via2 in cell top.
+Moving label "net138" from metal2 to via2 in cell top.
+Moving label "net140" from metal3 to via3 in cell top.
+Moving label "net15" from metal2 to via2 in cell top.
+Moving label "net238" from metal1 to viali in cell top.
+Moving label "net29" from metal2 to via2 in cell top.
+Moving label "net3" from metal2 to via2 in cell top.
+Moving label "net558" from metal3 to via3 in cell top.
+Moving label "net6" from metal1 to via1 in cell top.
+Moving label "net8" from metal2 to via2 in cell top.
+Moving label "net83" from metal2 to via2 in cell top.
+Moving label "pc\[30\]" from metal1 to via1 in cell top.
+Moving label "sel_mem_b" from metal1 to via1 in cell top.
+Moving label "u_alu_src_mux.immediate\[11\]" from metal2 to via2 in cell top.
+Moving label "u_alu_src_mux.immediate\[24\]" from metal1 to via1 in cell top.
+Moving label "u_alu_src_mux.immediate\[4\]" from metal1 to viali in cell top.
+Moving label "u_alu_src_mux.immediate\[8\]" from metal2 to via2 in cell top.
+Moving label "u_m_extension.correction_a\[18\]" from metal1 to via1 in cell top.
+Moving label "u_m_extension.product\[29\]" from metal2 to via2 in cell top.
+Moving label "u_m_extension.u_muldiv._250_\[0\]" from metal2 to via1 in cell top.
+Moving label "u_m_extension.u_muldiv._250_\[15\]" from metal2 to via2 in cell top.
+Moving label "u_next_pc_logic.pc_plus_4\[1\]" from metal2 to via1 in cell top.
+Moving label "u_next_pc_logic.pc_plus_4\[22\]" from metal2 to via1 in cell top.
+Moving label "u_next_pc_logic.pc_plus_imm\[21\]" from metal1 to via1 in cell top.
+Moving label "u_next_pc_logic.pc_plus_imm\[27\]" from metal1 to via1 in cell top.
+Moving label "u_rf._131_\[10\]" from metal2 to via2 in cell top.
+Moving label "u_rf._131_\[20\]" from metal1 to via1 in cell top.
+Moving label "u_rf._131_\[9\]" from metal1 to via1 in cell top.
+Moving label "u_rf._133_\[22\]" from metal1 to via1 in cell top.
+Moving label "u_rf._134_\[12\]" from metal1 to via1 in cell top.
+Moving label "u_rf._134_\[23\]" from metal1 to viali in cell top.
+Moving label "u_rf._136_\[12\]" from metal1 to via1 in cell top.
+Moving label "u_rf._136_\[21\]" from metal1 to viali in cell top.
+Moving label "u_rf._136_\[25\]" from metal1 to via1 in cell top.
+Moving label "u_rf._136_\[27\]" from metal1 to via1 in cell top.
+Moving label "u_rf._136_\[28\]" from metal1 to viali in cell top.
+Moving label "u_rf._137_\[10\]" from metal1 to viali in cell top.
+Moving label "u_rf._137_\[25\]" from metal1 to viali in cell top.
+Moving label "u_rf._137_\[4\]" from metal1 to viali in cell top.
+Moving label "u_rf._137_\[7\]" from metal1 to via1 in cell top.
+Moving label "u_rf._138_\[24\]" from metal1 to via1 in cell top.
+Moving label "u_rf._139_\[14\]" from metal1 to via1 in cell top.
+Moving label "u_rf._139_\[19\]" from metal1 to via1 in cell top.
+Moving label "u_rf._139_\[23\]" from metal1 to viali in cell top.
+Moving label "u_rf._139_\[24\]" from metal1 to viali in cell top.
+Moving label "u_rf._139_\[27\]" from metal1 to via1 in cell top.
+Moving label "u_rf._139_\[7\]" from metal1 to via1 in cell top.
+Moving label "u_rf._140_\[10\]" from metal1 to via1 in cell top.
+Moving label "u_rf._140_\[14\]" from metal1 to via1 in cell top.
+Moving label "u_rf._140_\[9\]" from metal1 to via1 in cell top.
+Moving label "u_rf._141_\[11\]" from metal1 to via1 in cell top.
+Moving label "u_rf._141_\[13\]" from metal1 to via1 in cell top.
+Moving label "u_rf._141_\[17\]" from metal1 to via1 in cell top.
+Moving label "u_rf._141_\[21\]" from metal1 to via1 in cell top.
+Moving label "u_rf._142_\[21\]" from metal1 to via1 in cell top.
+Moving label "u_rf._142_\[31\]" from metal1 to via1 in cell top.
+Moving label "u_rf._142_\[3\]" from metal1 to via1 in cell top.
+Moving label "u_rf._143_\[20\]" from metal1 to via1 in cell top.
+Moving label "u_rf._143_\[24\]" from metal1 to viali in cell top.
+Moving label "u_rf._144_\[18\]" from metal1 to via1 in cell top.
+Moving label "u_rf._144_\[22\]" from metal1 to via1 in cell top.
+Moving label "u_rf._145_\[0\]" from metal1 to via1 in cell top.
+Moving label "u_rf._145_\[15\]" from metal2 to via1 in cell top.
+Moving label "u_rf._145_\[22\]" from metal1 to via1 in cell top.
+Moving label "u_rf._145_\[24\]" from metal1 to via1 in cell top.
+Moving label "u_rf._145_\[25\]" from metal1 to via1 in cell top.
+Moving label "u_rf._146_\[18\]" from metal1 to via1 in cell top.
+Moving label "u_rf._146_\[31\]" from metal1 to via1 in cell top.
+Moving label "u_rf._146_\[3\]" from metal1 to via1 in cell top.
+Moving label "u_rf._147_\[27\]" from metal1 to via1 in cell top.
+Moving label "u_rf._147_\[4\]" from metal1 to viali in cell top.
+Moving label "u_rf._148_\[3\]" from metal1 to viali in cell top.
+Moving label "u_rf._149_\[13\]" from metal1 to via1 in cell top.
+Moving label "u_rf._149_\[18\]" from metal1 to viali in cell top.
+Moving label "u_rf._149_\[24\]" from metal1 to viali in cell top.
+Moving label "u_rf._150_\[18\]" from metal1 to via1 in cell top.
+Moving label "u_rf._151_\[4\]" from metal1 to via1 in cell top.
+Moving label "u_rf._152_\[10\]" from metal1 to via1 in cell top.
+Moving label "u_rf._152_\[11\]" from metal1 to via1 in cell top.
+Moving label "u_rf._152_\[16\]" from metal1 to via1 in cell top.
+Moving label "u_rf._152_\[18\]" from metal1 to via1 in cell top.
+Moving label "u_rf._152_\[31\]" from metal1 to via1 in cell top.
+Moving label "u_rf._153_\[20\]" from metal1 to via1 in cell top.
+Moving label "u_rf._153_\[21\]" from metal1 to via1 in cell top.
+Moving label "u_rf._153_\[24\]" from metal1 to viali in cell top.
+Moving label "u_rf._153_\[25\]" from metal1 to via1 in cell top.
+Moving label "u_rf._153_\[5\]" from metal1 to viali in cell top.
+Moving label "u_rf._153_\[9\]" from metal1 to via1 in cell top.
+Moving label "u_rf._154_\[11\]" from metal1 to via1 in cell top.
+Moving label "u_rf._154_\[26\]" from metal1 to via1 in cell top.
+Moving label "u_rf._154_\[30\]" from metal2 to via1 in cell top.
+Moving label "u_rf._154_\[5\]" from metal1 to via1 in cell top.
+Moving label "u_rf._155_\[27\]" from metal1 to via1 in cell top.
+Moving label "u_rf._156_\[29\]" from metal1 to via1 in cell top.
+Moving label "u_rf._157_\[10\]" from metal1 to via1 in cell top.
+Moving label "u_rf._158_\[11\]" from metal1 to via1 in cell top.
+Moving label "u_rf._158_\[13\]" from metal1 to via1 in cell top.
+Moving label "u_rf._158_\[25\]" from metal1 to via1 in cell top.
+Moving label "u_rf._159_\[24\]" from metal1 to via1 in cell top.
+Moving label "u_rf._159_\[31\]" from metal2 to via2 in cell top.
+Moving label "u_rf._160_\[11\]" from metal1 to viali in cell top.
+Moving label "u_rf._160_\[12\]" from metal2 to via1 in cell top.
+Moving label "u_rf._160_\[25\]" from metal1 to via1 in cell top.
+Moving label "u_rf._160_\[29\]" from metal1 to via1 in cell top.
+Moving label "u_rf._161_\[18\]" from metal1 to via1 in cell top.
+Moving label "u_rf.rd\[4\]" from metal2 to via1 in cell top.
+Processing top
+Extracting sky130_ef_sc_hd__decap_12 into sky130_ef_sc_hd__decap_12.ext:
+Extracting sky130_fd_sc_hd__decap_3 into sky130_fd_sc_hd__decap_3.ext:
+Extracting sky130_fd_sc_hd__fill_1 into sky130_fd_sc_hd__fill_1.ext:
+Extracting sky130_fd_sc_hd__tapvpwrvgnd_1 into sky130_fd_sc_hd__tapvpwrvgnd_1.ext:
+Extracting sky130_fd_sc_hd__decap_4 into sky130_fd_sc_hd__decap_4.ext:
+Extracting sky130_fd_sc_hd__decap_6 into sky130_fd_sc_hd__decap_6.ext:
+Extracting sky130_fd_sc_hd__buf_2 into sky130_fd_sc_hd__buf_2.ext:
+Extracting sky130_fd_sc_hd__dlymetal6s2s_1 into sky130_fd_sc_hd__dlymetal6s2s_1.ext:
+Extracting sky130_fd_sc_hd__buf_1 into sky130_fd_sc_hd__buf_1.ext:
+Extracting sky130_fd_sc_hd__fill_2 into sky130_fd_sc_hd__fill_2.ext:
+Extracting sky130_fd_sc_hd__clkbuf_2 into sky130_fd_sc_hd__clkbuf_2.ext:
+Extracting sky130_fd_sc_hd__decap_8 into sky130_fd_sc_hd__decap_8.ext:
+Extracting sky130_fd_sc_hd__diode_2 into sky130_fd_sc_hd__diode_2.ext:
+Extracting sky130_fd_sc_hd__buf_8 into sky130_fd_sc_hd__buf_8.ext:
+Extracting sky130_fd_sc_hd__clkbuf_4 into sky130_fd_sc_hd__clkbuf_4.ext:
+Extracting sky130_fd_sc_hd__clkbuf_1 into sky130_fd_sc_hd__clkbuf_1.ext:
+Extracting sky130_fd_sc_hd__dfxtp_1 into sky130_fd_sc_hd__dfxtp_1.ext:
+Extracting sky130_fd_sc_hd__dlygate4sd3_1 into sky130_fd_sc_hd__dlygate4sd3_1.ext:
+Extracting sky130_fd_sc_hd__mux2_1 into sky130_fd_sc_hd__mux2_1.ext:
+Extracting sky130_fd_sc_hd__and3b_1 into sky130_fd_sc_hd__and3b_1.ext:
+Extracting sky130_fd_sc_hd__a22o_1 into sky130_fd_sc_hd__a22o_1.ext:
+Extracting sky130_fd_sc_hd__inv_6 into sky130_fd_sc_hd__inv_6.ext:
+Extracting sky130_fd_sc_hd__a221oi_2 into sky130_fd_sc_hd__a221oi_2.ext:
+Extracting sky130_fd_sc_hd__a21oi_4 into sky130_fd_sc_hd__a21oi_4.ext:
+Extracting sky130_fd_sc_hd__dlymetal6s4s_1 into sky130_fd_sc_hd__dlymetal6s4s_1.ext:
+Extracting sky130_fd_sc_hd__clkbuf_8 into sky130_fd_sc_hd__clkbuf_8.ext:
+Extracting sky130_fd_sc_hd__buf_4 into sky130_fd_sc_hd__buf_4.ext:
+Extracting sky130_fd_sc_hd__nor2_4 into sky130_fd_sc_hd__nor2_4.ext:
+Extracting sky130_fd_sc_hd__dlygate4sd1_1 into sky130_fd_sc_hd__dlygate4sd1_1.ext:
+Extracting sky130_fd_sc_hd__clkinvlp_2 into sky130_fd_sc_hd__clkinvlp_2.ext:
+Extracting sky130_fd_sc_hd__buf_6 into sky130_fd_sc_hd__buf_6.ext:
+Extracting sky130_fd_sc_hd__nor2b_4 into sky130_fd_sc_hd__nor2b_4.ext:
+Extracting sky130_fd_sc_hd__buf_12 into sky130_fd_sc_hd__buf_12.ext:
+Extracting sky130_fd_sc_hd__a21oi_2 into sky130_fd_sc_hd__a21oi_2.ext:
+Extracting sky130_fd_sc_hd__a21o_2 into sky130_fd_sc_hd__a21o_2.ext:
+Extracting sky130_fd_sc_hd__a221o_2 into sky130_fd_sc_hd__a221o_2.ext:
+Extracting sky130_fd_sc_hd__and2_1 into sky130_fd_sc_hd__and2_1.ext:
+Extracting sky130_fd_sc_hd__bufinv_16 into sky130_fd_sc_hd__bufinv_16.ext:
+Extracting sky130_fd_sc_hd__a221o_4 into sky130_fd_sc_hd__a221o_4.ext:
+Extracting sky130_fd_sc_hd__a21o_1 into sky130_fd_sc_hd__a21o_1.ext:
+Extracting sky130_fd_sc_hd__clkinv_1 into sky130_fd_sc_hd__clkinv_1.ext:
+Extracting sky130_fd_sc_hd__a22o_4 into sky130_fd_sc_hd__a22o_4.ext:
+Extracting sky130_fd_sc_hd__clkinv_4 into sky130_fd_sc_hd__clkinv_4.ext:
+Extracting sky130_fd_sc_hd__clkbuf_16 into sky130_fd_sc_hd__clkbuf_16.ext:
+Extracting sky130_fd_sc_hd__o211a_1 into sky130_fd_sc_hd__o211a_1.ext:
+Extracting sky130_fd_sc_hd__clkinv_8 into sky130_fd_sc_hd__clkinv_8.ext:
+Extracting sky130_fd_sc_hd__a221oi_1 into sky130_fd_sc_hd__a221oi_1.ext:
+Extracting sky130_fd_sc_hd__inv_8 into sky130_fd_sc_hd__inv_8.ext:
+Extracting sky130_fd_sc_hd__and3_1 into sky130_fd_sc_hd__and3_1.ext:
+Extracting sky130_fd_sc_hd__a21oi_1 into sky130_fd_sc_hd__a21oi_1.ext:
+Extracting sky130_fd_sc_hd__a221oi_4 into sky130_fd_sc_hd__a221oi_4.ext:
+Extracting sky130_fd_sc_hd__a221o_1 into sky130_fd_sc_hd__a221o_1.ext:
+Extracting sky130_fd_sc_hd__xor2_1 into sky130_fd_sc_hd__xor2_1.ext:
+Extracting sky130_fd_sc_hd__nor2_1 into sky130_fd_sc_hd__nor2_1.ext:
+Extracting sky130_fd_sc_hd__xnor2_1 into sky130_fd_sc_hd__xnor2_1.ext:
+Extracting sky130_fd_sc_hd__o211ai_1 into sky130_fd_sc_hd__o211ai_1.ext:
+Extracting sky130_fd_sc_hd__or2_1 into sky130_fd_sc_hd__or2_1.ext:
+Extracting sky130_fd_sc_hd__dfxtp_2 into sky130_fd_sc_hd__dfxtp_2.ext:
+Extracting sky130_fd_sc_hd__and2b_1 into sky130_fd_sc_hd__and2b_1.ext:
+Extracting sky130_fd_sc_hd__a211o_1 into sky130_fd_sc_hd__a211o_1.ext:
+Extracting sky130_fd_sc_hd__nand2_1 into sky130_fd_sc_hd__nand2_1.ext:
+Extracting sky130_fd_sc_hd__or3_4 into sky130_fd_sc_hd__or3_4.ext:
+Extracting sky130_fd_sc_hd__o21a_1 into sky130_fd_sc_hd__o21a_1.ext:
+Extracting sky130_fd_sc_hd__a31o_1 into sky130_fd_sc_hd__a31o_1.ext:
+Extracting sky130_fd_sc_hd__nand3_1 into sky130_fd_sc_hd__nand3_1.ext:
+Extracting sky130_fd_sc_hd__or3_1 into sky130_fd_sc_hd__or3_1.ext:
+Extracting sky130_fd_sc_hd__inv_2 into sky130_fd_sc_hd__inv_2.ext:
+Extracting sky130_fd_sc_hd__a311o_1 into sky130_fd_sc_hd__a311o_1.ext:
+Extracting sky130_fd_sc_hd__o21ai_1 into sky130_fd_sc_hd__o21ai_1.ext:
+Extracting sky130_fd_sc_hd__a21o_4 into sky130_fd_sc_hd__a21o_4.ext:
+Extracting sky130_fd_sc_hd__inv_4 into sky130_fd_sc_hd__inv_4.ext:
+Extracting sky130_fd_sc_hd__nor3_1 into sky130_fd_sc_hd__nor3_1.ext:
+Extracting sky130_fd_sc_hd__clkinvlp_4 into sky130_fd_sc_hd__clkinvlp_4.ext:
+Extracting sky130_fd_sc_hd__or2b_1 into sky130_fd_sc_hd__or2b_1.ext:
+Extracting sky130_fd_sc_hd__and4_1 into sky130_fd_sc_hd__and4_1.ext:
+Extracting sky130_fd_sc_hd__and2_4 into sky130_fd_sc_hd__and2_4.ext:
+Extracting sky130_fd_sc_hd__o31a_1 into sky130_fd_sc_hd__o31a_1.ext:
+Extracting sky130_fd_sc_hd__or2_4 into sky130_fd_sc_hd__or2_4.ext:
+Extracting sky130_fd_sc_hd__o311a_1 into sky130_fd_sc_hd__o311a_1.ext:
+Extracting sky130_fd_sc_hd__nor2_2 into sky130_fd_sc_hd__nor2_2.ext:
+Extracting sky130_fd_sc_hd__a21boi_2 into sky130_fd_sc_hd__a21boi_2.ext:
+Extracting sky130_fd_sc_hd__o221a_1 into sky130_fd_sc_hd__o221a_1.ext:
+Extracting sky130_fd_sc_hd__a2bb2o_1 into sky130_fd_sc_hd__a2bb2o_1.ext:
+Extracting sky130_fd_sc_hd__o21bai_1 into sky130_fd_sc_hd__o21bai_1.ext:
+Extracting sky130_fd_sc_hd__a2bb2o_2 into sky130_fd_sc_hd__a2bb2o_2.ext:
+Extracting sky130_fd_sc_hd__nor3_2 into sky130_fd_sc_hd__nor3_2.ext:
+Extracting sky130_fd_sc_hd__o211a_4 into sky130_fd_sc_hd__o211a_4.ext:
+Extracting sky130_fd_sc_hd__and3_4 into sky130_fd_sc_hd__and3_4.ext:
+Extracting sky130_fd_sc_hd__or3b_4 into sky130_fd_sc_hd__or3b_4.ext:
+Extracting sky130_fd_sc_hd__nand2_2 into sky130_fd_sc_hd__nand2_2.ext:
+Extracting sky130_fd_sc_hd__o211a_2 into sky130_fd_sc_hd__o211a_2.ext:
+Extracting sky130_fd_sc_hd__o21ba_1 into sky130_fd_sc_hd__o21ba_1.ext:
+Extracting sky130_fd_sc_hd__or4_4 into sky130_fd_sc_hd__or4_4.ext:
+Extracting sky130_fd_sc_hd__o2bb2a_1 into sky130_fd_sc_hd__o2bb2a_1.ext:
+Extracting sky130_fd_sc_hd__a2bb2o_4 into sky130_fd_sc_hd__a2bb2o_4.ext:
+Extracting sky130_fd_sc_hd__nor3b_1 into sky130_fd_sc_hd__nor3b_1.ext:
+Extracting sky130_fd_sc_hd__or4b_4 into sky130_fd_sc_hd__or4b_4.ext:
+Extracting sky130_fd_sc_hd__or3b_1 into sky130_fd_sc_hd__or3b_1.ext:
+Extracting sky130_fd_sc_hd__and4_4 into sky130_fd_sc_hd__and4_4.ext:
+Extracting sky130_fd_sc_hd__nand2_8 into sky130_fd_sc_hd__nand2_8.ext:
+Extracting sky130_fd_sc_hd__a211o_2 into sky130_fd_sc_hd__a211o_2.ext:
+Extracting sky130_fd_sc_hd__or2_2 into sky130_fd_sc_hd__or2_2.ext:
+Extracting sky130_fd_sc_hd__a211oi_1 into sky130_fd_sc_hd__a211oi_1.ext:
+Extracting sky130_fd_sc_hd__o21ai_2 into sky130_fd_sc_hd__o21ai_2.ext:
+Extracting sky130_fd_sc_hd__xnor2_2 into sky130_fd_sc_hd__xnor2_2.ext:
+Extracting sky130_fd_sc_hd__or4_2 into sky130_fd_sc_hd__or4_2.ext:
+Extracting sky130_fd_sc_hd__and4b_1 into sky130_fd_sc_hd__and4b_1.ext:
+Extracting sky130_fd_sc_hd__or4bb_1 into sky130_fd_sc_hd__or4bb_1.ext:
+Extracting sky130_fd_sc_hd__or4b_1 into sky130_fd_sc_hd__or4b_1.ext:
+Extracting sky130_fd_sc_hd__o21a_2 into sky130_fd_sc_hd__o21a_2.ext:
+Extracting sky130_fd_sc_hd__o2bb2a_4 into sky130_fd_sc_hd__o2bb2a_4.ext:
+Extracting sky130_fd_sc_hd__a21boi_1 into sky130_fd_sc_hd__a21boi_1.ext:
+Extracting sky130_fd_sc_hd__a2111o_1 into sky130_fd_sc_hd__a2111o_1.ext:
+Extracting sky130_fd_sc_hd__o22ai_1 into sky130_fd_sc_hd__o22ai_1.ext:
+Extracting sky130_fd_sc_hd__or4_1 into sky130_fd_sc_hd__or4_1.ext:
+Extracting sky130_fd_sc_hd__o41a_1 into sky130_fd_sc_hd__o41a_1.ext:
+Extracting sky130_fd_sc_hd__mux2_2 into sky130_fd_sc_hd__mux2_2.ext:
+Extracting sky130_fd_sc_hd__mux2_4 into sky130_fd_sc_hd__mux2_4.ext:
+Extracting sky130_fd_sc_hd__a21bo_1 into sky130_fd_sc_hd__a21bo_1.ext:
+Extracting sky130_fd_sc_hd__o221a_4 into sky130_fd_sc_hd__o221a_4.ext:
+Extracting sky130_fd_sc_hd__o2111a_1 into sky130_fd_sc_hd__o2111a_1.ext:
+Extracting sky130_fd_sc_hd__o221a_2 into sky130_fd_sc_hd__o221a_2.ext:
+Extracting sky130_fd_sc_hd__a22oi_1 into sky130_fd_sc_hd__a22oi_1.ext:
+Extracting sky130_fd_sc_hd__a21boi_4 into sky130_fd_sc_hd__a21boi_4.ext:
+Extracting sky130_fd_sc_hd__and3b_2 into sky130_fd_sc_hd__and3b_2.ext:
+Extracting sky130_fd_sc_hd__a2111oi_1 into sky130_fd_sc_hd__a2111oi_1.ext:
+Extracting sky130_fd_sc_hd__o22a_1 into sky130_fd_sc_hd__o22a_1.ext:
+Extracting sky130_fd_sc_hd__o21ba_4 into sky130_fd_sc_hd__o21ba_4.ext:
+Extracting sky130_fd_sc_hd__o21ai_4 into sky130_fd_sc_hd__o21ai_4.ext:
+Extracting sky130_fd_sc_hd__or3_2 into sky130_fd_sc_hd__or3_2.ext:
+Extracting sky130_fd_sc_hd__and3_2 into sky130_fd_sc_hd__and3_2.ext:
+Extracting sky130_fd_sc_hd__o31ai_1 into sky130_fd_sc_hd__o31ai_1.ext:
+Extracting sky130_fd_sc_hd__and2_2 into sky130_fd_sc_hd__and2_2.ext:
+Extracting sky130_fd_sc_hd__and4bb_1 into sky130_fd_sc_hd__and4bb_1.ext:
+Extracting sky130_fd_sc_hd__o31a_2 into sky130_fd_sc_hd__o31a_2.ext:
+Extracting sky130_fd_sc_hd__o31ai_2 into sky130_fd_sc_hd__o31ai_2.ext:
+Extracting sky130_fd_sc_hd__o211ai_4 into sky130_fd_sc_hd__o211ai_4.ext:
+Extracting sky130_fd_sc_hd__clkinv_2 into sky130_fd_sc_hd__clkinv_2.ext:
+Extracting sky130_fd_sc_hd__a41o_1 into sky130_fd_sc_hd__a41o_1.ext:
+Extracting sky130_fd_sc_hd__o32a_1 into sky130_fd_sc_hd__o32a_1.ext:
+Extracting sky130_fd_sc_hd__dfxtp_4 into sky130_fd_sc_hd__dfxtp_4.ext:
+Extracting sky130_fd_sc_hd__or2b_2 into sky130_fd_sc_hd__or2b_2.ext:
+Extracting sky130_fd_sc_hd__o2111ai_4 into sky130_fd_sc_hd__o2111ai_4.ext:
+Extracting sky130_fd_sc_hd__o2111a_2 into sky130_fd_sc_hd__o2111a_2.ext:
+Extracting sky130_fd_sc_hd__a31oi_4 into sky130_fd_sc_hd__a31oi_4.ext:
+Extracting sky130_fd_sc_hd__a32o_1 into sky130_fd_sc_hd__a32o_1.ext:
+Extracting sky130_fd_sc_hd__nor2b_2 into sky130_fd_sc_hd__nor2b_2.ext:
+Extracting sky130_fd_sc_hd__nor4_1 into sky130_fd_sc_hd__nor4_1.ext:
+Extracting sky130_fd_sc_hd__o211ai_2 into sky130_fd_sc_hd__o211ai_2.ext:
+Extracting sky130_fd_sc_hd__o221ai_4 into sky130_fd_sc_hd__o221ai_4.ext:
+Extracting sky130_fd_sc_hd__or4bb_4 into sky130_fd_sc_hd__or4bb_4.ext:
+Extracting sky130_fd_sc_hd__nand3b_4 into sky130_fd_sc_hd__nand3b_4.ext:
+Extracting sky130_fd_sc_hd__and4bb_4 into sky130_fd_sc_hd__and4bb_4.ext:
+Extracting sky130_fd_sc_hd__nor2_8 into sky130_fd_sc_hd__nor2_8.ext:
+Extracting sky130_fd_sc_hd__nand2b_4 into sky130_fd_sc_hd__nand2b_4.ext:
+Extracting sky130_fd_sc_hd__nand2_4 into sky130_fd_sc_hd__nand2_4.ext:
+Extracting sky130_fd_sc_hd__o22ai_2 into sky130_fd_sc_hd__o22ai_2.ext:
+Extracting sky130_fd_sc_hd__xor2_4 into sky130_fd_sc_hd__xor2_4.ext:
+Extracting sky130_fd_sc_hd__nor3b_2 into sky130_fd_sc_hd__nor3b_2.ext:
+Extracting sky130_fd_sc_hd__a31o_2 into sky130_fd_sc_hd__a31o_2.ext:
+Extracting sky130_fd_sc_hd__mux4_1 into sky130_fd_sc_hd__mux4_1.ext:
+Extracting sky130_fd_sc_hd__o221ai_2 into sky130_fd_sc_hd__o221ai_2.ext:
+Extracting sky130_fd_sc_hd__xnor2_4 into sky130_fd_sc_hd__xnor2_4.ext:
+Extracting sky130_fd_sc_hd__xor2_2 into sky130_fd_sc_hd__xor2_2.ext:
+Extracting sky130_fd_sc_hd__o311a_4 into sky130_fd_sc_hd__o311a_4.ext:
+Extracting sky130_fd_sc_hd__nor2b_1 into sky130_fd_sc_hd__nor2b_1.ext:
+Extracting sky130_fd_sc_hd__nand3b_1 into sky130_fd_sc_hd__nand3b_1.ext:
+Extracting sky130_fd_sc_hd__o311ai_4 into sky130_fd_sc_hd__o311ai_4.ext:
+Extracting sky130_fd_sc_hd__a31oi_2 into sky130_fd_sc_hd__a31oi_2.ext:
+Extracting sky130_fd_sc_hd__a22oi_2 into sky130_fd_sc_hd__a22oi_2.ext:
+Extracting sky130_fd_sc_hd__nand2b_2 into sky130_fd_sc_hd__nand2b_2.ext:
+Extracting sky130_fd_sc_hd__nand4_1 into sky130_fd_sc_hd__nand4_1.ext:
+Extracting sky130_fd_sc_hd__a21bo_4 into sky130_fd_sc_hd__a21bo_4.ext:
+Extracting sky130_fd_sc_hd__o31a_4 into sky130_fd_sc_hd__o31a_4.ext:
+Extracting sky130_fd_sc_hd__a22oi_4 into sky130_fd_sc_hd__a22oi_4.ext:
+Extracting sky130_fd_sc_hd__a311oi_4 into sky130_fd_sc_hd__a311oi_4.ext:
+Extracting sky130_fd_sc_hd__a22o_2 into sky130_fd_sc_hd__a22o_2.ext:
+Extracting sky130_fd_sc_hd__inv_12 into sky130_fd_sc_hd__inv_12.ext:
+Extracting sky130_fd_sc_hd__a31oi_1 into sky130_fd_sc_hd__a31oi_1.ext:
+Extracting sky130_fd_sc_hd__o21ba_2 into sky130_fd_sc_hd__o21ba_2.ext:
+Extracting top into top.ext:
+exttospice finished.

@@ -1,0 +1,19 @@
+Design Name: top
+Run Directory: /chipinventor/OpenLane/designs/spm/runs/RUN_2026.12.17_18.46.58
+----------------------------------------
+
+Magic DRC Summary:
+Source: /chipinventor/OpenLane/designs/spm/runs/RUN_2026.12.17_18.46.58/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /chipinventor/OpenLane/designs/spm/runs/RUN_2026.12.17_18.46.58/logs/signoff/41-top.lef.lvs.log
+Number of nets: 14325                      |Number of nets: 14325                      
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /chipinventor/OpenLane/designs/spm/runs/RUN_2026.12.17_18.46.58/logs/signoff/44-arc.log
+Pin violations: 88
+Net violations: 70
