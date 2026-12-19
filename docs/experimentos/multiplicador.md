@@ -6,7 +6,7 @@
 O perfil Zmmul exige MUL, MULH, MULHSU e MULHU. Um multiplicador integral de 32×32 em uma etapa pode dominar área e caminho crítico. O objetivo foi encontrar uma arquitetura compacta com quatro iterações aritméticas e boa margem de clock. As campanhas isoladas usaram Nangate45; o core final foi posteriormente avaliado em Sky130. Não comparar diretamente kGE com µm² de tecnologias diferentes.
 
 ## Ideia radix-256 e recorrência
-Escrever B = b0 + 256 b1 + 256² b2 + 256³ b3. Com C0=0, a cada passo calcular T=A·bi+Ci, emitir Pi=T mod 256 e armazenar Ci+1=floor(T/256). Ao final, os quatro bytes emitidos compõem a parte baixa; C4 é a parte alta. Como A≤2³²−1 e bi≤255, um valor parcial de 40 bits é suficiente. A proposta inicial de quatro blocos 8×8 está descrita em [ideia_radix256.md](ideia_radix256.md); a implementação final **não** consiste literalmente nesses quatro blocos.
+Escrever B = b0 + 256 b1 + 256² b2 + 256³ b3. Com C0=0, a cada passo calcular T=A·bi+Ci, emitir Pi=T mod 256 e armazenar Ci+1=floor(T/256). Ao final, os quatro bytes emitidos compõem a parte baixa; C4 é a parte alta. Como A≤2³²−1 e bi≤255, um valor parcial de 40 bits é suficiente. A proposta inicial de quatro blocos 8×8 está descrita em [ideia_radix256.md](radix256.md); a implementação final **não** consiste literalmente nesses quatro blocos.
 
 ## Campanhas isoladas
 
@@ -53,12 +53,12 @@ Todos os candidatos listados acima têm quatro iterações. A redução carry-sa
 | Dadda segmentado 2 bits (-D 850) | 3,491 | 0,916 |
 | Booth Dadda select-8 | 3,146 | 1,142 |
 
-Total histórico: 141 configurações funcionais avaliadas contando referências repetidas. Não são 141 arquiteturas únicas. Tabelas são recortes dos resultados registrados, não CSV integral dos três laboratórios. Os scripts, TBs, RTL das variantes e resultados brutos de todas as variantes ainda precisam ser recuperados do computador de desenvolvimento. O [inventário](../acervo.md) registra essa lacuna; o código do multiplicador selecionado está presente, mas não equivale ao laboratório completo.
+Total histórico: 141 configurações funcionais avaliadas contando referências repetidas. Não são 141 arquiteturas únicas. Tabelas são recortes dos resultados registrados, não CSV integral dos três laboratórios. Os scripts, TBs, RTL das variantes e resultados brutos de todas as variantes ainda precisam ser recuperados do computador de desenvolvimento. O [inventário](../../arquivo/acervo.md) registra essa lacuna; o código do multiplicador selecionado está presente, mas não equivale ao laboratório completo.
 
 ## Decisão e integração
 A referência Wallace CSA CLA-8 de 0,722 ns foi selecionada pela margem temporal. Frente ao Dadda-8 de 1,598 ns, seu atraso diminuiu 54,8%, a área aumentou 18,9% e o produto área-atraso caiu 46,2%. A alternativa Booth CLA-4 prioriza área; Dadda segmentado oferece ponto intermediário. Não se trata de afirmar uma técnica aritmética inédita.
 
-No [muldiv.sv](../../experiments/pipeline_cla16/rtl/muldiv.sv), o módulo `csa_step` forma produtos parciais a×digit, comprime-os junto ao estado carry-save e resolve o byte inferior. O estado persistente `s`, `c`, `carry`, `q` é atualizado em `MUL_RUN`; `q` desloca 8 bits a cada etapa. O contador encerra em 3, completando quatro passos. O somador de palavra alta é organizado em blocos de 8 bits. O wrapper [rv32im_m_extension.sv](../../experiments/pipeline_cla16/rtl/rv32im_m_extension.sv) seleciona o resultado e aplica correções da palavra alta assinada usando a ALU compartilhada.
+No [muldiv.sv](../../rtl/muldiv.sv), o módulo `csa_step` forma produtos parciais a×digit, comprime-os junto ao estado carry-save e resolve o byte inferior. O estado persistente `s`, `c`, `carry`, `q` é atualizado em `MUL_RUN`; `q` desloca 8 bits a cada etapa. O contador encerra em 3, completando quatro passos. O somador de palavra alta é organizado em blocos de 8 bits. O wrapper [rv32im_m_extension.sv](../../rtl/rv32im_m_extension.sv) seleciona o resultado e aplica correções da palavra alta assinada usando a ALU compartilhada.
 
 ```mermaid
 flowchart LR

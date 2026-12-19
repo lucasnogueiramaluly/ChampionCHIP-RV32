@@ -21,8 +21,8 @@ O top.v baixado do ChipInventor tem SHA-256 636ac8b3a6d0f446e7fd8376dcbd564a3daf
 | rv32i_validation.zip | scripts de verificação |
 | rv32i_final_validation_reports.tar.gz | directed, QEMU, reset, arch e auditoria |
 | Pasted markdown(20261217-055830).md e Pasted text(20261217-055545).txt | histórico de otimização, logs de CPI/área/cobertura |
-| Pasted text(20261217-060346).txt + cla16_timing_sweep.py | 85 casos de STA pré-layout |
-| cla16_formal_campaign.py | métodos de SAT e equivalência |
+| Pasted text(20261217-060346).txt + varredura_sta.py | 85 casos de STA pré-layout |
+| provas_formais.py | métodos de SAT e equivalência |
 | cla16_physical_reports.tar.gz | campanha manual OpenROAD e falha DRT |
 | cla16_openlane_reports_20261217_033950.tar.gz | primeiro sweep físico |
 | cla16_openlane_reports_20261217_130333.tar.gz | pontos 140/30, 125/35, 133/32 |
@@ -34,7 +34,7 @@ O top.v baixado do ChipInventor tem SHA-256 636ac8b3a6d0f446e7fd8376dcbd564a3daf
 | Guia oficial Champion-chip-guia-5.pdf e edital-fase-2.pdf | itens, critério e restrições |
 | GitHub CCX_Brasil_Edition_Firmware_Stage_2 | firmware.txt, assembly, orientação mock |
 
-Dados tabulados anexos: ChampionCHIP_campanhas_fisicas.csv (13 métricas de runs com arquivo disponível), ChampionCHIP_STA_pre_layout.csv (85 casos), ChampionCHIP_cobertura_diferencial.csv (67 chaves de eventos). Os logs históricos não substituem arquivos brutos para auditoria; resultados finais do 55 MHz/cloud e pontos locais restantes não foram recebidos. Não foi recuperado todo o repositório local, todos os TBs das variantes antigas, todos os mapas de timing, imagens GDS, firmware final em simulação cloud, nem artefatos finais de submissão. A próxima revisão do dossiê deve preenchê-los, sem retroagir dados.
+Dados tabulados anexos: execucoes_locais.csv (13 métricas de runs com arquivo disponível), sta_pre_layout.csv (85 casos), cobertura.csv (67 chaves de eventos). Os logs históricos não substituem arquivos brutos para auditoria; resultados finais do 55 MHz/cloud e pontos locais restantes não foram recebidos. Não foi recuperado todo o repositório local, todos os TBs das variantes antigas, todos os mapas de timing, imagens GDS, firmware final em simulação cloud, nem artefatos finais de submissão. A próxima revisão do dossiê deve preenchê-los, sem retroagir dados.
 
 **Síntese final:** a contribuição de engenharia é a evolução de um core monociclo próprio para um pipeline escalar parametrizado, com estratégias de integração, redução medida de ciclos, otimização estrutural e rigor de verificação. O resultado de maior valor para a Fase 2 é demonstrar que a implementação completa funciona e apresentar documentação rastreável, não reivindicar frequência ideal como física fechada.
 

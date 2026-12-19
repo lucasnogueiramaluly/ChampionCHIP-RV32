@@ -61,7 +61,7 @@ def ler_execucao(id_):
              diodo_heur=m.get("RUN_HEURISTIC_DIODE_INSERTION"), rep_ant=m.get("GRT_REPAIR_ANTENNAS"),
              fanout_max=m.get("MAX_FANOUT_CONSTRAINT"), setup={}, hold={}, tns={}, elet={})
     if r["util"] is not None and r["util"] < 0: r["util"] = None
-    # As colunas power_*_uW do OpenLane trazem watts, apesar do sufixo (ordem de grandeza confere com a tabela em mW de docs/implementacao_fisica.md).
+    # As colunas power_*_uW do OpenLane trazem watts, apesar do sufixo (ordem de grandeza confere com a tabela em mW de docs/resultados_fisicos.md).
     pot = [num(f"power_typical_{k}_uW") for k in ("internal", "switching", "leakage")]
     r["pot_mW"] = None if None in pot else 1000*sum(pot)
     for rc in ("min", "nom", "max"):
@@ -123,9 +123,9 @@ def tabela_timing(r):
     return "\n".join(t + [r"\bottomrule", r"\end{tabular}"])
 
 def tabela_local():
-    """Execuções locais arquivadas em resultados/ChampionCHIP_campanhas_fisicas.csv."""
+    """Execuções locais arquivadas em resultados/sintese/execucoes_locais.csv."""
     quero = [("local_143735", "125.0"), ("local_033950", "100.0"), ("local_153021", "65.0")]
-    L = list(csv.DictReader(open(RAIZ/"resultados/ChampionCHIP_campanhas_fisicas.csv")))
+    L = list(csv.DictReader(open(RAIZ/"resultados/sintese/execucoes_locais.csv")))
     t = [r"\begin{tabular}{rrrrrr}", r"\toprule", r"Clock (MHz) & Utiliz. alvo & Die (mm²) & Setup típico (ns) & Pior setup (ns) & Nets com antena \\ \midrule"]
     for camp, f in quero:
         x = next((l for l in L if l["campanha"] == camp and round(float(l["freq_MHz"])) == round(float(f)) and l["util_alvo_pct"] in ("30", "35")), None)
@@ -280,7 +280,7 @@ def isa():
 
 # ---------------------------------------------------------------- verificação e firmware
 def verificacao():
-    h = RAIZ/"resultados/validacao_historica"
+    h = RAIZ/"resultados/testes"
     L = [(c["nome"], c["pass"], c["total"], c["instrucoes"]) for c in json.loads((REL/"dados/verificacao.json").read_text())["campanhas_documentadas"]]
     d = json.loads((h/"directed/summary.json").read_text())["Zmmul"]
     L.append(("Testes dirigidos", d["pass"], d["cases"], d["compared_retired"]))
@@ -298,7 +298,7 @@ def firmware(m):
     if not p.exists(): sys.exit("ERRO: rode antes bash scripts/firmware.sh")
     r = json.loads(p.read_text())
     aviso = ""
-    if r["rtl_sha256"] != hash_rtl(RAIZ/"experiments/pipeline_cla16/rtl"):
+    if r["rtl_sha256"] != hash_rtl(RAIZ/"rtl"):
         aviso = pend("o RTL mudou depois deste teste; rode scripts/firmware.sh novamente")
     if r["estado"] != "PASS": aviso += pend("o firmware não passou nesta versão")
     escrever("firmware_aviso.tex", aviso)
@@ -332,7 +332,7 @@ def main():
     m += macro("sinResumoTiming", "timing fechado em todos os corners" if min(r["wns"], r["hold_pior"]) >= 0
                else "timing atendido no corner típico, mas não no corner lento" if r["tt_pior"] >= 0 and r["hold_pior"] >= 0
                else "timing ainda não atendido")
-    pre = json.loads((RAIZ/"resultados/auditoria/sintese_pre_layout.json").read_text())
+    pre = json.loads((RAIZ/"resultados/sintese/auditoria/sintese_pre_layout.json").read_text())
     multi = dict(area=83164, atraso=6.457, ciclos=835)   # versão multiciclo, Tabela 2
     ganho = multi["ciclos"]*multi["atraso"]/(int(re.sub(r"\D", "", re.search(r"fwCiclos\}\{([^}]*)\}", firmware("")).group(1)))*pre["timing_ns"])
     m += macro("preAreaAumento", br(100*(pre["area_um2"]/multi["area"]-1), 0)) + macro("preGanho", br(ganho, 1))

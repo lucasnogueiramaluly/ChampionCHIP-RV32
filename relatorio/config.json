@@ -6,20 +6,20 @@
   "video_url": "",
   "revisado_pela_equipe": false,
 
-  "execucao_principal": "cloud_80MHz_u30",
-  "execucoes_comparadas": ["cloud_80MHz_u35", "cloud_80MHz_u30"],
+  "execucao_principal": "80MHz_u30",
+  "execucoes_comparadas": ["80MHz_u35", "80MHz_u30"],
   "execucoes": {
-    "cloud_80MHz_u30": {
+    "80MHz_u30": {
       "rotulo": "80 MHz / 30\\%",
       "ambiente": "ChipInventor (OpenLane v1.1.1)",
-      "pasta": "resultados/cloud_80MHz_u30",
+      "pasta": "resultados/sintese/80MHz_u30",
       "nota_config": "O \\texttt{config.json} foi reconstruído pela equipe a partir do \\texttt{config\\_in.tcl} gravado pelo OpenLane nesta execução, pois o pacote baixado da plataforma não o incluía. Os valores dos dois arquivos coincidem.",
       "rtl_confirmado": true
     },
-    "cloud_80MHz_u35": {
+    "80MHz_u35": {
       "rotulo": "80 MHz / 35\\%",
       "ambiente": "ChipInventor (OpenLane v1.1.1)",
-      "pasta": "resultados/cloud_80MHz_u35",
+      "pasta": "resultados/sintese/80MHz_u35",
       "rtl_confirmado": false
     }
   }

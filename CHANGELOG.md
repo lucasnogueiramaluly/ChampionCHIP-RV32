@@ -1,5 +1,19 @@
 # Histórico de consolidação
 
+## 19/12/2026 — Reorganização das pastas
+
+| Antes | Agora |
+|---|---|
+| `experiments/pipeline_cla16/rtl/` | `rtl/` |
+| `relatorio/tb/` | `tb/` |
+| `verification/rv32i_deep_verify.py`, `..._directed.py`, `..._extended.py` | `tb/campanhas/diferencial.py`, `dirigidos.py`, `estendida.py` |
+| `chipinventor/migracao_blocos/` | `chipinventor/` |
+| `resultados/cloud_80MHz_u30/`, `u35/` | `resultados/sintese/80MHz_u30/`, `80MHz_u35/` |
+| `resultados/validacao_historica/` | `resultados/testes/` |
+| `docs/historico/`, `tb/historico_monociclo/` | `arquivo/` |
+
+Nenhum arquivo do RTL foi alterado. O teste `tb_piloto.sv` esperava a seleção invertida e foi corrigido.
+
 ## 19/12/2026 — Evidências da plataforma e relatório
 
 - Relatório da Fase 2 em `relatorio/`, com testbenches, waveforms e diagramas dos 26 módulos.
@@ -33,4 +47,4 @@ Documentação técnica, 23 arquivos RTL, scripts de verificação, CSVs, top de
 
 ## Desenvolvimento anterior
 
-Consulte [origem](docs/historico/origem.md), [evolução](docs/evolucao_microarquitetural.md) e [dossiê](docs/historico/dossie_2026-12-17.md). As versões intermediárias são registros de experimentos, não commits reconstruídos artificialmente.
+Consulte [origem](arquivo/origem.md), [evolução](docs/evolucao.md) e [dossiê](arquivo/dossie.md). As versões intermediárias são registros de experimentos, não commits reconstruídos artificialmente.

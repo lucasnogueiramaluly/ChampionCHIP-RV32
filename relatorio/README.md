@@ -32,13 +32,13 @@ Tabelas, resumo, texto sobre timing e antena e lista de limitações são refeit
 | Texto de cada tópico | `secoes/01_*.tex` a `07_*.tex` |
 | Descrição dos módulos | `secoes/modulos/*.tex` |
 | Diagrama e waveform de um módulo | `evidencias/modulos/<módulo>/diagrama.png` e `waveform.png` |
-| Testbenches dos módulos | `tb/modulos/`; rode `bash scripts/modulos.sh` para refazer logs e waveforms |
+| Testbenches dos módulos | `../tb/modulos/`; rode `bash scripts/modulos.sh` para refazer logs e waveforms |
 | Comparação netlist × RTL | `bash scripts/netlist.sh <top.nl.v>`; copie `build/netlist/netlist.log` para `evidencias/sintese/<id>/` |
 | Datapath do ChipInventor | `evidencias/datapath.png` |
-| Montagem em blocos: HDL exportado e comparação | `evidencias/montagem_chipinventor/` |
+| Montagem em blocos: HDL exportado e comparação | `evidencias/montagem/` |
 | Firmware no ChipInventor: log, waveform e arquivos usados | `evidencias/firmware_chipinventor/` |
 | Codificação das instruções | `docs/isa.md` (lido na compilação) |
-| Campanhas de verificação | `resultados/validacao_historica/` e `dados/verificacao.json` |
+| Campanhas de verificação | `resultados/testes/` e `dados/verificacao.json` |
 | Roteiros do vídeo (completo e por pessoa) | falas em `video/gerar_roteiros.py`; depois, `python3 video/gerar_roteiros.py` |
 | Regras de geração | `scripts/gerar.py` |
 

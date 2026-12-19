@@ -6,7 +6,7 @@
 O atraso da ALU e dos caminhos que reutilizam aritmética inteira depende da propagação de carry. Um ripple-carry propaga o carry bit a bit; carry-lookahead antecipa os termos de carry. Blocos maiores podem reduzir atraso, mas aumentam fan-in e área. O objetivo foi medir o efeito do tamanho do bloco no **core completo em Sky130**, com os demais parâmetros congelados.
 
 ## Implementação efetiva
-O arquivo [adder_subtractor.v](../../experiments/pipeline_cla16/rtl/adder_subtractor.v) implementa `adder_subtractor` e `cla_block`. O controle `sub` seleciona B ou seu complemento e injeta `carry[0]=sub`, realizando A+B ou A+~B+1, módulo 2³². A fonte usa **p = A OR B** e g = A AND B para carry; a soma usa XOR. Em cada bit, C(i+1) = g(i) OR (p(i) AND C(i)). Expandindo a recorrência, C(i+1) é a OR dos produtos g(j) AND p(j+1)...p(i), mais o termo C(0) AND p(0)...p(i). Dois blocos de 16 bits compõem a candidata de 32 bits.
+O arquivo [adder_subtractor.v](../../rtl/adder_subtractor.v) implementa `adder_subtractor` e `cla_block`. O controle `sub` seleciona B ou seu complemento e injeta `carry[0]=sub`, realizando A+B ou A+~B+1, módulo 2³². A fonte usa **p = A OR B** e g = A AND B para carry; a soma usa XOR. Em cada bit, C(i+1) = g(i) OR (p(i) AND C(i)). Expandindo a recorrência, C(i+1) é a OR dos produtos g(j) AND p(j+1)...p(i), mais o termo C(0) AND p(0)...p(i). Dois blocos de 16 bits compõem a candidata de 32 bits.
 
 ```mermaid
 flowchart LR

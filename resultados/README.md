@@ -1,14 +1,15 @@
-# Evidências e resultados
+[README do projeto](../README.md) · [Resultados físicos](../docs/resultados_fisicos.md) · [Verificação](../docs/verificacao.md)
 
-| Pasta/arquivo | Conteúdo | Origem |
-|---|---|---|
-| cloud_80MHz_u35 | metrics, manufaturabilidade, STA e LVS | reports-2026.12.17.tar.gz, run 18:46:58 |
-| cloud_80MHz_u30 | metrics, manufaturabilidade, STA, LVS e log | reports-2026.12.17(1).tar.gz, run 20:36:56 |
-| validacao_historica | resumos e manifesto de campanha | rv32i_final_validation_reports.tar.gz |
-| auditoria | resumos selecionados de síntese e runs locais | snapshot e409283 |
-| ChampionCHIP_STA_pre_layout.csv | 85 casos STA | histórico recuperado |
-| ChampionCHIP_campanhas_fisicas.csv | pontos de campanhas físicas | histórico recuperado |
-| ChampionCHIP_cobertura_diferencial.csv | eventos e instruções | histórico recuperado |
-| rtl.sha256 | identidade da fonte congelada | auditoria |
+# Resultados
 
-Os arquivos não incluem todos os logs brutos, GDSII ou netlist final. As tabelas derivadas não substituem relatórios originais. Consulte [rastreabilidade](../docs/rastreabilidade.md) e [implementação física](../docs/implementacao_fisica.md). Os caminhos absolutos presentes em relatórios históricos são registros do ambiente de execução e não comandos para reproduzir.
+| Caminho | Conteúdo |
+|---|---|
+| `sintese/80MHz_u30/` | **Síntese entregue**: 80 MHz, utilização de 30% (execução 2026.12.17, 20:36:56) |
+| `sintese/80MHz_u35/` | Síntese de comparação: 80 MHz, utilização de 35% (execução 2026.12.17, 18:46:58) |
+| `sintese/execucoes_locais.csv` | Execuções locais do OpenLane |
+| `sintese/sta_pre_layout.csv` | 85 casos de timing antes do layout |
+| `sintese/auditoria/` | Resumos de sínteses locais anteriores |
+| `testes/` | Resumos das campanhas: dirigidos, QEMU, reset e `riscv-tests` |
+| `testes/cobertura.csv` | Instruções e eventos exercitados |
+
+Os nomes dentro de `signoff/` são os criados pelo OpenLane. GDSII e netlist final são grandes demais para o Git. Caminhos absolutos nos relatórios são do ambiente em que rodaram.

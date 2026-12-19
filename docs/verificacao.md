@@ -2,7 +2,7 @@
 
 # Verificação funcional
 
-Resultados históricos recuperados; a execução de hoje não foi repetida neste ambiente. Os scripts preservados estão em [verification/](../verification/). Consulte também o [índice de TBs](../tb/) e o [inventário do acervo](acervo.md).
+Resultados históricos recuperados; a execução de hoje não foi repetida neste ambiente. Os scripts preservados estão em [tb/campanhas/](../tb/campanhas/). Consulte também o [índice de TBs](../tb/) e o [inventário do acervo](../arquivo/acervo.md).
 
 ## Verificação funcional — resultados e interpretação
 
@@ -23,7 +23,7 @@ Resultados históricos recuperados; a execução de hoje não foi repetida neste
 
 ### Cobertura da campanha profunda
 
-[Histórico] 67 chaves de contagem (instruções e eventos) extraídas do log em ChampionCHIP_cobertura_diferencial.csv. Destaques: ADD 287.310, ADDI 279.500, SW 224.470, MUL 98.505, MULH 98.085, MULHSU 98.475, MULHU 98.200, CRCB/CRCH/CRCW (chaves crc8/16/32) 87.120/86.770/85.870 = 259.760; divisão por zero 49.540; overflow signed 1.010; rom_load 54.790. Branches: seis tipos com tomadas e não tomadas. Essas contagens incluem categorias de eventos sobrepostas; não somar para reproduzir o total de retire. Cobertura de eventos não substitui coverage de linha/toggle/FSM. 
+[Histórico] 67 chaves de contagem (instruções e eventos) extraídas do log em cobertura.csv. Destaques: ADD 287.310, ADDI 279.500, SW 224.470, MUL 98.505, MULH 98.085, MULHSU 98.475, MULHU 98.200, CRCB/CRCH/CRCW (chaves crc8/16/32) 87.120/86.770/85.870 = 259.760; divisão por zero 49.540; overflow signed 1.010; rom_load 54.790. Branches: seis tipos com tomadas e não tomadas. Essas contagens incluem categorias de eventos sobrepostas; não somar para reproduzir o total de retire. Cobertura de eventos não substitui coverage de linha/toggle/FSM. 
 
 Testaram-se: load/store de diferentes tamanhos e offsets, sign extension, endian, ROM load e tentativa de escrita, endereço não mapeado, desalinhamento de dados e jump/branch, opcode/CRC ilegais, WAR/WAW por ordem de aposentadoria, RAW/forwarding/stall, branches, bus error, reset durante transações e operação M, x0, respostas com latência variável, corner cases de multiplicação e (só perfil alternativo) divisão.
 
@@ -31,7 +31,7 @@ Testaram-se: load/store de diferentes tamanhos e offsets, sign extension, endian
 
 [Relatório] Verilator direto no RTL: exit 0, 59 warnings classificados: EOFNEWLINE 2, DECLFILENAME 4, PINCONNECTEMPTY 3, TIMESCALEMOD 3, GENUNNAMED 2, WIDTHEXPAND 19, UNUSEDSIGNAL 26. No Verilog elaborado submetido ao OpenLane, 472 warnings e 0 erros. Essas contagens são de representações e toolchains diferentes; não inferir 472 bugs. Priorizar largura/truncamento, latch, loops e sinais funcionais; revisar mensagens reais e documentar justificativas. O comando local com -Wno-fatal permite avaliar warnings, não demonstra ausência de problemas.
 
-[Histórico] A campanha formal Yosys executou provas combinatórias SAT do adder CLA16, shifter, comparator e CRC com SWAP_OPERANDS=1. Os quatro PASS foram registrados. O script cla16_formal_campaign.py formula a saída de referência para todos os inputs. Também tenta equiv_make/equiv_simple/equiv_induct entre RTL parametrizado e elaborado (sequential equivalence). A validação RTL vs elaborado foi relatada com 8.809/8.809 verificações; recuperar o log exato de equivalência e distinguir prova concluída de equivalência por simulação. Não apresentar prova formal do processador inteiro, nem da netlist mapeada pós-layout. O script usa o último elaborado encontrado: substituir seleção automática por caminho/hash fixo na release.
+[Histórico] A campanha formal Yosys executou provas combinatórias SAT do adder CLA16, shifter, comparator e CRC com SWAP_OPERANDS=1. Os quatro PASS foram registrados. O script provas_formais.py formula a saída de referência para todos os inputs. Também tenta equiv_make/equiv_simple/equiv_induct entre RTL parametrizado e elaborado (sequential equivalence). A validação RTL vs elaborado foi relatada com 8.809/8.809 verificações; recuperar o log exato de equivalência e distinguir prova concluída de equivalência por simulação. Não apresentar prova formal do processador inteiro, nem da netlist mapeada pós-layout. O script usa o último elaborado encontrado: substituir seleção automática por caminho/hash fixo na release.
 
 [Relatório] STA de auditoria pré-layout, período 6 ns: worst setup slack +0,68288 ns, hold +0,05572 ns, sem erros/avisos no resumo. Esta é uma checagem ideal pré-layout, não signoff.
 
@@ -45,4 +45,4 @@ Migração local: smoke do pacote passou ADDI, ADD, forwarding, LUI, SW, trap (1
 
 ## Evidências incorporadas em 18/12
 
-A pasta [validacao_historica](../resultados/validacao_historica/) contém os JSONs de directed, QEMU, reset, riscv-tests e auditoria, além de status.tsv (seis etapas com exit 0) e o manifesto RTL anterior à campanha. A conferência `sha256sum -c resultados/validacao_historica/rtl_before.sha256` aprovou os 23 arquivos do snapshot atual. Os JSONs preservam caminhos históricos do ambiente original; não são caminhos portáveis. Os logs completos continuam no arquivo de origem. O self-test Python foi reexecutado na consolidação e aprovou 60 programas, sem simulação RTL.
+A pasta [resultados/testes](../resultados/testes/) contém os JSONs de directed, QEMU, reset, riscv-tests e auditoria, além de status.tsv (seis etapas com exit 0) e o manifesto RTL anterior à campanha. A conferência `sha256sum -c resultados/testes/rtl_before.sha256` aprovou os 23 arquivos do snapshot atual. Os JSONs preservam caminhos históricos do ambiente original; não são caminhos portáveis. Os logs completos continuam no arquivo de origem. O self-test Python foi reexecutado na consolidação e aprovou 60 programas, sem simulação RTL.

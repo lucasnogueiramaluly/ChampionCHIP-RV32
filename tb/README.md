@@ -1,12 +1,16 @@
-# Testbenches e verificação
+[README do projeto](../README.md) · [Verificação](../docs/verificacao.md)
 
-| Material | Local | Escopo |
+# Testes
+
+| Pasta | O que testa | Como rodar, na raiz |
 |---|---|---|
-| TBs históricos do monociclo | [historico_monociclo/](historico_monociclo/) | Originais, não reexecutados para o pipeline |
-| Piloto e smoke | [testbench/](../chipinventor/migracao_blocos/testbench/) | Migração e integração básica |
-| Smoke do template | [template/design/testbench/](../chipinventor/template/design/testbench/) | Top elaborado |
-| Campanhas geradas | [verification/](../verification/) | Diferencial, directed, QEMU, reset, riscv-tests; os scripts geram estímulos/TBs |
-| Evidências históricas | [resultados/validacao_historica/](../resultados/validacao_historica/) | Resumos, não todos os logs |
-| Firmware | [firmware/](../firmware/) | PASS histórico, TB dedicado e logs a recuperar |
+| `modulos/` | Cada um dos 26 módulos | `bash relatorio/scripts/modulos.sh` |
+| `sistema/tb_firmware.sv` | Firmware oficial no processador completo | `bash relatorio/scripts/firmware.sh` |
+| `sistema/tb_netlist.sv` | Netlist pós-layout comparada com o RTL | `bash relatorio/scripts/netlist.sh <top.nl.v>` |
+| `campanhas/diferencial.py` | Programas aleatórios: RTL contra um modelo em Python | `python3 tb/campanhas/diferencial.py --help` |
+| `campanhas/dirigidos.py` | Casos escolhidos: dependências, desvios e exceções | `python3 tb/campanhas/dirigidos.py --out build/dirigidos` |
+| `campanhas/estendida.py` | QEMU, `riscv-tests` e reset | `python3 tb/campanhas/estendida.py --help` |
 
-Não é uma coleção completa de TBs individuais da Fase 2. Consulte [acervo](../docs/acervo.md) e [reprodução](../docs/reproducao.md).
+`campanhas/rodar_todas.sh` executa tudo, mas exige QEMU, `riscv-tests` e ferramentas de síntese.
+
+Logs e waveforms estão em [relatorio/evidencias](../relatorio/evidencias/); resumos das campanhas, em [resultados/testes](../resultados/testes/).
