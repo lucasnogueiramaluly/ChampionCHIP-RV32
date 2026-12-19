@@ -71,4 +71,4 @@ Outras campanhas e ferramentas em [como reproduzir](docs/reproducao.md).
 
 Equipe: Lucas Nogueira Maluly de Carvalho, Diego Fontes de Avila, Kevelyn Luanna Luiz Porto, Sophia Soares Mariano e Bruno Henrique Ribeiro Reis.
 
-O projeto deriva de um [processador monociclo](arquivo/origem.md) de Lucas Nogueira Maluly de Carvalho. O comparador de um bit vem de uma atividade de Sistemas Digitais de Lucas com Bruno Henrique Ribeiro Reis. Ferramentas de IA auxiliaram em código, scripts, documentação e análise. Uso interno até a revisão das regras e licenças; este repositório não concede nenhuma licença nova.
+O projeto deriva de um [processador monociclo](arquivo/origem.md) de Lucas Nogueira Maluly de Carvalho. Sophia Soares Mariano também tem parte na autoria do projeto. O comparador de um bit vem de uma atividade de Sistemas Digitais de Lucas com Bruno Henrique Ribeiro Reis. Ferramentas de IA auxiliaram em código, scripts, documentação e análise. Uso interno até a revisão das regras e licenças; este repositório não concede nenhuma licença nova.

@@ -2,7 +2,7 @@
 
 # Relatório da Fase 2
 
-Modelo inicial, organizado conforme os tópicos 1 a 6 do guia de submissão. **Precisa de revisão da equipe antes da entrega.** O que falta aparece em vermelho no PDF e em `build/pendencias.txt`.
+Organizado conforme os tópicos 1 a 6 do guia de submissão, com conclusão e autoria no fim. **Precisa de revisão da equipe antes da entrega.** O que falta aparece em vermelho no PDF e em `build/pendencias.txt`.
 
 ```bash
 bash compilar.sh           # relatorio_rascunho.pdf
@@ -14,7 +14,7 @@ Requer `latexmk`, `pdflatex`, `pdfinfo` e Python 3 com `matplotlib` e `Pillow`; 
 
 ## Trocar a síntese
 
-1. Copie os relatórios da nova execução para `resultados/<id>/`: `metrics.csv` e as pastas `*sta-rcx_min`, `*sta-rcx_nom` e `*sta-rcx_max`. Também funciona apontar para a pasta inteira de uma execução do OpenLane.
+1. Copie os relatórios da nova execução para `resultados/sintese/<id>/`: `metrics.csv` e as pastas `*sta-rcx_min`, `*sta-rcx_nom` e `*sta-rcx_max`. Também funciona apontar para a pasta inteira de uma execução do OpenLane.
 2. Coloque em `evidencias/sintese/<id>/`, **da mesma execução**: `layout.png`, o `.gds`, a netlist `.v` de `results/final/verilog/gl` e o `config.json`.
 3. Em `config.json`, adicione a execução em `execucoes` e mude `execucao_principal`. Use `execucoes_comparadas` para escolher as colunas da tabela.
 4. Marque `rtl_confirmado: true` só depois de conferir que o `top.v` sintetizado corresponde ao RTL do repositório.
@@ -29,7 +29,8 @@ Tabelas, resumo, texto sobre timing e antena e lista de limitações são refeit
 | Conteúdo | Arquivo |
 |---|---|
 | Equipe, links, execução de síntese | `config.json` |
-| Texto de cada tópico | `secoes/01_*.tex` a `07_*.tex` |
+| Conclusão, autoria e referências | `secoes/07_encerramento.tex` |
+| Texto de cada tópico | `secoes/01_*.tex` a `06_*.tex` |
 | Descrição dos módulos | `secoes/modulos/*.tex` |
 | Diagrama e waveform de um módulo | `evidencias/modulos/<módulo>/diagrama.png` e `waveform.png` |
 | Testbenches dos módulos | `../tb/modulos/`; rode `bash scripts/modulos.sh` para refazer logs e waveforms |
