@@ -69,6 +69,6 @@ Outras campanhas e ferramentas em [como reproduzir](docs/reproducao.md).
 
 ## Créditos e compartilhamento
 
-O ChampionCHIP-RV32 é de autoria de toda a equipe RISCos: Lucas Nogueira Maluly de Carvalho, Diego Fontes de Avila, Kevelyn Luanna Luiz Porto, Sophia Soares Mariano e Bruno Henrique Ribeiro Reis.
+O ChampionCHIP-RV32 é de autoria de toda a equipe RISCos: Bruno Henrique Ribeiro Reis, Diego Fontes de Avila, Kevelyn Luanna Luiz Porto, Lucas Nogueira Maluly de Carvalho e Sophia Soares Mariano.
 
 O projeto deriva de um [processador monociclo](arquivo/origem.md) de Lucas Nogueira Maluly de Carvalho. O comparador de um bit vem de uma atividade de Sistemas Digitais de Lucas com Bruno Henrique Ribeiro Reis. Ferramentas de IA auxiliaram em código, scripts, documentação e análise. Uso interno até a revisão das regras e licenças; este repositório não concede nenhuma licença nova.
