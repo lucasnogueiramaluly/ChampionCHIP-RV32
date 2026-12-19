@@ -115,7 +115,7 @@ def fala(d, pars):
     for i, x in enumerate(pars):
         p = c.paragraphs[0] if i == 0 else c.add_paragraph()
         r = p.add_run(x); r.font.size = Pt(13); p.paragraph_format.line_spacing = 1.25; p.paragraph_format.space_before = Pt(4)
-    d.add_paragraph().paragraph_format.space_after = Pt(2)
+    e = d.add_paragraph(); e.paragraph_format.space_after = Pt(0); e.paragraph_format.line_spacing = Pt(8)
 
 def tabela(d, cab, linhas, larg):
     t = d.add_table(1, len(cab)); t.style = "Table Grid"; t.autofit = False
