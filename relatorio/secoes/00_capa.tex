@@ -1,9 +1,21 @@
 \thispagestyle{empty}
+\hypersetup{pdftitle={ChampionCHIP-RV32 -- Relatório da Fase 2},pdfauthor={Equipe RISCos},pdfsubject={ChampionCHIP eXperience}}
 \begin{center}
+{\large ChampionCHIP eXperience -- Relatório técnico da Fase 2\par}\vspace{10pt}
 {\Huge\bfseries\color{azul}\docTitulo\par}\vspace{6pt}
-{\large\docSubtitulo\par}\vspace{8pt}
-Relatório da Fase 2 -- ChampionCHIP eXperience\par\vspace{4pt}
-\textbf{Equipe:} \docEquipe\par\textbf{Integrantes:} \docIntegrantes\par
-\textbf{Código:} \url{\docRepo}\par\textbf{Vídeo:} \docVideo
+{\large\docSubtitulo\par}\vspace{10pt}
+{\color{azul}\hrule height 1pt}\vspace{8pt}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}lX@{}}
+Equipe & \docEquipe \\
+Participantes & \docIntegrantes \\
+Código & \url{\docRepo} \\
+Vídeo & \docVideo \\
+\end{tabularx}\vspace{6pt}
+{\color{azul}\hrule height 1pt}
 \end{center}
-\vspace{2pt}\hrule\vspace{6pt}
+
+{\large\bfseries\color{azul}Resumo\par}\vspace{2pt}
+Este relatório apresenta o ChampionCHIP-RV32, um processador RISC-V de 32 bits com pipeline de cinco estágios. Ele implementa as 47 instruções pedidas na competição: RV32I, multiplicação (Zmmul) e CRC (Xicrc). O firmware oficial termina com sucesso em \fwCiclos{} ciclos, contra 835 na versão multiciclo do projeto. O layout em SKY130 ocupa \sinDie~mm², sem erros de DRC nem de LVS. O clock alvo de \sinMHz~MHz é atendido no corner típico, mas não no lento. O texto descreve a arquitetura, os 26 módulos e seus testes, os resultados físicos, as limitações e os próximos passos.
+
+\tableofcontents
+\clearpage

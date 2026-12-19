@@ -1,18 +1,17 @@
 \subsection{Decodificação e registradores}
 
-\textbf{Unidade de controle} (\cod{control_unit}). Decodifica \emph{opcode}, funct3 e funct7 e gera os sinais do datapath. Como a organização é em pipeline, ela é combinacional: os sinais seguem com a instrução pelos registradores de estágio, no lugar da máquina de estados da versão multiciclo. O código de operação da ULA aproveita os campos da instrução: \cod{ALUOP[2:0]} é funct3 e \cod{ALUOP[3]} distingue SUB e SRA.
+\textbf{Unidade de controle} (\cod{control_unit}; Figura~\ref{fig:control_unit}). Decodifica \emph{opcode}, funct3 e funct7 e gera os sinais do datapath. Como a organização é em pipeline, ela é combinacional: os sinais seguem com a instrução pelos registradores de estágio, no lugar da máquina de estados da versão multiciclo. O código de operação da ULA aproveita os campos da instrução: \cod{ALUOP[2:0]} é funct3 e \cod{ALUOP[3]} distingue SUB e SRA.
 
 \evidencia{control_unit}
 
-\textbf{Gerador de imediatos} (\cod{imm_gen}). Reúne os bits do imediato nos formatos I, S, B, U e J e estende o sinal para 32 bits.
+\textbf{Gerador de imediatos} (\cod{imm_gen}; Figura~\ref{fig:imm_gen}). Reúne os bits do imediato nos formatos I, S, B, U e J e estende o sinal para 32 bits.
 
 \evidencia{imm_gen}
 
-\textbf{Banco de registradores} (\cod{register_file}). Contém 31 registradores graváveis de 32 bits; \cod{x0} vale sempre zero. Tem duas leituras assíncronas e uma escrita síncrona. A leitura usa seleção \emph{one-hot} (AND-OR) e há desvio de WB para ID quando o registrador lido está sendo escrito.
+\textbf{Banco de registradores} (\cod{register_file}; Figura~\ref{fig:register_file}). Contém 31 registradores graváveis de 32 bits; \cod{x0} vale sempre zero. Tem duas leituras assíncronas e uma escrita síncrona. A leitura usa seleção \emph{one-hot} (AND-OR) e há desvio de WB para ID quando o registrador lido está sendo escrito.
 
 \evidencia{register_file}
 
-\textbf{Multiplexadores} (\cod{alu_src_mux} e \cod{writeback_mux}). O primeiro escolhe entre registrador (1) e imediato (0) para o operando B. O segundo escolhe o resultado: ULA, imediato, PC+4 ou PC+imediato.
+\textbf{Multiplexadores} (\cod{alu_src_mux} e \cod{writeback_mux}; Figura~\ref{fig:alu_src_mux}). O primeiro escolhe entre registrador (1) e imediato (0) para o operando B. O segundo escolhe o resultado: ULA, imediato, PC+4 ou PC+imediato.
 
-\evidencia{alu_src_mux}
-\evidencia{writeback_mux}
+\evidencia{alu_src_mux+writeback_mux}

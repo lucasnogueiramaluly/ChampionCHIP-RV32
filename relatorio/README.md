@@ -10,7 +10,7 @@ bash compilar.sh --final   # relatorio_final.pdf; recusa pendências, mais de 20
 bash scripts/firmware.sh   # repete a simulação do firmware (Icarus) e atualiza log e waveform
 ```
 
-Requer `latexmk`, `pdflatex`, `pdfinfo` e Python 3 com `matplotlib`; a simulação usa `iverilog`.
+Requer `latexmk`, `pdflatex`, `pdfinfo` e Python 3 com `matplotlib` e `Pillow`; a simulação usa `iverilog`.
 
 ## Trocar a síntese
 

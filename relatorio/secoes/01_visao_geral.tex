@@ -1,6 +1,6 @@
 \section{Visão geral do projeto}
 
-O ChampionCHIP-RV32 é um processador RISC-V de 32 bits, escalar e em ordem, com pipeline de cinco estágios. Ele implementa as 47 instruções pedidas pela competição: a base RV32I, a extensão de multiplicação Zmmul e a extensão Xicrc, que calcula CRC-16 em hardware. O objetivo foi obter um núcleo rápido em ciclos e compacto em área, verificado por métodos independentes e levado até o layout em SKY130.
+O ChampionCHIP-RV32 é um processador RISC-V~\cite{riscv} de 32 bits, escalar e em ordem, com pipeline de cinco estágios. Ele implementa as 47 instruções pedidas pela competição~\cite{edital}: a base RV32I, a extensão de multiplicação Zmmul e a extensão Xicrc, que calcula CRC-16 em hardware. O objetivo foi obter um núcleo rápido em ciclos e compacto em área, verificado por métodos independentes e levado até o layout em SKY130.
 
 \begin{table}[H]\centering\small
 \caption{Principais resultados.}\label{tab:resumo}
@@ -30,7 +30,7 @@ O núcleo acessa as memórias por interfaces \emph{ready/valid}. A memória de i
 
 \subsection{Por que um pipeline}
 
-O Block Guide descreve uma implementação multiciclo, mas admite outras organizações da arquitetura. O projeto partiu de um núcleo RV32I monociclo próprio, passou por uma versão multiciclo e chegou ao pipeline. A Tabela~\ref{tab:evolucao} mostra o efeito das decisões. Só dividir em estágios quase não reduziu os ciclos, porque as dependências causavam esperas. O encaminhamento e a reorganização da busca reduziram os ciclos; depois, a preparação antecipada dos seletores e o CLA-16 reduziram o atraso.
+O Block Guide~\cite{guia} descreve uma implementação multiciclo, mas admite outras organizações da arquitetura. O projeto partiu de um núcleo RV32I monociclo próprio, passou por uma versão multiciclo e chegou ao pipeline. A Tabela~\ref{tab:evolucao} mostra o efeito das decisões. Só dividir em estágios quase não reduziu os ciclos, porque as dependências causavam esperas. O encaminhamento e a reorganização da busca reduziram os ciclos; depois, a preparação antecipada dos seletores e o CLA-16 reduziram o atraso.
 
 \begin{table}[H]\centering\small
 \caption{Evolução da microarquitetura no firmware de referência (estimativas pré-layout em SKY130).}\label{tab:evolucao}

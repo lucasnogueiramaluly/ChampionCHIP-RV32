@@ -1,10 +1,10 @@
 \subsection{Unidade lógica e aritmética}
 
-\textbf{ULA} (\cod{alu}). Calcula em paralelo soma ou subtração, deslocamento, comparação e as operações lógicas, e seleciona uma delas por AND-OR. Também calcula endereços de memória, fornece as comparações para os desvios e faz a correção de sinal da multiplicação.
+\textbf{ULA} (\cod{alu}; Figura~\ref{fig:alu}). Calcula em paralelo soma ou subtração, deslocamento, comparação e as operações lógicas, e seleciona uma delas por AND-OR. Também calcula endereços de memória, fornece as comparações para os desvios e faz a correção de sinal da multiplicação.
 
 \evidencia{alu}
 
-\textbf{Somador/subtrator} (\cod{adder_subtractor}, \cod{cla_block}). Usa dois blocos carry-lookahead de 16 bits. Na subtração, inverte B e injeta 1 no carry de entrada. O tamanho do bloco foi escolhido medindo o núcleo completo (Tabela~\ref{tab:cla}): 16 bits dá o menor produto área--atraso.
+\textbf{Somador/subtrator} (\cod{adder_subtractor}, \cod{cla_block}; Figura~\ref{fig:adder_subtractor}). Usa dois blocos carry-lookahead de 16 bits. Na subtração, inverte B e injeta 1 no carry de entrada. O tamanho do bloco foi escolhido medindo o núcleo completo (Tabela~\ref{tab:cla}): 16 bits dá o menor produto área--atraso.
 
 \begin{table}[H]\centering\small
 \caption{Efeito do tamanho do bloco CLA no núcleo completo (pré-layout, SKY130).}\label{tab:cla}
@@ -17,14 +17,12 @@ Bloco (bits) & Área (µm²) & Atraso (ns) & Área $\times$ atraso (relativo a 8
 \end{tabular}
 \end{table}
 
-\evidencia{adder_subtractor}
-\evidencia{cla_block}
+\evidencia{adder_subtractor+cla_block}
 
-\textbf{Deslocador} (\cod{barrel_shifter}). Desloca de 0 a 31 posições em um ciclo, em dois níveis: 0 a 7 e depois 0, 8, 16 ou 24. Os deslocamentos à esquerda reutilizam o mesmo circuito com os bits invertidos.
+\textbf{Deslocador} (\cod{barrel_shifter}; Figura~\ref{fig:barrel_shifter}). Desloca de 0 a 31 posições em um ciclo, em dois níveis: 0 a 7 e depois 0, 8, 16 ou 24. Os deslocamentos à esquerda reutilizam o mesmo circuito com os bits invertidos.
 
 \evidencia{barrel_shifter}
 
-\textbf{Comparador} (\cod{mag_comparator}, \cod{agtb}). Encadeia células de um bit (\cod{agtb}) e produz ``maior'' e ``igual'', com ou sem sinal. Serve às instruções SLT/SLTU e a todos os desvios condicionais.
+\textbf{Comparador} (\cod{mag_comparator}, \cod{agtb}; Figura~\ref{fig:mag_comparator}). Encadeia células de um bit (\cod{agtb}) e produz ``maior'' e ``igual'', com ou sem sinal. Serve às instruções SLT/SLTU e a todos os desvios condicionais.
 
-\evidencia{mag_comparator}
-\evidencia{agtb}
+\evidencia{mag_comparator+agtb}

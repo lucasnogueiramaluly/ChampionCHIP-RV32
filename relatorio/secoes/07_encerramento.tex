@@ -1,11 +1,35 @@
-\section*{Limitações, reprodução e autoria}
+\section{Conclusão}\label{sec:conclusao}
 
-\textbf{Limitações.} Nesta versão:
+O projeto levou um processador RISC-V completo do código ao layout. O ChampionCHIP-RV32 executa as 47 instruções pedidas e conclui o firmware oficial sem erros, tanto na simulação local quanto no ChipInventor.
+
+\subsection{Resultados alcançados}
+
+\textbf{Eficiência em ciclos.} Este é o ponto mais forte do projeto. O firmware caiu de 835 ciclos, na versão multiciclo, para \fwCiclos{}, com CPI de \fwCPI. O ganho veio do encaminhamento de resultados e da nova organização da busca, e não apenas da divisão em estágios.
+
+\textbf{Equilíbrio entre desempenho e área.} Nas estimativas pré-layout, o núcleo final ocupa \preAreaAumento\% mais área que o multiciclo, mas executa o firmware cerca de \preGanho{} vezes mais rápido, somando o efeito de ciclos e atraso. O CLA de 16 bits e o multiplicador iterativo foram escolhidos por medição, para obter velocidade sem o custo de um multiplicador combinacional.
+
+\textbf{Confiança no resultado.} Os \docTbModulos{} módulos têm testbench próprio, o núcleo foi comparado com modelos independentes e a netlist pós-layout se comportou como o RTL em todos os programas testados.
+
+\subsection{Limitações e próximos passos}
+
+O circuito \sinConclusaoTiming{} A Tabela~\ref{tab:proximos} resume os limites desta versão e o que faríamos em seguida, em ordem de prioridade.
+
+\begin{table}[H]\centering\small
+\caption{Limitações da versão atual e próximos passos.}\label{tab:proximos}
 \input{build/gerado/limitacoes}
-\pendente{confirmar com a organização se o pipeline é aceito, pois a plataforma descreve um processador multiciclo, e se o topo sintetizado deve incluir a IMEM de teste (mock)}
+\end{table}
 
-\textbf{Reprodução.} O repositório contém o RTL, os testbenches, os relatórios de síntese e os scripts. O comando \cod{bash relatorio/scripts/firmware.sh} repete a simulação do firmware e atualiza o log e o waveform deste relatório.
+Os itens de timing, antena e cargas elétricas são condições para fabricar o chip. Os demais ampliam o sistema e o desempenho. A base de testes já existente permite fazer essas mudanças e verificar, a cada passo, se o processador continua correto.
 
-\textbf{Autoria.} O projeto deriva de um núcleo RV32I monociclo de Lucas Nogueira Maluly de Carvalho, integrante da equipe. O comparador de magnitude (\cod{agtb} e \cod{mag_comparator}) tem origem em uma atividade de Sistemas Digitais feita por Lucas com Bruno Henrique Ribeiro. Ferramentas de IA generativa auxiliaram na escrita de código, scripts, documentação e deste relatório. \docRevisao{}
+\section{Reprodução e autoria}
 
-\textbf{Referências.} (1) \emph{The RISC-V Instruction Set Manual, Volume I: Unprivileged Architecture}. (2) ChampionChip, \emph{Guia de submissão} e \emph{Block Guide}, versão 1.0, 2026. (3) Von Braun Labs, \emph{Edital Complementar nº 02/2026}, Fase 2, versão com a Retificação 01, de 17/12/2026. (4) Firmware oficial da Fase 2: \url{https://github.com/championchip-experience-community/CCX_Brasil_Edition_Firmware_Stage_2}.
+\textbf{Reprodução.} O repositório contém o RTL, os testbenches, os relatórios de síntese e os scripts. O comando \cod{bash relatorio/scripts/firmware.sh} repete a simulação local do firmware e atualiza o log e o waveform deste relatório.
+
+\textbf{Autoria.} O projeto deriva de um núcleo RV32I monociclo de Lucas Nogueira Maluly de Carvalho. O comparador de magnitude (\cod{agtb} e \cod{mag_comparator}) tem origem em uma atividade de Sistemas Digitais feita por Lucas com Bruno Henrique Ribeiro Reis. Ferramentas de IA generativa auxiliaram na escrita de código, scripts, documentação e deste relatório. \docRevisao{}
+
+\begin{thebibliography}{9}\small\raggedright\setlength{\itemsep}{1pt}
+\bibitem{riscv} RISC-V International. \emph{The RISC-V Instruction Set Manual, Volume I: Unprivileged Architecture}.
+\bibitem{guia} ChampionChip. \emph{Guia de submissão} e \emph{Block Guide}, versão 1.0, 2026.
+\bibitem{edital} Von Braun Labs. \emph{Edital Complementar nº 02/2026}, Fase 2, com a Retificação 01, de 17/12/2026.
+\bibitem{firmware} ChampionCHIP eXperience. \emph{Firmware oficial da Fase 2}. \url{https://github.com/championchip-experience-community/CCX_Brasil_Edition_Firmware_Stage_2}.
+\end{thebibliography}

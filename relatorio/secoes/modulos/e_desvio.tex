@@ -1,11 +1,10 @@
 \subsection{Desvios e cálculo do PC}
 
-\textbf{Controle de desvio} (\cod{branch_control}). Combina funct3 com as saídas ``maior'' e ``igual'' do comparador e decide se o desvio é tomado.
+\textbf{Controle de desvio} (\cod{branch_control}; Figura~\ref{fig:branch_control}). Combina funct3 com as saídas ``maior'' e ``igual'' do comparador e decide se o desvio é tomado.
 
 \evidencia{branch_control}
 
-\textbf{Próximo PC} (\cod{next_pc_logic}, \cod{pc_plus_4}, \cod{pc_plus_imm}). PC+4 e PC+imediato são somados já em ID. Em EX, o módulo escolhe o destino; em JALR, o bit 0 do endereço é zerado, como manda a especificação.
+\textbf{Próximo PC} (\cod{next_pc_logic}, \cod{pc_plus_4}, \cod{pc_plus_imm}; Figuras~\ref{fig:next_pc_logic} e~\ref{fig:pc_plus_4}). PC+4 e PC+imediato são somados já em ID. Em EX, o módulo escolhe o destino; em JALR, o bit 0 do endereço é zerado, como manda a especificação.
 
 \evidencia{next_pc_logic}
-\evidencia{pc_plus_4}
-\evidencia{pc_plus_imm}
+\evidencia{pc_plus_4+pc_plus_imm}

@@ -171,13 +171,26 @@ def texto_sintese(r):
     return "\n\n".join(p)
 
 def limitacoes(r):
+    """Tabela da conclusão: limite medido na síntese escolhida e próximo passo."""
     i = []
-    if r["wns"] < 0: i.append(f"o setup no pior corner é de {br(r['wns'],2,True)}~ns, portanto a frequência alvo não é garantida em todas as condições")
-    if r["ant_nets"]: i.append(f"há {r['ant_nets']} nets com violação de antena a reparar antes da fabricação")
-    if r["fanout_pior"] or r["slew_pior"]: i.append("há violações elétricas de fanout ou slew")
-    i.append("o layout contém apenas o núcleo; ROM e SRAM são modelos comportamentais usados em simulação")
-    i.append(r"\texttt{ECALL} e \texttt{EBREAK} levam a um trap terminal, sem CSRs nem modo privilegiado")
-    return "\\begin{itemize}\n" + "\n".join(f"  \\item {x};" for x in i)[:-1] + ".\n\\end{itemize}"
+    if r["wns"] < 0:
+        t = r["periodo"]-r["wns"]
+        i.append((f"Setup de {br(r['wns'],2,True)}~ns no pior corner, a {br(1000/r['periodo'],0)}~MHz",
+                  f"Nova síntese com alvo próximo de {br(1000/t,0)}~MHz; depois, dividir o caminho crítico do corner lento para subir o clock"))
+    if r["ant_nets"]: i.append((f"{r['ant_nets']} nets com violação de antena", "Inserir diodos e refazer o roteamento dessas nets"))
+    if r["fanout_pior"] or r["slew_pior"]: i.append(("Violações de fanout e de slew", "Dividir as redes de maior carga com buffers e revisar as restrições de projeto"))
+    i.append(("O layout contém só o núcleo; ROM e RAM são modelos de simulação", "Integrar macros de memória e o decodificador de endereços ao layout"))
+    i.append(("Netlist simulada sem atrasos; potência com atividade padrão", "Simular com atrasos (SDF) e medir a potência com a atividade do firmware"))
+    i.append(("Ciclos perdidos em desvios tomados e em uso após load", "Avaliar previsão de desvios, medindo o ganho de CPI contra a área"))
+    i.append((r"\texttt{ECALL} e \texttt{EBREAK} apenas param o núcleo", "Acrescentar CSRs e tratamento de exceções por software"))
+    return ("\\begin{tabularx}{\\linewidth}{@{}c>{\\raggedright\\arraybackslash}p{.4\\linewidth}>{\\raggedright\\arraybackslash}X@{}}\\toprule\n & Limitação atual & Próximo passo \\\\ \\midrule\n"
+            + "\n".join(("\\addlinespace[3pt]\n" if n > 1 else "") + f"{n} & {a} & {b} \\\\" for n, (a, b) in enumerate(i, 1)) + "\n\\bottomrule\\end{tabularx}")
+
+def conclusao_timing(r):
+    if min(r["wns"], r["hold_pior"]) >= 0: return f"atende ao clock de {br(1000/r['periodo'],0)}~MHz em todas as condições analisadas."
+    t = r["periodo"]-r["wns"]
+    return (f"é limitado pela frequência na condição mais lenta. O clock de {br(1000/r['periodo'],0)}~MHz é atendido no corner típico, mas o pior caso indica um limite "
+            f"próximo de {br(1000/t,0)}~MHz, valor estimado e ainda não confirmado por uma nova síntese." if r["tt_pior"] >= 0 else "ainda não atende ao clock alvo no corner típico.")
 
 def texto_netlist(id_):
     """Resumo da comparação netlist x RTL (scripts/netlist.sh), lido do log."""
@@ -209,18 +222,26 @@ def imagem(cands, opts, aviso):
     return r"\caixapendente{%s}" % pend(aviso)
 
 def evidencias_modulos():
-    """Um arquivo por módulo: diagrama do ChipInventor + waveform do TB individual."""
+    """Uma figura por módulo, ou por par (a+b): diagramas do ChipInventor em cima, waveforms embaixo."""
+    from PIL import Image
     for tex in sorted((REL/"secoes/modulos").glob("*.tex")):
-        for mod in re.findall(r"\\evidencia\{(\w+)\}", tex.read_text()):
-            d = EVI/"modulos"/mod
-            diag, onda = d/"diagrama.png", d/"waveform.png"
-            falta = [n for n, p in (("diagrama do ChipInventor", diag), ("waveform do testbench", onda)) if not p.exists()]
-            s = ""
-            for p, larg in ((diag, ".5"), (onda, "")):
-                if p.exists():
-                    s += "\n" + r"{\centering\includegraphics[width=%s\linewidth,height=%scm,keepaspectratio]{%s}\par}" % (larg, "6" if p is diag and mod in ("rv32im_core", "championchip_system") else "3.9", p.relative_to(REL).as_posix())
-            if falta: s += "\n" + pend(f"\\texttt{{{esc(mod)}}}: " + " e ".join(falta))
-            escrever(f"mod_{mod}.tex", s)
+        for nome in re.findall(r"\\evidencia\{([\w+]+)\}", tex.read_text()):
+            mods = nome.split("+"); diags, ondas, falta = [], [], []
+            for mod in mods:
+                d = EVI/"modulos"/mod; diag, onda = d/"diagrama.png", d/"waveform.png"
+                if diag.exists():
+                    w, h = Image.open(diag).size; w = w*533/736 if mod == "alu_src_mux" else w
+                    larg = min(.0148*w, 4.9*w/(h if mod != "alu_src_mux" else h*533/736))
+                    diags.append(r"\includegraphics[width=%.2fcm]{%s}" % (larg, diag.relative_to(REL).as_posix()))
+                else: falta.append(f"\\texttt{{{esc(mod)}}}: diagrama do ChipInventor")
+                if onda.exists(): ondas.append(r"\includegraphics[width=.86\linewidth]{%s}" % onda.relative_to(REL).as_posix())
+                else: falta.append(f"\\texttt{{{esc(mod)}}}: waveform do testbench")
+            tt = [f"\\texttt{{{esc(x)}}}" for x in mods]
+            leg = (f"Diagrama no ChipInventor e waveform do testbench de {tt[0]}." if len(mods) == 1 else
+                   f"Diagramas no ChipInventor (à esquerda, {tt[0]}; à direita, {tt[1]}) e waveforms dos testbenches, na mesma ordem.")
+            s = "\\begin{figure}[!htbp]\\centering\n" + "\\hfil ".join(diags) + "\\par\\vspace{3pt}\n" + "\\par\\vspace{3pt}\n".join(ondas)
+            s += f"\n\\caption{{{leg}}}\\label{{fig:{mods[0]}}}\n\\end{{figure}}" + "".join("\n"+pend(x) for x in falta)
+            escrever(f"mod_{nome}.tex", s)
 
 # ---------------------------------------------------------------- ISA
 CATS = [("Arithmetic and Logic (Register)", 10, "ADD SUB SLL SLT SLTU XOR SRL SRA OR AND"),
@@ -253,6 +274,7 @@ def isa():
             op, f3, f7 = cod[i]
             f7 = f7 if re.fullmatch(r"[01]{7}", f7) else "--"
             b.append(f"{i} & {op} & {f3.replace('—','--')} & {f7} \\\\")
+        b += [r" & & & \\"]*(por - len(nomes[k*por:(k+1)*por]))   # colunas da mesma altura
         blocos.append("\n".join(b + [r"\bottomrule", r"\end{tabular}"]))
     escrever("isa_codificacao.tex", "\\hfill\n".join(blocos))
 
@@ -311,6 +333,10 @@ def main():
                else "timing atendido no corner típico, mas não no corner lento" if r["tt_pior"] >= 0 and r["hold_pior"] >= 0
                else "timing ainda não atendido")
     pre = json.loads((RAIZ/"resultados/auditoria/sintese_pre_layout.json").read_text())
+    multi = dict(area=83164, atraso=6.457, ciclos=835)   # versão multiciclo, Tabela 2
+    ganho = multi["ciclos"]*multi["atraso"]/(int(re.sub(r"\D", "", re.search(r"fwCiclos\}\{([^}]*)\}", firmware("")).group(1)))*pre["timing_ns"])
+    m += macro("preAreaAumento", br(100*(pre["area_um2"]/multi["area"]-1), 0)) + macro("preGanho", br(ganho, 1))
+    m += macro("sinConclusaoTiming", conclusao_timing(r))
     m += macro("preArea", br(pre["area_um2"], 0)) + macro("preAtraso", br(pre["timing_ns"], 3)) + macro("preFmax", br(pre["fmax_MHz"], 0))
     m = firmware(m)
     escrever("macros.tex", m)

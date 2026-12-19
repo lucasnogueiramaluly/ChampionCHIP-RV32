@@ -1,9 +1,9 @@
 \subsection{Núcleo e sistema}
 
-\textbf{Núcleo} (\cod{rv32im_core}). Instancia os módulos anteriores e contém os registradores de pipeline, a fila de busca, o encaminhamento, os bloqueios e o tratamento de exceções. O nome é histórico: na configuração da competição, a divisão fica desabilitada. Os parâmetros usados são \cod{ADDER_BLOCK_WIDTH=16}, \cod{ENABLE_DIV=0}, \cod{FORWARD=1} e \cod{CRC_SWAP_OPERANDS=1}.
+\textbf{Núcleo} (\cod{rv32im_core}; Figura~\ref{fig:rv32im_core}). Instancia os módulos anteriores e contém os registradores de pipeline, a fila de busca, o encaminhamento, os bloqueios e o tratamento de exceções. O nome é histórico: na configuração da competição, a divisão fica desabilitada. Os parâmetros usados são \cod{ADDER_BLOCK_WIDTH=16}, \cod{ENABLE_DIV=0}, \cod{FORWARD=1} e \cod{CRC_SWAP_OPERANDS=1}.
 
 \evidencia{rv32im_core}
 
-\textbf{Sistema} (\cod{championchip_system}). Liga o núcleo às memórias e expõe apenas \cod{clk_i}, \cod{rst_i} e a saída de verificação \cod{trap_o}. É o topo usado para executar o firmware (Seção~\ref{sec:firmware}).
+\textbf{Sistema} (\cod{championchip_system}; Figura~\ref{fig:championchip_system}). Liga o núcleo às memórias e expõe apenas \cod{clk_i}, \cod{rst_i} e a saída de verificação \cod{trap_o}. É o topo usado para executar o firmware (Seção~\ref{sec:firmware}).
 
 \evidencia{championchip_system}

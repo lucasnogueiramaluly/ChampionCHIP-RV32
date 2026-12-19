@@ -18,10 +18,10 @@ CENAS = [
 ("Arquitetura", "Diego", "Figura 1 do relatório (datapath), destacando cada estágio quando for citado. Por alguns segundos, o processador montado no ChipInventor (Figura 2).", [
  "O processador tem um pipeline de cinco estágios: busca, decodificação, execução, acesso à memória e escrita do resultado. É como uma linha de montagem: enquanto uma instrução é executada, a próxima já está sendo decodificada. Partimos de um núcleo que fazia tudo em um ciclo, passamos por uma versão multiciclo e chegamos ao pipeline. No firmware oficial, a execução caiu de 835 para 379 ciclos, cerca de 2,2 vezes menos.",
  "As memórias ficam fora do núcleo e conversam com ele por sinais de pedido e resposta. Assim, o processador funciona mesmo quando a memória demora a responder. Seguimos o mapa do Block Guide: o programa começa no endereço 0x00400000, e os dados, em 0x10010000."]),
-("Funcionamento do pipeline", "Luanna", "Waveform do rv32im_core (seção 4.7 do relatório). Depois, a Figura 1 com as linhas azuis de encaminhamento em destaque.", [
+("Funcionamento do pipeline", "Luanna", "Waveform do rv32im_core (Figura 21 do relatório). Depois, a Figura 1 com as linhas azuis de encaminhamento em destaque.", [
  "O desafio do pipeline são as dependências. Se uma soma produz um valor que a próxima instrução já precisa, esperar custa ciclos. Por isso usamos encaminhamento: o resultado vai direto para a execução, antes de ser gravado no banco de registradores. Quando o dado ainda vem da memória, o processador espera só o necessário. E, se um desvio é tomado, as instruções buscadas no caminho errado são descartadas.",
  "Vejam neste waveform. O sinal retire indica que uma instrução terminou, e retire_pc mostra qual foi. Quando aparecem instruções terminando em ciclos seguidos, o pipeline está cheio. Os intervalos são as esperas por dado da memória ou por um desvio."]),
-("Módulos", "Bruno", "Diagramas da ULA (alu) e do multiplicador (muldiv) no ChipInventor. Depois, o waveform da alu.", [
+("Módulos", "Bruno", "Diagramas da ULA (Figura 7) e do multiplicador (Figura 12) no ChipInventor. Depois, o waveform da ULA (Figura 7).", [
  "Cada bloco foi escolhido por comparação. Na ULA, o somador antecipa o vai-um em blocos de 16 bits, o que reduz o caminho crítico. O multiplicador trabalha em quatro passos de 8 bits, com muito menos área do que um multiplicador de um só passo. Já o CRC é calculado em um único ciclo de execução.",
  "Aqui está o teste da ULA: a linha result é a saída do circuito, e a linha esperado é a resposta calculada pelo teste. As duas coincidem em todas as operações, com e sem sinal."]),
 ("Testes", "Bruno", "Terminal com os 26 resultados PASS. Depois, a Tabela 8 do relatório.", [
@@ -33,7 +33,7 @@ CENAS = [
 ("Resultados do OpenLane", "Lucas", "Tabela 9 do relatório (resultados físicos), destacando área, densidade, DRC, LVS e setup.", [
  "A implementação física foi feita no ChipInventor, com OpenLane. O chip ocupa 0,45 milímetro quadrado, com densidade de 35%, sem erros de DRC nem de LVS. O alvo foi 80 megahertz. Na condição típica, o circuito atende a esse clock com folga. Na condição mais lenta, ainda não: estimamos um limite perto de 62 megahertz. Também restam ajustes de antena e fanout. Mostramos isso com transparência, porque são os próximos passos para a fabricação.",
  "Antes de escolher esta versão, comparamos outras implementações, com clocks e ocupações diferentes. Reduzir a ocupação deu mais espaço para os fios e melhorou o tempo no pior caso, em troca de um chip um pouco maior."]),
-("Layout final", "Luanna", "Figura 4 do relatório (layout), com zoom lento.", [
+("Layout final", "Luanna", "Figura 23 do relatório (layout), com zoom lento.", [
  "Este é o layout final do nosso processador, pronto para as próximas otimizações. Cada cor é uma camada do chip, e várias delas são de metal. As regiões mais densas concentram a lógica e as conexões, e o espaço livre ao redor facilita o roteamento."]),
 ("Encerramento", "Lucas", "Layout, nomes da equipe e link do repositório. Se possível, todos aparecem na tela.", [
  "Em resumo: 47 instruções, firmware oficial aprovado e um projeto que vai do código ao layout, todo documentado no repositório. Nós somos a equipe RISCos. Agradecemos a atenção!"]),

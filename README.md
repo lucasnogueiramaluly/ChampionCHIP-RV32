@@ -109,4 +109,4 @@ Na raiz, `sha256sum -c resultados/rtl.sha256` verifica a integridade do RTL. `py
 
 ## Créditos e compartilhamento
 
-Base técnica: Lucas Nogueira-Maluly. O comparador de um bit tem antecedente em atividade de Sistemas Digitais com Bruno Henrique Ribeiro. Ferramentas de IA auxiliaram código, infraestrutura, automação, documentação e análise; contribuições da equipe devem ser registradas conforme realizadas. Uso interno até revisão das regras e licenças; nenhuma licença nova é concedida por este pacote. O projeto original permanece separado e inalterado.
+Base técnica: Lucas Nogueira-Maluly. O comparador de um bit tem antecedente em atividade de Sistemas Digitais com Bruno Henrique Ribeiro Reis. Ferramentas de IA auxiliaram código, infraestrutura, automação, documentação e análise; contribuições da equipe devem ser registradas conforme realizadas. Uso interno até revisão das regras e licenças; nenhuma licença nova é concedida por este pacote. O projeto original permanece separado e inalterado.

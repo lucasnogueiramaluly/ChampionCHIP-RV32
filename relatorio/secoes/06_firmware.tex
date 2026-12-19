@@ -2,9 +2,9 @@
 
 O firmware oficial da Fase 2 tem \fwPalavras{} palavras e começa em \cod{0x00400000}. Ele testa as instruções em sequência. Se todas passam, escreve zero em \cod{x4} e entra no laço em \cod{0x004003ec}; se alguma falha, escreve \cod{0xFFFFFFFF} e entra no laço em \cod{0x004003f4}.
 
-O testbench só aprova a execução se a instrução do laço de sucesso for concluída com \cod{x4} igual a zero. O resultado foi \textbf{\fwEstado}: \fwInstr{} instruções concluídas antes do laço final, em \fwCiclos{} ciclos (CPI \fwCPI). \input{build/gerado/firmware_aviso}
+O testbench só aprova a execução se a instrução do laço de sucesso for concluída com \cod{x4} igual a zero. O resultado foi \textbf{\fwEstado}: \fwInstr{} instruções concluídas antes do laço final, em \fwCiclos{} ciclos (CPI \fwCPI), como mostra a Figura~\ref{fig:firmware}. \input{build/gerado/firmware_aviso}
 
-\begin{figure}[H]\centering
+\begin{figure}[!htb]\centering
 \includegraphics[width=\linewidth]{evidencias/firmware/waveform.png}
 \caption{Waveform do firmware, gerado a partir do VCD da simulação. Na parte inferior, \texttt{x4} passa de indefinido a zero após a instrução \texttt{00000213} (\texttt{li x4, 0}), e o PC chega a \texttt{004003ec}.}\label{fig:firmware}
 \end{figure}
@@ -12,7 +12,7 @@ O testbench só aprova a execução se a instrução do laço de sucesso for con
 Trechos inicial e final do log do testbench:
 \VerbatimInput[fontsize=\footnotesize,frame=single,rulecolor=\color{black!40}]{build/gerado/firmware_log.txt}
 
-O \cod{firmware.txt} é o do repositório oficial, commit \texttt{\fwCommit}, com SHA-256 iniciado em \texttt{\fwHash}. A Figura~\ref{fig:firmware} e o log acima são da execução local no Icarus Verilog.
+O \cod{firmware.txt} é o do repositório oficial~\cite{firmware}, commit \texttt{\fwCommit}, com SHA-256 iniciado em \texttt{\fwHash}. A Figura~\ref{fig:firmware} e o log acima são da execução local no Icarus Verilog.
 
 \textbf{Execução no ChipInventor.} O mesmo teste foi repetido no projeto \cod{RISCos_Firmware} (\emph{Advanced Simulation}) e também terminou em PASS, com 379 ciclos e 249 instruções. As linhas do log coincidem com as da execução local. Para a plataforma, o testbench foi renomeado para \cod{testbench} e a declaração de \cod{ex_load_wait} foi posta antes do primeiro uso, sem mudar a lógica. A Figura~\ref{fig:firmwareci} mostra o fim da simulação.
 

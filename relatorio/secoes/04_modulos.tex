@@ -1,6 +1,6 @@
 \section{Módulos e testbenches}
 
-Esta seção descreve os módulos na ordem do fluxo de dados. As figuras trazem o diagrama de blocos do ChipInventor e o waveform do testbench individual. O código completo está no repositório.
+Esta seção descreve os módulos na ordem do fluxo de dados. Cada figura traz o diagrama de bloco do ChipInventor e, abaixo, o waveform do testbench individual. O código completo está no repositório.
 
 Os \docTbModulos{} módulos têm testbench próprio, com resposta esperada calculada à parte do RTL: casos dirigidos primeiro, aleatórios depois. Todos passaram no Icarus Verilog, com \docTbVerificacoes{} verificações ao todo. Para conferir os próprios testes, um defeito foi inserido em cada módulo, e os 26 testbenches o detectaram. Cada waveform mostra um trecho da simulação; valores de vários bits estão em hexadecimal.
 
@@ -23,4 +23,5 @@ Além dos testes por módulo, o núcleo foi comparado instrução a instrução 
 
 A campanha diferencial reúne dois perfis: o da competição e um experimental com divisão. As demais linhas contam só o perfil da competição. As campanhas são de 17/12/2026 e usaram os mesmos 23 arquivos de RTL do repositório, conferidos por hash.
 
-O QEMU confirma as instruções padrão; a extensão Xicrc, própria da competição, foi conferida com o modelo em Python e com o firmware oficial. Somador, deslocador, comparador e CRC também tiveram sua função provada para todas as entradas com SAT, no Yosys. \pendente{anexar o log das provas formais}
+O QEMU confirma as instruções padrão; a extensão Xicrc, própria da competição, foi conferida com o modelo em Python e com o firmware oficial.
+\FloatBarrier

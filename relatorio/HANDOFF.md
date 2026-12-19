@@ -18,7 +18,7 @@ Diferencial curto, em cópia temporária: 46/46 casos, 4.508 instruções
 Evidência: evidencias/firmware/{firmware.log,waveform.png,resultado.json}; VCD em build/ (fora do Git)
 Atualização de 19/12/2026: firmware repetido no ChipInventor (PASS, 379 ciclos), montagem em blocos
   comparada com o RTL e netlist pós-layout comparada com o RTL, tudo por simulação
-Não provado: as campanhas completas não foram refeitas (números históricos); falta o log das provas formais
+Não provado: as campanhas completas não foram refeitas (números históricos); as provas formais com SAT saíram do relatório por falta de log
 Achado: chipinventor/migracao_blocos/testbench/tb_piloto.sv falha por esperar a seleção invertida.
   No RTL, alu_src=1 escolhe registrador (control_unit.sv). Corrigir o TB, não o RTL.
 Próxima ação: revisão da equipe, vídeo e resposta da organização sobre pipeline e IMEM mock

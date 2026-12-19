@@ -5,14 +5,22 @@
 \usepackage{lmodern,microtype}
 \usepackage[a4paper,margin=2.1cm,headheight=14pt]{geometry}
 \usepackage{graphicx,float,booktabs,tabularx,enumitem,xcolor,amsmath}
-\usepackage{caption,fancyhdr,titlesec,fancyvrb}
+\usepackage{caption,fancyhdr,titlesec,fancyvrb,placeins,tocloft}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning,calc}
-\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks,linkcolor=azul,citecolor=azul,urlcolor=azul]{hyperref}
 \definecolor{azul}{HTML}{1B5E8C}
 \definecolor{aviso}{HTML}{B3261E}
 \graphicspath{{./}}
 \setlist{nosep,leftmargin=1.4em}
+\setcounter{tocdepth}{2}\setlength{\cftbeforesecskip}{2.5pt}\setlength{\cftbeforesubsecskip}{0pt}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}\renewcommand{\cfttoctitlefont}{\large\bfseries\color{azul}}
+\setlength{\cftbeforetoctitleskip}{8pt}\setlength{\cftaftertoctitleskip}{4pt}
+% Figuras flutuantes: permite páginas cheias sem afastar a figura do texto
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.9}\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.8}
+\setcounter{topnumber}{4}\setcounter{bottomnumber}{3}\setcounter{totalnumber}{6}
+\setlength{\intextsep}{9pt plus 3pt}\setlength{\floatsep}{9pt plus 3pt}\setlength{\textfloatsep}{11pt plus 3pt}
+\clubpenalty=10000\widowpenalty=10000
 \emergencystretch=1.5em
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
 \captionsetup{font=small,labelfont=bf,skip=4pt}
@@ -28,6 +36,6 @@
 % Marca visível do que ainda falta. compilar.sh --final recusa o PDF se sobrar alguma.
 \newcommand{\pendente}[1]{\textcolor{aviso}{\textbf{[Pendente:} #1\textbf{]}}}
 \newcommand{\caixapendente}[1]{\fcolorbox{aviso}{white}{\parbox[c][2.6cm][c]{.6\linewidth}{\centering #1}}}
-% Diagrama e waveform de um módulo: evidencias/modulos/<nome>/{diagrama,waveform}.png
+% Diagrama e waveform: evidencias/modulos/<nome>/{diagrama,waveform}.png. Dois módulos na mesma figura: a+b
 \newcommand{\evidencia}[1]{\input{build/gerado/mod_#1.tex}}
 \newcommand{\cod}[1]{\texttt{\detokenize{#1}}}

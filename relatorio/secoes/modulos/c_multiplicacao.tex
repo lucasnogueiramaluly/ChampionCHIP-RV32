@@ -1,9 +1,9 @@
 \subsection{Multiplicação (Zmmul)}
 
-\textbf{Multiplicador} (\cod{muldiv}, \cod{csa_step}). Um multiplicador $32\times32$ combinacional teria área e atraso altos. Aqui, o operando B é processado em quatro dígitos de 8 bits. Em cada passo, uma árvore carry-save soma os produtos parciais ao acumulador sem propagar o carry por toda a palavra, e 8 bits do resultado ficam prontos:
+\textbf{Multiplicador} (\cod{muldiv}, \cod{csa_step}; Figura~\ref{fig:muldiv}). Um multiplicador $32\times32$ combinacional teria área e atraso altos. Aqui, o operando B é processado em quatro dígitos de 8 bits. Em cada passo, uma árvore carry-save soma os produtos parciais ao acumulador sem propagar o carry por toda a palavra, e 8 bits do resultado ficam prontos:
 \[ T_i = A\cdot b_i + C_i,\qquad P_i = T_i \bmod 256,\qquad C_{i+1} = \lfloor T_i/256 \rfloor . \]
 
-\textbf{Controle e correção de sinal} (\cod{rv32im_m_extension}). O circuito multiplica sem sinal. Para MULH e MULHSU, a parte alta $H_u$ é corrigida com subtrações feitas na própria ULA:
+\textbf{Controle e correção de sinal} (\cod{rv32im_m_extension}; Figura~\ref{fig:rv32im_m_extension}). O circuito multiplica sem sinal. Para MULH e MULHSU, a parte alta $H_u$ é corrigida com subtrações feitas na própria ULA:
 \[ H = H_u - (A<0\;?\;B:0) - (B<0\;?\;A:0) \pmod{2^{32}}, \]
 em que a segunda correção vale apenas para MULH. Os quatro passos não equivalem à latência total: captura, término e correção acrescentam ciclos.
 
@@ -38,6 +38,5 @@ Combinacional completo & 1 & 10,430 & 2,452 \\ \bottomrule
 
 Esses valores usam outra tecnologia e servem só para comparar as alternativas entre si.
 
-\evidencia{muldiv}
-\evidencia{csa_step}
+\evidencia{muldiv+csa_step}
 \evidencia{rv32im_m_extension}
