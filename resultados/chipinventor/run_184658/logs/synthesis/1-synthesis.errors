@@ -1,0 +1,6 @@
+Creating register for signal `\top.\ex_error' using process `\top.$proc$/chipinventor/OpenLane/designs/spm/src/hdl.v:12905$322'.
+Adding EN signal on $procdff$5410 ($dff) from module top (D = { \imem_resp_error \fetch_pc \imem_resp_data }, Q = \fifo0).
+Adding EN signal on $procdff$5409 ($dff) from module top (D = { \imem_resp_error \fetch_pc \imem_resp_data }, Q = \fifo1).
+Adding EN signal on $procdff$5408 ($dff) from module top (D = { \imem_resp_error \fetch_pc \imem_resp_data }, Q = \fifo2).
+Adding EN signal on $procdff$5404 ($dff) from module top (D = \_0357_ [64], Q = \ex_error).
+ABC: Error: The network is combinational.

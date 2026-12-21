@@ -1,0 +1,1979 @@
+%Warning-PINMISSING: /chipinventor/OpenLane/designs/spm/src/hdl.v:2342:74: Cell has missing pin: 'cout'
+ 2342 |   \$paramod\adder_subtractor\WIDTH=s32'00000000000000000000000000100000  u0 (
+      |                                                                          ^~
+                     ... For warning description see https://verilator.org/warn/PINMISSING?v=5.018
+                     ... Use "/* verilator lint_off PINMISSING */" and lint_on around source to disable this message.
+%Warning-PINMISSING: /chipinventor/OpenLane/designs/spm/src/hdl.v:10393:74: Cell has missing pin: 'cout'
+10393 |   \$paramod\adder_subtractor\WIDTH=s32'00000000000000000000000000100000  u_pc4_adder (
+      |                                                                          ^~~~~~~~~~~
+%Warning-PINMISSING: /chipinventor/OpenLane/designs/spm/src/hdl.v:10410:74: Cell has missing pin: 'cout'
+10410 |   \$paramod\adder_subtractor\WIDTH=s32'00000000000000000000000000100000  u_pc_imm_adder (
+      |                                                                          ^~~~~~~~~~~~~~
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9868:17: Declaration of signal hides declaration in upper scope: 'a'
+ 9868 |     input [0:0] a;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9870:17: Declaration of signal hides declaration in upper scope: 's'
+ 9870 |     input [2:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9913:18: Declaration of signal hides declaration in upper scope: 'a'
+ 9913 |     input [31:0] a;
+      |                  ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9915:17: Declaration of signal hides declaration in upper scope: 's'
+ 9915 |     input [5:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9947:17: Declaration of signal hides declaration in upper scope: 'a'
+ 9947 |     input [4:0] a;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9949:17: Declaration of signal hides declaration in upper scope: 's'
+ 9949 |     input [2:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9969:17: Declaration of signal hides declaration in upper scope: 'a'
+ 9969 |     input [3:0] a;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:9971:17: Declaration of signal hides declaration in upper scope: 's'
+ 9971 |     input [9:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10015:17: Declaration of signal hides declaration in upper scope: 'a'
+10015 |     input [0:0] a;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10017:17: Declaration of signal hides declaration in upper scope: 's'
+10017 |     input [9:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10058:18: Declaration of signal hides declaration in upper scope: 'a'
+10058 |     input [31:0] a;
+      |                  ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10060:17: Declaration of signal hides declaration in upper scope: 's'
+10060 |     input [5:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10088:18: Declaration of signal hides declaration in upper scope: 'a'
+10088 |     input [31:0] a;
+      |                  ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10090:17: Declaration of signal hides declaration in upper scope: 's'
+10090 |     input [2:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10110:18: Declaration of signal hides declaration in upper scope: 'a'
+10110 |     input [31:0] a;
+      |                  ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10112:17: Declaration of signal hides declaration in upper scope: 's'
+10112 |     input [1:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10129:17: Declaration of signal hides declaration in upper scope: 'a'
+10129 |     input [0:0] a;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9667:14: ... Location of original declaration
+ 9667 |   reg [31:0] a;
+      |              ^
+%Warning-VARHIDDEN: /chipinventor/OpenLane/designs/spm/src/hdl.v:10131:17: Declaration of signal hides declaration in upper scope: 's'
+10131 |     input [2:0] s;
+      |                 ^
+                    /chipinventor/OpenLane/designs/spm/src/hdl.v:9733:14: ... Location of original declaration
+ 9733 |   reg [31:0] s;
+      |              ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9758:24: Operator ADD expects 8 bits on the RHS, but RHS's VARREF 'carry' generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9758 |   assign _031_ = _030_ + carry;
+      |                        ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9785:36: Operator AND expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9785 |   assign _062_ = final_higrp_p1[0] & carry;
+      |                                    ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9785:36: Operator AND expects 8 bits on the RHS, but RHS's VARREF 'carry' generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9785 |   assign _062_ = final_higrp_p1[0] & carry;
+      |                                    ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9786:36: Operator AND expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9786 |   assign _063_ = final_higrp_p1[1] & carry;
+      |                                    ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9786:36: Operator AND expects 8 bits on the RHS, but RHS's VARREF 'carry' generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9786 |   assign _063_ = final_higrp_p1[1] & carry;
+      |                                    ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9787:36: Operator AND expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9787 |   assign _064_ = final_higrp_p1[2] & carry;
+      |                                    ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9787:36: Operator AND expects 8 bits on the RHS, but RHS's VARREF 'carry' generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9787 |   assign _064_ = final_higrp_p1[2] & carry;
+      |                                    ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9803:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'operand_b' generates 32 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9803 |   assign _080_ = ! operand_b;
+      |                  ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9817:38: Operator OR expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9817 |   assign _094_ = div_resultgrp_g2[0] | _044_;
+      |                                      ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9818:38: Operator OR expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9818 |   assign _095_ = div_resultgrp_g2[1] | _045_;
+      |                                      ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9819:38: Operator OR expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9819 |   assign _096_ = div_resultgrp_g2[2] | _046_;
+      |                                      ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9829:36: Operator OR expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9829 |   assign _106_ = final_higrp_g1[0] | _062_;
+      |                                    ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9830:36: Operator OR expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9830 |   assign _107_ = final_higrp_g1[1] | _063_;
+      |                                    ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:9831:36: Operator OR expects 8 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9831 |   assign _108_ = final_higrp_g1[2] | _064_;
+      |                                    ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9891:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9891 |   assign _129_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9896:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9896 |   assign _137_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9901:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9901 |   assign _145_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9906:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9906 |   assign _153_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9910:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9910 |   assign _159_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9943:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9943 |   assign _176_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9966:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                         : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9966 |   assign _188_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:10012:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+10012 |   assign _211_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:10055:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+10055 |   assign _228_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:10085:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+10085 |   assign _239_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:10106:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+10106 |   assign _247_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:10126:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+10126 |   assign _258_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:10147:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 4 bits.
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+10147 |   assign _266_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:2480:17: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's SEL generates 2 bits.
+                                                                         : ... note: In instance 'top.u_alu.u1'
+ 2480 |   assign _16_ = ! offset[4:3];
+      |                 ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:2484:17: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's SEL generates 3 bits.
+                                                                         : ... note: In instance 'top.u_alu.u1'
+ 2484 |   assign _20_ = ! offset[2:0];
+      |                 ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:13755:17: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'wb_select' generates 3 bits.
+                                                                          : ... note: In instance 'top.u_writeback_mux'
+13755 |   assign _05_ = ! wb_select;
+      |                 ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11338:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11338 |   assign _015_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11363:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11363 |   assign _030_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11381:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11381 |   assign _035_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11399:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11399 |   assign _040_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11423:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11423 |   assign _047_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11425:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'store_type' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11425 |   assign _049_ = ! store_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11447:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11447 |   assign _054_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11449:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'store_type' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11449 |   assign _056_ = ! store_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11471:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11471 |   assign _061_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11473:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'store_type' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11473 |   assign _063_ = ! store_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11492:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'store_type' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11492 |   assign _067_ = ! store_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11511:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'store_type' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11511 |   assign _071_ = ! store_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11530:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'store_type' generates 2 bits.
+                                                                          : ... note: In instance 'top.u_store_unit'
+11530 |   assign _075_ = ! store_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11131:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 3 bits.
+                                                                          : ... note: In instance 'top.u_m_extension'
+11131 |   assign _004_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:11208:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'state' generates 3 bits.
+                                                                          : ... note: In instance 'top.u_m_extension'
+11208 |   assign _053_ = ! state;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9233:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                         : ... note: In instance 'top.u_load_unit'
+ 9233 |   assign _014_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9282:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'load_type' generates 3 bits.
+                                                                         : ... note: In instance 'top.u_load_unit'
+ 9282 |   assign _050_ = ! load_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9307:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'load_type' generates 3 bits.
+                                                                         : ... note: In instance 'top.u_load_unit'
+ 9307 |   assign _056_ = ! load_type;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9323:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                         : ... note: In instance 'top.u_load_unit'
+ 9323 |   assign _059_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:9345:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'offset' generates 2 bits.
+                                                                         : ... note: In instance 'top.u_load_unit'
+ 9345 |   assign _064_ = ! offset;
+      |                  ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:2587:17: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                         : ... note: In instance 'top.u_branch_control'
+ 2587 |   assign _16_ = ! funct3;
+      |                 ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:2321:17: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's SEL generates 3 bits.
+                                                                         : ... note: In instance 'top.u_alu'
+ 2321 |   assign _15_ = ! ALUOP[2:0];
+      |                 ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:567:18: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'size' generates 2 bits.
+                                                                        : ... note: In instance 'top.u_crc'
+  567 |   assign _145_ = ! size;
+      |                  ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:12560:29: Operator ADD expects 32 bits on the LHS, but LHS's VARREF 'fifo_head' generates 2 bits.
+                                                                           : ... note: In instance 'top'
+12560 |   assign _0070_ = fifo_head + 1'h1;
+      |                             ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:12561:29: Operator ADD expects 32 bits on the LHS, but LHS's VARREF 'fifo_tail' generates 2 bits.
+                                                                           : ... note: In instance 'top'
+12561 |   assign _0071_ = fifo_tail + 1'h1;
+      |                             ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12572:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct7' generates 7 bits.
+                                                                          : ... note: In instance 'top'
+12572 |   assign _0082_ = ! funct7;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12576:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                          : ... note: In instance 'top'
+12576 |   assign _0086_ = ! funct3;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12579:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct7' generates 7 bits.
+                                                                          : ... note: In instance 'top'
+12579 |   assign _0089_ = ! funct7;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12581:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct7' generates 7 bits.
+                                                                          : ... note: In instance 'top'
+12581 |   assign _0091_ = ! funct7;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12583:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                          : ... note: In instance 'top'
+12583 |   assign _0093_ = ! funct3;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12588:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                          : ... note: In instance 'top'
+12588 |   assign _0098_ = ! funct3;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12590:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                          : ... note: In instance 'top'
+12590 |   assign _0100_ = ! funct3;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12591:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                          : ... note: In instance 'top'
+12591 |   assign _0101_ = ! funct3;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12609:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'id_rs1' generates 5 bits.
+                                                                          : ... note: In instance 'top'
+12609 |   assign _0119_ = ! id_rs1;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12611:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'id_rs2' generates 5 bits.
+                                                                          : ... note: In instance 'top'
+12611 |   assign _0121_ = ! id_rs2;
+      |                   ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12615:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'fifo_head' generates 2 bits.
+                                                                          : ... note: In instance 'top'
+12615 |   assign _0125_ = ! fifo_head;
+      |                   ^
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:12622:26: Operator GTE expects 32 bits on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                           : ... note: In instance 'top'
+12622 |   assign _0132_ = funct3 >= 32'd4;
+      |                          ^~
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:12623:26: Operator LTE expects 32 bits on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                           : ... note: In instance 'top'
+12623 |   assign _0133_ = funct3 <= 32'd2;
+      |                          ^~
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:12624:26: Operator LTE expects 32 bits on the LHS, but LHS's VARREF 'funct3' generates 3 bits.
+                                                                           : ... note: In instance 'top'
+12624 |   assign _0134_ = funct3 <= 32'd2;
+      |                          ^~
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12684:25: Logical operator LOGAND expects 1 bit on the LHS, but LHS's CONST '32'h1' generates 32 bits.
+                                                                          : ... note: In instance 'top'
+12684 |   assign _0195_ = 32'd1 && mem_load;
+      |                         ^~
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12711:25: Logical operator LOGAND expects 1 bit on the LHS, but LHS's CONST '32'h1' generates 32 bits.
+                                                                          : ... note: In instance 'top'
+12711 |   assign _0222_ = 32'd1 && _0343_;
+      |                         ^~
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12713:25: Logical operator LOGAND expects 1 bit on the LHS, but LHS's CONST '32'h1' generates 32 bits.
+                                                                          : ... note: In instance 'top'
+12713 |   assign _0224_ = 32'd1 && _0344_;
+      |                         ^~
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12714:25: Logical operator LOGAND expects 1 bit on the LHS, but LHS's CONST '32'h1' generates 32 bits.
+                                                                          : ... note: In instance 'top'
+12714 |   assign _0225_ = 32'd1 && _0290_;
+      |                         ^~
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12717:25: Logical operator LOGAND expects 1 bit on the LHS, but LHS's CONST '32'h1' generates 32 bits.
+                                                                          : ... note: In instance 'top'
+12717 |   assign _0228_ = 32'd1 && _0291_;
+      |                         ^~
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12721:26: Logical operator LOGAND expects 1 bit on the RHS, but RHS's CONST '32'h1' generates 32 bits.
+                                                                          : ... note: In instance 'top'
+12721 |   assign _0232_ = _0231_ && 32'd1;
+      |                          ^~
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:12783:25: Logical operator LOGOR expects 1 bit on the LHS, but LHS's CONST '32'h0' generates 32 bits.
+                                                                          : ... note: In instance 'top'
+12783 |   assign _0294_ = 32'd0 || _0240_;
+      |                         ^~
+%Warning-WIDTHEXPAND: /chipinventor/OpenLane/designs/spm/src/hdl.v:12834:30: Operator LT expects 32 bits on the LHS, but LHS's VARREF 'fifo_count' generates 2 bits.
+                                                                           : ... note: In instance 'top'
+12834 |   assign _0347_ = fifo_count < 32'd2;
+      |                              ^
+%Warning-WIDTHTRUNC: /chipinventor/OpenLane/designs/spm/src/hdl.v:13155:19: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'fifo_tail' generates 2 bits.
+                                                                          : ... note: In instance 'top'
+13155 |   assign _0645_ = ! fifo_tail;
+      |                   ^
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11557:14: Signal is not used: '_0000_'
+                                                                            : ... note: In instance 'top'
+11557 |   wire [3:0] _0000_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11558:8: Signal is not used: '_0001_'
+                                                                           : ... note: In instance 'top'
+11558 |   wire _0001_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11559:8: Signal is not used: '_0002_'
+                                                                           : ... note: In instance 'top'
+11559 |   wire _0002_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11560:8: Signal is not used: '_0003_'
+                                                                           : ... note: In instance 'top'
+11560 |   wire _0003_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11561:8: Signal is not used: '_0004_'
+                                                                           : ... note: In instance 'top'
+11561 |   wire _0004_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11562:8: Signal is not used: '_0005_'
+                                                                           : ... note: In instance 'top'
+11562 |   wire _0005_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11563:15: Signal is not used: '_0006_'
+                                                                            : ... note: In instance 'top'
+11563 |   wire [31:0] _0006_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11564:15: Signal is not used: '_0007_'
+                                                                            : ... note: In instance 'top'
+11564 |   wire [31:0] _0007_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11565:8: Signal is not used: '_0008_'
+                                                                           : ... note: In instance 'top'
+11565 |   wire _0008_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11566:15: Signal is not used: '_0009_'
+                                                                            : ... note: In instance 'top'
+11566 |   wire [31:0] _0009_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11567:15: Signal is not used: '_0010_'
+                                                                            : ... note: In instance 'top'
+11567 |   wire [31:0] _0010_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11568:8: Signal is not used: '_0011_'
+                                                                           : ... note: In instance 'top'
+11568 |   wire _0011_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11569:8: Signal is not used: '_0012_'
+                                                                           : ... note: In instance 'top'
+11569 |   wire _0012_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11570:8: Signal is not used: '_0013_'
+                                                                           : ... note: In instance 'top'
+11570 |   wire _0013_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11571:8: Signal is not used: '_0014_'
+                                                                           : ... note: In instance 'top'
+11571 |   wire _0014_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11572:8: Signal is not used: '_0015_'
+                                                                           : ... note: In instance 'top'
+11572 |   wire _0015_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11573:15: Signal is not used: '_0016_'
+                                                                            : ... note: In instance 'top'
+11573 |   wire [31:0] _0016_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11574:8: Signal is not used: '_0017_'
+                                                                           : ... note: In instance 'top'
+11574 |   wire _0017_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11575:15: Signal is not used: '_0018_'
+                                                                            : ... note: In instance 'top'
+11575 |   wire [31:0] _0018_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11576:8: Signal is not used: '_0019_'
+                                                                           : ... note: In instance 'top'
+11576 |   wire _0019_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11577:15: Signal is not used: '_0020_'
+                                                                            : ... note: In instance 'top'
+11577 |   wire [64:0] _0020_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11578:15: Signal is not used: '_0021_'
+                                                                            : ... note: In instance 'top'
+11578 |   wire [64:0] _0021_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11579:15: Signal is not used: '_0022_'
+                                                                            : ... note: In instance 'top'
+11579 |   wire [64:0] _0022_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11580:14: Signal is not used: '_0023_'
+                                                                            : ... note: In instance 'top'
+11580 |   wire [1:0] _0023_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11581:14: Signal is not used: '_0024_'
+                                                                            : ... note: In instance 'top'
+11581 |   wire [1:0] _0024_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11582:14: Signal is not used: '_0025_'
+                                                                            : ... note: In instance 'top'
+11582 |   wire [1:0] _0025_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11583:8: Signal is not used: '_0026_'
+                                                                           : ... note: In instance 'top'
+11583 |   wire _0026_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11584:8: Signal is not used: '_0027_'
+                                                                           : ... note: In instance 'top'
+11584 |   wire _0027_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11585:15: Signal is not used: '_0028_'
+                                                                            : ... note: In instance 'top'
+11585 |   wire [31:0] _0028_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11586:8: Signal is not used: '_0029_'
+                                                                           : ... note: In instance 'top'
+11586 |   wire _0029_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11587:8: Signal is not used: '_0030_'
+                                                                           : ... note: In instance 'top'
+11587 |   wire _0030_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11588:8: Signal is not used: '_0031_'
+                                                                           : ... note: In instance 'top'
+11588 |   wire _0031_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11589:8: Signal is not used: '_0032_'
+                                                                           : ... note: In instance 'top'
+11589 |   wire _0032_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11590:8: Signal is not used: '_0033_'
+                                                                           : ... note: In instance 'top'
+11590 |   wire _0033_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11591:14: Signal is not used: '_0034_'
+                                                                            : ... note: In instance 'top'
+11591 |   wire [2:0] _0034_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11592:8: Signal is not used: '_0035_'
+                                                                           : ... note: In instance 'top'
+11592 |   wire _0035_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11593:15: Signal is not used: '_0036_'
+                                                                            : ... note: In instance 'top'
+11593 |   wire [31:0] _0036_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11594:8: Signal is not used: '_0037_'
+                                                                           : ... note: In instance 'top'
+11594 |   wire _0037_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11595:15: Signal is not used: '_0038_'
+                                                                            : ... note: In instance 'top'
+11595 |   wire [31:0] _0038_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11596:8: Signal is not used: '_0039_'
+                                                                           : ... note: In instance 'top'
+11596 |   wire _0039_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11597:14: Signal is not used: '_0040_'
+                                                                            : ... note: In instance 'top'
+11597 |   wire [3:0] _0040_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11598:15: Signal is not used: '_0041_'
+                                                                            : ... note: In instance 'top'
+11598 |   wire [31:0] _0041_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11599:8: Signal is not used: '_0042_'
+                                                                           : ... note: In instance 'top'
+11599 |   wire _0042_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11600:8: Signal is not used: '_0043_'
+                                                                           : ... note: In instance 'top'
+11600 |   wire _0043_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11601:15: Signal is not used: '_0044_'
+                                                                            : ... note: In instance 'top'
+11601 |   wire [31:0] _0044_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11602:8: Signal is not used: '_0045_'
+                                                                           : ... note: In instance 'top'
+11602 |   wire _0045_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11603:8: Signal is not used: '_0046_'
+                                                                           : ... note: In instance 'top'
+11603 |   wire _0046_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11604:8: Signal is not used: '_0047_'
+                                                                           : ... note: In instance 'top'
+11604 |   wire _0047_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11605:15: Signal is not used: '_0048_'
+                                                                            : ... note: In instance 'top'
+11605 |   wire [31:0] _0048_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11606:15: Signal is not used: '_0049_'
+                                                                            : ... note: In instance 'top'
+11606 |   wire [31:0] _0049_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11607:15: Signal is not used: '_0050_'
+                                                                            : ... note: In instance 'top'
+11607 |   wire [31:0] _0050_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11608:15: Signal is not used: '_0051_'
+                                                                            : ... note: In instance 'top'
+11608 |   wire [31:0] _0051_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11609:8: Signal is not used: '_0052_'
+                                                                           : ... note: In instance 'top'
+11609 |   wire _0052_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11610:8: Signal is not used: '_0053_'
+                                                                           : ... note: In instance 'top'
+11610 |   wire _0053_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11611:8: Signal is not used: '_0054_'
+                                                                           : ... note: In instance 'top'
+11611 |   wire _0054_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11612:8: Signal is not used: '_0055_'
+                                                                           : ... note: In instance 'top'
+11612 |   wire _0055_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11613:14: Signal is not used: '_0056_'
+                                                                            : ... note: In instance 'top'
+11613 |   wire [1:0] _0056_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11614:8: Signal is not used: '_0057_'
+                                                                           : ... note: In instance 'top'
+11614 |   wire _0057_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11615:15: Signal is not used: '_0058_'
+                                                                            : ... note: In instance 'top'
+11615 |   wire [31:0] _0058_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11616:15: Signal is not used: '_0059_'
+                                                                            : ... note: In instance 'top'
+11616 |   wire [31:0] _0059_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11617:8: Signal is not used: '_0060_'
+                                                                           : ... note: In instance 'top'
+11617 |   wire _0060_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11618:15: Signal is not used: '_0061_'
+                                                                            : ... note: In instance 'top'
+11618 |   wire [31:0] _0061_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11619:15: Signal is not used: '_0062_'
+                                                                            : ... note: In instance 'top'
+11619 |   wire [31:0] _0062_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11620:8: Signal is not used: '_0063_'
+                                                                           : ... note: In instance 'top'
+11620 |   wire _0063_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11621:15: Signal is not used: '_0064_'
+                                                                            : ... note: In instance 'top'
+11621 |   wire [31:0] _0064_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11622:14: Signal is not used: '_0065_'
+                                                                            : ... note: In instance 'top'
+11622 |   wire [2:0] _0065_;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11623:8: Signal is not used: '_0066_'
+                                                                           : ... note: In instance 'top'
+11623 |   wire _0066_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11743:8: Signal is not used: '_0186_'
+                                                                           : ... note: In instance 'top'
+11743 |   wire _0186_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12231:8: Signal is not used: '_0674_'
+                                                                           : ... note: In instance 'top'
+12231 |   wire _0674_;
+      |        ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12351:15: Bits of signal are not used: '_0794_'[31:2]
+                                                                            : ... note: In instance 'top'
+12351 |   wire [31:0] _0794_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12352:15: Bits of signal are not used: '_0795_'[31:2]
+                                                                            : ... note: In instance 'top'
+12352 |   wire [31:0] _0795_;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12408:15: Signal is not used: 'ex_result'
+                                                                            : ... note: In instance 'top'
+12408 |   wire [31:0] ex_result;
+      |               ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12409:14: Signal is not used: 'ex_rs1'
+                                                                            : ... note: In instance 'top'
+12409 |   wire [4:0] ex_rs1;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12410:14: Signal is not used: 'ex_rs2'
+                                                                            : ... note: In instance 'top'
+12410 |   wire [4:0] ex_rs2;
+      |              ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12420:15: Signal is not used: 'fetch_entry'
+                                                                            : ... note: In instance 'top'
+12420 |   wire [64:0] fetch_entry;
+      |               ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12440:15: Signal is not used: 'id_a'
+                                                                            : ... note: In instance 'top'
+12440 |   wire [31:0] id_a;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12443:15: Signal is not used: 'id_b'
+                                                                            : ... note: In instance 'top'
+12443 |   wire [31:0] id_b;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12446:8: Signal is not used: 'id_error'
+                                                                           : ... note: In instance 'top'
+12446 |   wire id_error;
+      |        ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12450:8: Signal is not used: 'id_is_crc'
+                                                                           : ... note: In instance 'top'
+12450 |   wire id_is_crc;
+      |        ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12451:8: Signal is not used: 'id_is_m'
+                                                                           : ... note: In instance 'top'
+12451 |   wire id_is_m;
+      |        ^~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12457:8: Signal is not used: 'id_mem_dep'
+                                                                           : ... note: In instance 'top'
+12457 |   wire id_mem_dep;
+      |        ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12518:15: Signal is not used: 'mem_wb_result'
+                                                                            : ... note: In instance 'top'
+12518 |   wire [31:0] mem_wb_result;
+      |               ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12529:15: Signal is not used: 'retire_instruction'
+                                                                            : ... note: In instance 'top'
+12529 |   wire [31:0] retire_instruction;
+      |               ^~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12530:15: Signal is not used: 'retire_pc'
+                                                                            : ... note: In instance 'top'
+12530 |   wire [31:0] retire_pc;
+      |               ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:542:16: Bits of signal are not used: 'operand_b'[31:16]
+                                                                          : ... note: In instance 'top.u_crc'
+  542 |   input [31:0] operand_b;
+      |                ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:4:15: Signal is not used: '_000_'
+                                                                        : ... note: In instance 'top.u_crc'
+    4 |   wire [15:0] _000_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:5:15: Signal is not used: '_001_'
+                                                                        : ... note: In instance 'top.u_crc'
+    5 |   wire [15:0] _001_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:6:15: Signal is not used: '_002_'
+                                                                        : ... note: In instance 'top.u_crc'
+    6 |   wire [15:0] _002_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:7:14: Signal is not used: '_003_'
+                                                                        : ... note: In instance 'top.u_crc'
+    7 |   wire [7:0] _003_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:8:15: Signal is not used: '_004_'
+                                                                        : ... note: In instance 'top.u_crc'
+    8 |   wire [31:0] _004_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9:15: Signal is not used: '_005_'
+                                                                        : ... note: In instance 'top.u_crc'
+    9 |   wire [15:0] _005_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10:15: Signal is not used: '_006_'
+                                                                         : ... note: In instance 'top.u_crc'
+   10 |   wire [15:0] _006_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11:15: Signal is not used: '_007_'
+                                                                         : ... note: In instance 'top.u_crc'
+   11 |   wire [15:0] _007_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:12:15: Signal is not used: '_008_'
+                                                                         : ... note: In instance 'top.u_crc'
+   12 |   wire [15:0] _008_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:13:14: Signal is not used: '_009_'
+                                                                         : ... note: In instance 'top.u_crc'
+   13 |   wire [7:0] _009_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:14:15: Signal is not used: '_010_'
+                                                                         : ... note: In instance 'top.u_crc'
+   14 |   wire [31:0] _010_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:15:15: Signal is not used: '_011_'
+                                                                         : ... note: In instance 'top.u_crc'
+   15 |   wire [15:0] _011_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:16:15: Signal is not used: '_012_'
+                                                                         : ... note: In instance 'top.u_crc'
+   16 |   wire [15:0] _012_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:17:15: Signal is not used: '_013_'
+                                                                         : ... note: In instance 'top.u_crc'
+   17 |   wire [15:0] _013_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:18:15: Signal is not used: '_014_'
+                                                                         : ... note: In instance 'top.u_crc'
+   18 |   wire [15:0] _014_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:19:14: Signal is not used: '_015_'
+                                                                         : ... note: In instance 'top.u_crc'
+   19 |   wire [7:0] _015_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:20:15: Signal is not used: '_016_'
+                                                                         : ... note: In instance 'top.u_crc'
+   20 |   wire [31:0] _016_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:21:15: Signal is not used: '_017_'
+                                                                         : ... note: In instance 'top.u_crc'
+   21 |   wire [15:0] _017_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:22:15: Signal is not used: '_018_'
+                                                                         : ... note: In instance 'top.u_crc'
+   22 |   wire [15:0] _018_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:23:15: Signal is not used: '_019_'
+                                                                         : ... note: In instance 'top.u_crc'
+   23 |   wire [15:0] _019_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:24:15: Signal is not used: '_020_'
+                                                                         : ... note: In instance 'top.u_crc'
+   24 |   wire [15:0] _020_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:25:14: Signal is not used: '_021_'
+                                                                         : ... note: In instance 'top.u_crc'
+   25 |   wire [7:0] _021_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:26:15: Signal is not used: '_022_'
+                                                                         : ... note: In instance 'top.u_crc'
+   26 |   wire [31:0] _022_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:27:15: Signal is not used: '_023_'
+                                                                         : ... note: In instance 'top.u_crc'
+   27 |   wire [15:0] _023_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:28:15: Signal is not used: '_024_'
+                                                                         : ... note: In instance 'top.u_crc'
+   28 |   wire [15:0] _024_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:29:15: Signal is not used: '_025_'
+                                                                         : ... note: In instance 'top.u_crc'
+   29 |   wire [15:0] _025_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:30:15: Signal is not used: '_026_'
+                                                                         : ... note: In instance 'top.u_crc'
+   30 |   wire [15:0] _026_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:31:15: Signal is not used: '_027_'
+                                                                         : ... note: In instance 'top.u_crc'
+   31 |   wire [15:0] _027_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:32:14: Signal is not used: '_028_'
+                                                                         : ... note: In instance 'top.u_crc'
+   32 |   wire [7:0] _028_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:33:15: Signal is not used: '_029_'
+                                                                         : ... note: In instance 'top.u_crc'
+   33 |   wire [31:0] _029_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:34:15: Signal is not used: '_030_'
+                                                                         : ... note: In instance 'top.u_crc'
+   34 |   wire [15:0] _030_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:35:15: Signal is not used: '_031_'
+                                                                         : ... note: In instance 'top.u_crc'
+   35 |   wire [15:0] _031_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:36:15: Signal is not used: '_032_'
+                                                                         : ... note: In instance 'top.u_crc'
+   36 |   wire [15:0] _032_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:37:14: Signal is not used: '_033_'
+                                                                         : ... note: In instance 'top.u_crc'
+   37 |   wire [7:0] _033_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:38:15: Signal is not used: '_034_'
+                                                                         : ... note: In instance 'top.u_crc'
+   38 |   wire [31:0] _034_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:39:15: Signal is not used: '_035_'
+                                                                         : ... note: In instance 'top.u_crc'
+   39 |   wire [15:0] _035_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:40:15: Signal is not used: '_036_'
+                                                                         : ... note: In instance 'top.u_crc'
+   40 |   wire [15:0] _036_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:41:15: Signal is not used: '_037_'
+                                                                         : ... note: In instance 'top.u_crc'
+   41 |   wire [15:0] _037_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:42:15: Signal is not used: '_038_'
+                                                                         : ... note: In instance 'top.u_crc'
+   42 |   wire [15:0] _038_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:43:15: Signal is not used: '_039_'
+                                                                         : ... note: In instance 'top.u_crc'
+   43 |   wire [15:0] _039_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:44:15: Signal is not used: '_040_'
+                                                                         : ... note: In instance 'top.u_crc'
+   44 |   wire [15:0] _040_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:45:15: Signal is not used: '_041_'
+                                                                         : ... note: In instance 'top.u_crc'
+   45 |   wire [15:0] _041_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:46:14: Signal is not used: '_042_'
+                                                                         : ... note: In instance 'top.u_crc'
+   46 |   wire [7:0] _042_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:47:15: Signal is not used: '_043_'
+                                                                         : ... note: In instance 'top.u_crc'
+   47 |   wire [31:0] _043_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:48:15: Signal is not used: '_044_'
+                                                                         : ... note: In instance 'top.u_crc'
+   48 |   wire [15:0] _044_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:49:15: Signal is not used: '_045_'
+                                                                         : ... note: In instance 'top.u_crc'
+   49 |   wire [15:0] _045_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:50:15: Signal is not used: '_046_'
+                                                                         : ... note: In instance 'top.u_crc'
+   50 |   wire [15:0] _046_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:51:14: Signal is not used: '_047_'
+                                                                         : ... note: In instance 'top.u_crc'
+   51 |   wire [7:0] _047_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:52:15: Signal is not used: '_048_'
+                                                                         : ... note: In instance 'top.u_crc'
+   52 |   wire [31:0] _048_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:53:15: Signal is not used: '_049_'
+                                                                         : ... note: In instance 'top.u_crc'
+   53 |   wire [15:0] _049_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:54:15: Signal is not used: '_050_'
+                                                                         : ... note: In instance 'top.u_crc'
+   54 |   wire [15:0] _050_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:55:15: Signal is not used: '_051_'
+                                                                         : ... note: In instance 'top.u_crc'
+   55 |   wire [15:0] _051_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:56:14: Signal is not used: '_052_'
+                                                                         : ... note: In instance 'top.u_crc'
+   56 |   wire [7:0] _052_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:57:15: Signal is not used: '_053_'
+                                                                         : ... note: In instance 'top.u_crc'
+   57 |   wire [31:0] _053_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:58:15: Signal is not used: '_054_'
+                                                                         : ... note: In instance 'top.u_crc'
+   58 |   wire [15:0] _054_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:59:15: Signal is not used: '_055_'
+                                                                         : ... note: In instance 'top.u_crc'
+   59 |   wire [15:0] _055_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:60:15: Signal is not used: '_056_'
+                                                                         : ... note: In instance 'top.u_crc'
+   60 |   wire [15:0] _056_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:61:14: Signal is not used: '_057_'
+                                                                         : ... note: In instance 'top.u_crc'
+   61 |   wire [7:0] _057_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:62:15: Signal is not used: '_058_'
+                                                                         : ... note: In instance 'top.u_crc'
+   62 |   wire [31:0] _058_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:63:15: Signal is not used: '_059_'
+                                                                         : ... note: In instance 'top.u_crc'
+   63 |   wire [15:0] _059_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:64:15: Signal is not used: '_060_'
+                                                                         : ... note: In instance 'top.u_crc'
+   64 |   wire [31:0] _060_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:65:15: Bits of signal are not used: '_061_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   65 |   wire [15:0] _061_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:66:15: Bits of signal are not used: '_062_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   66 |   wire [15:0] _062_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:67:15: Bits of signal are not used: '_063_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   67 |   wire [15:0] _063_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:68:15: Bits of signal are not used: '_064_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   68 |   wire [15:0] _064_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:69:15: Bits of signal are not used: '_065_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   69 |   wire [15:0] _065_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:70:15: Bits of signal are not used: '_066_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   70 |   wire [15:0] _066_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:71:15: Bits of signal are not used: '_067_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   71 |   wire [15:0] _067_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:72:15: Bits of signal are not used: '_068_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   72 |   wire [15:0] _068_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:73:15: Bits of signal are not used: '_069_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   73 |   wire [15:0] _069_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:74:15: Bits of signal are not used: '_070_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   74 |   wire [15:0] _070_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:76:15: Bits of signal are not used: '_072_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   76 |   wire [15:0] _072_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:77:15: Bits of signal are not used: '_073_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   77 |   wire [15:0] _073_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:78:15: Bits of signal are not used: '_074_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   78 |   wire [15:0] _074_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:79:15: Bits of signal are not used: '_075_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   79 |   wire [15:0] _075_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:80:15: Bits of signal are not used: '_076_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   80 |   wire [15:0] _076_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:81:15: Bits of signal are not used: '_077_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   81 |   wire [15:0] _077_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:82:15: Bits of signal are not used: '_078_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   82 |   wire [15:0] _078_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:83:15: Bits of signal are not used: '_079_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   83 |   wire [15:0] _079_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:84:15: Bits of signal are not used: '_080_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   84 |   wire [15:0] _080_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:85:15: Bits of signal are not used: '_081_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   85 |   wire [15:0] _081_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:86:15: Bits of signal are not used: '_082_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   86 |   wire [15:0] _082_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:87:15: Bits of signal are not used: '_083_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   87 |   wire [15:0] _083_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:88:15: Bits of signal are not used: '_084_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   88 |   wire [15:0] _084_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:89:15: Bits of signal are not used: '_085_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   89 |   wire [15:0] _085_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:90:15: Bits of signal are not used: '_086_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   90 |   wire [15:0] _086_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:91:15: Bits of signal are not used: '_087_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   91 |   wire [15:0] _087_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:92:15: Bits of signal are not used: '_088_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   92 |   wire [15:0] _088_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:93:15: Bits of signal are not used: '_089_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   93 |   wire [15:0] _089_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:94:15: Bits of signal are not used: '_090_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   94 |   wire [15:0] _090_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:95:15: Bits of signal are not used: '_091_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   95 |   wire [15:0] _091_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:96:15: Bits of signal are not used: '_092_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   96 |   wire [15:0] _092_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:97:15: Bits of signal are not used: '_093_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   97 |   wire [15:0] _093_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:98:15: Bits of signal are not used: '_094_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   98 |   wire [15:0] _094_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:99:15: Bits of signal are not used: '_095_'[14:0]
+                                                                         : ... note: In instance 'top.u_crc'
+   99 |   wire [15:0] _095_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:100:15: Bits of signal are not used: '_096_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  100 |   wire [15:0] _096_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:101:15: Bits of signal are not used: '_097_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  101 |   wire [15:0] _097_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:102:15: Bits of signal are not used: '_098_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  102 |   wire [15:0] _098_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:103:15: Bits of signal are not used: '_099_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  103 |   wire [15:0] _099_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:104:15: Bits of signal are not used: '_100_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  104 |   wire [15:0] _100_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:105:15: Bits of signal are not used: '_101_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  105 |   wire [15:0] _101_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:106:15: Bits of signal are not used: '_102_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  106 |   wire [15:0] _102_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:107:15: Bits of signal are not used: '_103_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  107 |   wire [15:0] _103_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:108:15: Bits of signal are not used: '_104_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  108 |   wire [15:0] _104_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:109:15: Bits of signal are not used: '_105_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  109 |   wire [15:0] _105_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:110:15: Bits of signal are not used: '_106_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  110 |   wire [15:0] _106_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:111:15: Bits of signal are not used: '_107_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  111 |   wire [15:0] _107_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:112:15: Bits of signal are not used: '_108_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  112 |   wire [15:0] _108_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:113:15: Bits of signal are not used: '_109_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  113 |   wire [15:0] _109_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:114:15: Bits of signal are not used: '_110_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  114 |   wire [15:0] _110_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:115:15: Bits of signal are not used: '_111_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  115 |   wire [15:0] _111_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:116:15: Bits of signal are not used: '_112_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  116 |   wire [15:0] _112_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:117:15: Bits of signal are not used: '_113_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  117 |   wire [15:0] _113_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:118:15: Bits of signal are not used: '_114_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  118 |   wire [15:0] _114_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:119:15: Bits of signal are not used: '_115_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  119 |   wire [15:0] _115_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:120:15: Bits of signal are not used: '_116_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  120 |   wire [15:0] _116_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:121:15: Bits of signal are not used: '_117_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  121 |   wire [15:0] _117_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:122:15: Bits of signal are not used: '_118_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  122 |   wire [15:0] _118_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:123:15: Bits of signal are not used: '_119_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  123 |   wire [15:0] _119_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:124:15: Bits of signal are not used: '_120_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  124 |   wire [15:0] _120_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:125:15: Bits of signal are not used: '_121_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  125 |   wire [15:0] _121_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:126:15: Bits of signal are not used: '_122_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  126 |   wire [15:0] _122_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:127:15: Bits of signal are not used: '_123_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  127 |   wire [15:0] _123_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:128:15: Bits of signal are not used: '_124_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  128 |   wire [15:0] _124_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:129:15: Bits of signal are not used: '_125_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  129 |   wire [15:0] _125_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:130:15: Bits of signal are not used: '_126_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  130 |   wire [15:0] _126_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:131:15: Bits of signal are not used: '_127_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  131 |   wire [15:0] _127_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:132:15: Bits of signal are not used: '_128_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  132 |   wire [15:0] _128_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:133:15: Bits of signal are not used: '_129_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  133 |   wire [15:0] _129_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:134:15: Bits of signal are not used: '_130_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  134 |   wire [15:0] _130_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:135:15: Bits of signal are not used: '_131_'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  135 |   wire [15:0] _131_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:473:15: Bits of signal are not used: 'b0'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  473 |   wire [15:0] b0;
+      |               ^~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:475:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:33$4877.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  475 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:33$4877.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:476:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:33$4877.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  476 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:33$4877.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:477:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:33$4877.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  477 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:33$4877.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:478:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:33$4877.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  478 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:33$4877.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:479:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:33$4877.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  479 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:33$4877.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:481:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:34$4878.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  481 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:34$4878.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:482:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:34$4878.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  482 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:34$4878.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:483:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:34$4878.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  483 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:34$4878.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:484:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:34$4878.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  484 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:34$4878.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:485:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:34$4878.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  485 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:34$4878.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:487:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:35$4879.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  487 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:35$4879.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:488:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:35$4879.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  488 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:35$4879.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:489:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:35$4879.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  489 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:35$4879.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:490:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:35$4879.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  490 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:35$4879.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:491:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:35$4879.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  491 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:35$4879.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:493:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:36$4880.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  493 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:36$4880.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:494:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:36$4880.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  494 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:36$4880.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:495:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:36$4880.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  495 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:36$4880.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:496:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:36$4880.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  496 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:36$4880.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:497:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:36$4880.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  497 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:36$4880.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:500:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4881.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  500 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:37$4881.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:501:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4881.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  501 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:37$4881.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:502:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4881.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  502 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:37$4881.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:503:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4881.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  503 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:37$4881.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:504:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4881.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  504 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:37$4881.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:505:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4882.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  505 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:37$4882.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:506:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4882.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  506 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:37$4882.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:507:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4882.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  507 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:37$4882.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:508:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4882.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  508 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:37$4882.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:509:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:37$4882.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  509 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:37$4882.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:514:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4883.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  514 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4883.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:515:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4883.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  515 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4883.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:516:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4883.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  516 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:38$4883.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:517:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4883.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  517 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:38$4883.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:518:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4883.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  518 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4883.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:519:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4884.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  519 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4884.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:520:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4884.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  520 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4884.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:521:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4884.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  521 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:38$4884.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:522:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4884.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  522 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:38$4884.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:523:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4884.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  523 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4884.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:524:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4885.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  524 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4885.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:525:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4885.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  525 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4885.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:526:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4885.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  526 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:38$4885.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:527:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4885.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  527 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:38$4885.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:528:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4885.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  528 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4885.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:529:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4886.$result'
+                                                                          : ... note: In instance 'top.u_crc'
+  529 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4886.$result ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:530:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4886.c'
+                                                                          : ... note: In instance 'top.u_crc'
+  530 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4886.c ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:531:14: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4886.d'
+                                                                          : ... note: In instance 'top.u_crc'
+  531 |   wire [7:0] \crc_byte$func$source_rtl/xicrc.sv:38$4886.d ;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:532:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4886.i'
+                                                                          : ... note: In instance 'top.u_crc'
+  532 |   wire [31:0] \crc_byte$func$source_rtl/xicrc.sv:38$4886.i ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:533:15: Signal is not used: 'crc_byte$func$source_rtl/xicrc.sv:38$4886.r'
+                                                                          : ... note: In instance 'top.u_crc'
+  533 |   wire [15:0] \crc_byte$func$source_rtl/xicrc.sv:38$4886.r ;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:535:15: Signal is not used: 'high16'
+                                                                          : ... note: In instance 'top.u_crc'
+  535 |   wire [15:0] high16;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:536:15: Signal is not used: 'high32'
+                                                                          : ... note: In instance 'top.u_crc'
+  536 |   wire [15:0] high32;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:537:15: Bits of signal are not used: 'low16'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  537 |   wire [15:0] low16;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:538:15: Bits of signal are not used: 'low24'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  538 |   wire [15:0] low24;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:539:15: Signal is not used: 'low32'
+                                                                          : ... note: In instance 'top.u_crc'
+  539 |   wire [15:0] low32;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:546:15: Bits of signal are not used: 'seed'[14:0]
+                                                                          : ... note: In instance 'top.u_crc'
+  546 |   wire [15:0] seed;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2248:15: Signal is not used: '_00_'
+                                                                           : ... note: In instance 'top.u_alu'
+ 2248 |   wire [31:0] _00_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2249:15: Signal is not used: '_01_'
+                                                                           : ... note: In instance 'top.u_alu'
+ 2249 |   wire [31:0] _01_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2250:15: Signal is not used: '_02_'
+                                                                           : ... note: In instance 'top.u_alu'
+ 2250 |   wire [31:0] _02_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2251:15: Signal is not used: '_03_'
+                                                                           : ... note: In instance 'top.u_alu'
+ 2251 |   wire [31:0] _03_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2252:15: Signal is not used: '_04_'
+                                                                           : ... note: In instance 'top.u_alu'
+ 2252 |   wire [31:0] _04_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2253:15: Signal is not used: '_05_'
+                                                                           : ... note: In instance 'top.u_alu'
+ 2253 |   wire [31:0] _05_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2300:8: Signal is not used: 'less_than'
+                                                                          : ... note: In instance 'top.u_alu'
+ 2300 |   wire less_than;
+      |        ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2522:8: Signal is not used: '_00_'
+                                                                          : ... note: In instance 'top.u_branch_control'
+ 2522 |   wire _00_;
+      |        ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2656:15: Bits of signal are not used: 'funct7'[6,4:0]
+                                                                           : ... note: In instance 'top.u_cu'
+ 2656 |   input [6:0] funct7;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2599:14: Signal is not used: '_00_'
+                                                                           : ... note: In instance 'top.u_cu'
+ 2599 |   wire [3:0] _00_;
+      |              ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:2660:8: Signal is not used: 'is_fence'
+                                                                          : ... note: In instance 'top.u_cu'
+ 2660 |   wire is_fence;
+      |        ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9036:15: Signal is not used: '_00_'
+                                                                           : ... note: In instance 'top.u_imm_gen'
+ 9036 |   wire [31:0] _00_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9156:8: Signal is not used: '_000_'
+                                                                          : ... note: In instance 'top.u_load_unit'
+ 9156 |   wire _000_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9157:14: Signal is not used: '_001_'
+                                                                           : ... note: In instance 'top.u_load_unit'
+ 9157 |   wire [7:0] _001_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9158:15: Signal is not used: '_002_'
+                                                                           : ... note: In instance 'top.u_load_unit'
+ 9158 |   wire [15:0] _002_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9159:15: Signal is not used: '_003_'
+                                                                           : ... note: In instance 'top.u_load_unit'
+ 9159 |   wire [31:0] _003_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10356:16: Bits of signal are not used: 'alu_result'[0]
+                                                                            : ... note: In instance 'top.u_next_pc_logic'
+10356 |   input [31:0] alu_result;
+      |                ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10344:15: Signal is not used: '_00_'
+                                                                            : ... note: In instance 'top.u_next_pc_logic'
+10344 |   wire [31:0] _00_;
+      |               ^~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10362:15: Signal is not used: 'jalr_target'
+                                                                            : ... note: In instance 'top.u_next_pc_logic'
+10362 |   wire [31:0] jalr_target;
+      |               ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10420:14: Signal is not used: '_000_'
+                                                                            : ... note: In instance 'top.u_rf'
+10420 |   wire [4:0] _000_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10421:15: Signal is not used: '_001_'
+                                                                            : ... note: In instance 'top.u_rf'
+10421 |   wire [31:0] _001_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10422:15: Signal is not used: '_002_'
+                                                                            : ... note: In instance 'top.u_rf'
+10422 |   wire [31:0] _002_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10613:13: Signal is not used: '_193_'
+                                                                            : ... note: In instance 'top.u_rf'
+10613 |   reg [4:0] _193_;
+      |             ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10614:14: Signal is not used: '_194_'
+                                                                            : ... note: In instance 'top.u_rf'
+10614 |   reg [31:0] _194_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:10615:14: Signal is not used: '_195_'
+                                                                            : ... note: In instance 'top.u_rf'
+10615 |   reg [31:0] _195_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11037:15: Signal is not used: '_000_'
+                                                                            : ... note: In instance 'top.u_m_extension'
+11037 |   wire [31:0] _000_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11038:14: Signal is not used: '_001_'
+                                                                            : ... note: In instance 'top.u_m_extension'
+11038 |   wire [2:0] _001_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11248:8: Signal is not used: '_000_'
+                                                                           : ... note: In instance 'top.u_store_unit'
+11248 |   wire _000_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11249:14: Signal is not used: '_001_'
+                                                                            : ... note: In instance 'top.u_store_unit'
+11249 |   wire [3:0] _001_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11250:15: Signal is not used: '_002_'
+                                                                            : ... note: In instance 'top.u_store_unit'
+11250 |   wire [31:0] _002_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11326:14: Signal is not used: 'byte_data'
+                                                                            : ... note: In instance 'top.u_store_unit'
+11326 |   wire [7:0] byte_data;
+      |              ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:11329:15: Signal is not used: 'half_data'
+                                                                            : ... note: In instance 'top.u_store_unit'
+11329 |   wire [15:0] half_data;
+      |               ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:1942:15: Bits of signal are not used: 'E'[32]
+                                                                           : ... note: In instance 'top.u_alu.u2'
+ 1942 |   wire [32:0] E;
+      |               ^
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:1943:15: Bits of signal are not used: 'G'[32]
+                                                                           : ... note: In instance 'top.u_alu.u2'
+ 1943 |   wire [32:0] G;
+      |               ^
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9373:15: Signal is not used: '_000_'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9373 |   wire [31:0] _000_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9374:8: Signal is not used: '_001_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9374 |   wire _001_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9375:15: Signal is not used: '_002_'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9375 |   wire [31:0] _002_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9376:8: Signal is not used: '_003_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9376 |   wire _003_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9377:14: Signal is not used: '_004_'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9377 |   wire [4:0] _004_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9378:8: Signal is not used: '_005_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9378 |   wire _005_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9379:8: Signal is not used: '_006_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9379 |   wire _006_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9380:8: Signal is not used: '_007_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9380 |   wire _007_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9381:8: Signal is not used: '_008_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9381 |   wire _008_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9382:8: Signal is not used: '_009_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9382 |   wire _009_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9383:15: Signal is not used: '_010_'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9383 |   wire [31:0] _010_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9384:15: Signal is not used: '_011_'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9384 |   wire [31:0] _011_;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9385:14: Signal is not used: '_012_'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9385 |   wire [3:0] _012_;
+      |              ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9386:8: Signal is not used: '_013_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9386 |   wire _013_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9498:8: Signal is not used: '_125_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9498 |   wire _125_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9506:8: Signal is not used: '_133_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9506 |   wire _133_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9514:8: Signal is not used: '_141_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9514 |   wire _141_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9522:8: Signal is not used: '_149_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9522 |   wire _149_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9546:8: Signal is not used: '_173_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9546 |   wire _173_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9581:8: Signal is not used: '_208_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9581 |   wire _208_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9628:8: Signal is not used: '_255_'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9628 |   wire _255_;
+      |        ^~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9682:14: Bits of signal are not used: 'div_result_u0'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9682 |   wire [8:0] div_result_u0;
+      |              ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9683:14: Bits of signal are not used: 'div_result_u1'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9683 |   wire [8:0] div_result_u1;
+      |              ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9684:14: Bits of signal are not used: 'div_result_u2'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9684 |   wire [8:0] div_result_u2;
+      |              ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9685:14: Bits of signal are not used: 'div_result_u3'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9685 |   wire [8:0] div_result_u3;
+      |              ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9686:14: Bits of signal are not used: 'div_result_u4'[0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9686 |   wire [1:0] div_result_u4;
+      |              ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9689:14: Bits of signal are not used: 'div_resultgrp_g2'[4]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9689 |   wire [4:0] div_resultgrp_g2;
+      |              ^~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9692:14: Signal is not used: 'div_resultgrp_p2'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9692 |   wire [4:0] div_resultgrp_p2;
+      |              ^~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9699:15: Signal is not used: 'dz'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9699 |   wire [32:0] dz;
+      |               ^~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9703:14: Bits of signal are not used: 'final_hi_u0'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9703 |   wire [8:0] final_hi_u0;
+      |              ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9704:14: Bits of signal are not used: 'final_hi_u1'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9704 |   wire [8:0] final_hi_u1;
+      |              ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9705:14: Bits of signal are not used: 'final_hi_u2'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9705 |   wire [8:0] final_hi_u2;
+      |              ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9706:14: Bits of signal are not used: 'final_hi_u3'[7:0]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9706 |   wire [8:0] final_hi_u3;
+      |              ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9708:14: Bits of signal are not used: 'final_higrp_g1'[3]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9708 |   wire [3:0] final_higrp_g1;
+      |              ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9710:14: Bits of signal are not used: 'final_higrp_p1'[3]
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9710 |   wire [3:0] final_higrp_p1;
+      |              ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:9714:15: Signal is not used: 'mag'
+                                                                           : ... note: In instance 'top.u_m_extension.u_muldiv'
+ 9714 |   wire [31:0] mag;
+      |               ^~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:5559:8: Signal is not used: 'c_4_39_260'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv.step'
+ 5559 |   wire c_4_39_260;
+      |        ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /chipinventor/OpenLane/designs/spm/src/hdl.v:5594:8: Signal is not used: 'c_5_39_292'
+                                                                          : ... note: In instance 'top.u_m_extension.u_muldiv.step'
+ 5594 |   wire c_5_39_292;
+      |        ^~~~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:12984:7: Case conditions overlap (example pattern 0x3)
+12984 |       8'b??????1?:
+      |       ^~~~~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:12982:7: ... Location of overlapping condition
+12982 |       8'b???????1:
+      |       ^~~~~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:13165:7: Case conditions overlap (example pattern 0x3)
+13165 |       2'b1?:
+      |       ^~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:13163:7: ... Location of overlapping condition
+13163 |       2'b?1:
+      |       ^~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:2567:7: Case conditions overlap (example pattern 0x3)
+ 2567 |       6'b????1?:
+      |       ^~~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:2565:7: ... Location of overlapping condition
+ 2565 |       6'b?????1:
+      |       ^~~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:556:7: Case conditions overlap (example pattern 0x3)
+  556 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:554:7: ... Location of overlapping condition
+  554 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9265:7: Case conditions overlap (example pattern 0x3)
+ 9265 |       5'b???1?:
+      |       ^~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9263:7: ... Location of overlapping condition
+ 9263 |       5'b????1:
+      |       ^~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9290:7: Case conditions overlap (example pattern 0x3)
+ 9290 |       5'b???1?:
+      |       ^~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9288:7: ... Location of overlapping condition
+ 9288 |       5'b????1:
+      |       ^~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9315:7: Case conditions overlap (example pattern 0x3)
+ 9315 |       2'b1?:
+      |       ^~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9313:7: ... Location of overlapping condition
+ 9313 |       2'b?1:
+      |       ^~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9331:7: Case conditions overlap (example pattern 0x3)
+ 9331 |       4'b??1?:
+      |       ^~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9329:7: ... Location of overlapping condition
+ 9329 |       4'b???1:
+      |       ^~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11168:7: Case conditions overlap (example pattern 0x3)
+11168 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11166:7: ... Location of overlapping condition
+11166 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11191:7: Case conditions overlap (example pattern 0x3)
+11191 |       4'b??1?:
+      |       ^~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11189:7: ... Location of overlapping condition
+11189 |       4'b???1:
+      |       ^~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9874:7: Case conditions overlap (example pattern 0x3)
+ 9874 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9872:7: ... Location of overlapping condition
+ 9872 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9919:7: Case conditions overlap (example pattern 0x3)
+ 9919 |       6'b????1?:
+      |       ^~~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9917:7: ... Location of overlapping condition
+ 9917 |       6'b?????1:
+      |       ^~~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9953:7: Case conditions overlap (example pattern 0x3)
+ 9953 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9951:7: ... Location of overlapping condition
+ 9951 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:9975:7: Case conditions overlap (example pattern 0x3)
+ 9975 |       10'b????????1?:
+      |       ^~~~~~~~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:9973:7: ... Location of overlapping condition
+ 9973 |       10'b?????????1:
+      |       ^~~~~~~~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:10021:7: Case conditions overlap (example pattern 0x3)
+10021 |       10'b????????1?:
+      |       ^~~~~~~~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:10019:7: ... Location of overlapping condition
+10019 |       10'b?????????1:
+      |       ^~~~~~~~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:10064:7: Case conditions overlap (example pattern 0x3)
+10064 |       6'b????1?:
+      |       ^~~~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:10062:7: ... Location of overlapping condition
+10062 |       6'b?????1:
+      |       ^~~~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:10094:7: Case conditions overlap (example pattern 0x3)
+10094 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:10092:7: ... Location of overlapping condition
+10092 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:10116:7: Case conditions overlap (example pattern 0x3)
+10116 |       2'b1?:
+      |       ^~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:10114:7: ... Location of overlapping condition
+10114 |       2'b?1:
+      |       ^~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:10135:7: Case conditions overlap (example pattern 0x3)
+10135 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:10133:7: ... Location of overlapping condition
+10133 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11355:7: Case conditions overlap (example pattern 0x3)
+11355 |       2'b1?:
+      |       ^~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11353:7: ... Location of overlapping condition
+11353 |       2'b?1:
+      |       ^~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11373:7: Case conditions overlap (example pattern 0x3)
+11373 |       2'b1?:
+      |       ^~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11371:7: ... Location of overlapping condition
+11371 |       2'b?1:
+      |       ^~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11391:7: Case conditions overlap (example pattern 0x3)
+11391 |       2'b1?:
+      |       ^~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11389:7: ... Location of overlapping condition
+11389 |       2'b?1:
+      |       ^~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11409:7: Case conditions overlap (example pattern 0x3)
+11409 |       4'b??1?:
+      |       ^~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11407:7: ... Location of overlapping condition
+11407 |       4'b???1:
+      |       ^~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11433:7: Case conditions overlap (example pattern 0x3)
+11433 |       4'b??1?:
+      |       ^~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11431:7: ... Location of overlapping condition
+11431 |       4'b???1:
+      |       ^~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11457:7: Case conditions overlap (example pattern 0x3)
+11457 |       4'b??1?:
+      |       ^~~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11455:7: ... Location of overlapping condition
+11455 |       4'b???1:
+      |       ^~~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11481:7: Case conditions overlap (example pattern 0x3)
+11481 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11479:7: ... Location of overlapping condition
+11479 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11500:7: Case conditions overlap (example pattern 0x3)
+11500 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11498:7: ... Location of overlapping condition
+11498 |       3'b??1:
+      |       ^~~~~~
+%Warning-CASEOVERLAP: /chipinventor/OpenLane/designs/spm/src/hdl.v:11519:7: Case conditions overlap (example pattern 0x3)
+11519 |       3'b?1?:
+      |       ^~~~~~
+                      /chipinventor/OpenLane/designs/spm/src/hdl.v:11517:7: ... Location of overlapping condition
+11517 |       3'b??1:
+      |       ^~~~~~

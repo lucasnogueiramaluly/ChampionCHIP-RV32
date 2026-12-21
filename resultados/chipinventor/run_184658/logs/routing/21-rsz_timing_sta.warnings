@@ -1,0 +1,27 @@
+[WARNING GRT-0026] Missing route to pin _16964_/X.
+[WARNING GRT-0026] Missing route to pin _17152_/X.
+[WARNING GRT-0026] Missing route to pin _17169_/B.
+[WARNING GRT-0026] Missing route to pin _17172_/X.
+[WARNING GRT-0026] Missing route to pin _18539_/A1.
+[WARNING GRT-0026] Missing route to pin _18539_/B1.
+[WARNING GRT-0026] Missing route to pin _18539_/Y.
+[WARNING GRT-0026] Missing route to pin _10749_/X.
+[WARNING GRT-0026] Missing route to pin _14956_/A1.
+[WARNING GRT-0026] Missing route to pin _14956_/A0.
+[WARNING GRT-0026] Missing route to pin rebuffer32/A.
+[WARNING GRT-0026] Missing route to pin rebuffer18/A.
+[WARNING GRT-0026] Missing route to pin _11186_/X.
+[WARNING GRT-0026] Missing route to pin _14155_/B1.
+[WARNING GRT-0026] Missing route to pin _14155_/C1.
+[WARNING GRT-0026] Missing route to pin _14227_/B.
+[WARNING GRT-0026] Missing route to pin _18539_/A2.
+[WARNING GRT-0026] Missing route to pin _14151_/X.
+[WARNING GRT-0026] Missing route to pin _14155_/Y.
+[WARNING GRT-0026] Missing route to pin _14956_/S.
+[WARNING GRT-0026] Missing route to pin _16713_/X.
+[WARNING GRT-0026] Missing route to pin _16738_/A1.
+[WARNING GRT-0026] Missing route to pin _16738_/A2.
+[WARNING GRT-0026] Missing route to pin _14155_/B2.
+[WARNING GRT-0026] Missing route to pin _14155_/A2.
+[WARNING GRT-0026] Missing route to pin rebuffer2/A.
+[WARNING] Did not save OpenROAD database!
