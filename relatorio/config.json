@@ -1,13 +1,25 @@
 {
   "titulo": "ChampionCHIP-RV32",
   "subtitulo": "Processador RISC-V RV32I\\_Zmmul\\_Xicrc com pipeline de cinco estágios em SKY130",
-  "equipe": { "nome": "RISCos", "integrantes": ["Bruno Henrique Ribeiro Reis", "Diego Fontes de Avila", "Kevelyn Luanna Luiz Porto", "Lucas Nogueira Maluly de Carvalho", "Sophia Soares Mariano"], "capitao": "Lucas Nogueira Maluly de Carvalho" },
+  "equipe": {
+    "nome": "RISCos",
+    "integrantes": [
+      "Bruno Henrique Ribeiro Reis",
+      "Diego Fontes de Avila",
+      "Kevelyn Luanna Luiz Porto",
+      "Lucas Nogueira Maluly de Carvalho",
+      "Sophia Soares Mariano"
+    ],
+    "capitao": "Lucas Nogueira Maluly de Carvalho"
+  },
   "repositorio": "https://github.com/lucasnogueiramaluly/ChampionCHIP-RV32",
-  "video_url": "",
+  "video_url": "https://youtu.be/uptesdhYadU",
   "revisado_pela_equipe": false,
-
   "execucao_principal": "80MHz_u30",
-  "execucoes_comparadas": ["80MHz_u35", "80MHz_u30"],
+  "execucoes_comparadas": [
+    "80MHz_u35",
+    "80MHz_u30"
+  ],
   "execucoes": {
     "80MHz_u30": {
       "rotulo": "80 MHz / 30\\%",

@@ -72,3 +72,19 @@ Outras campanhas e ferramentas em [como reproduzir](docs/reproducao.md).
 O ChampionCHIP-RV32 é de autoria de toda a equipe RISCos: Bruno Henrique Ribeiro Reis, Diego Fontes de Avila, Kevelyn Luanna Luiz Porto, Lucas Nogueira Maluly de Carvalho e Sophia Soares Mariano.
 
 O projeto deriva de um [processador monociclo](arquivo/origem.md) de Lucas Nogueira Maluly de Carvalho. O comparador de um bit vem de uma atividade de Sistemas Digitais de Lucas com Bruno Henrique Ribeiro Reis. Ferramentas de IA auxiliaram em código, scripts, documentação e análise. Uso interno até a revisão das regras e licenças; este repositório não concede nenhuma licença nova.
+
+
+## Entrega definitiva da Fase 2
+
+- [Relatório técnico definitivo](relatorio/ChampionCHIP-RISCos-Relatorio.pdf)
+- [Vídeo de apresentação](https://youtu.be/uptesdhYadU)
+- [Rastreabilidade da entrega](relatorio/ENTREGA-FASE2.md)
+
+A consolidação do repositório preserva a implementação
+da competição e o histórico de contribuições da equipe RISCos.
+
+A regressão funcional após a integração confirmou o resultado
+do firmware oficial: PASS, 379 ciclos, 249 instruções e x4 igual a zero.
+
+A implementação física tem clock alvo de 80 MHz, com timing
+atendido no corner típico, mas fechamento incompleto no corner lento.
